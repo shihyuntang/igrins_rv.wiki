@@ -69,9 +69,9 @@ to a number that is **THREE** times the threads you intend to use.
 Now, enter the `igrins_rv` environment (because be need to install Telfit in the environment)\
 and cd into `Telluric-Fitter-master`, than do\
 `(igrins_rv) --> python setup.py build`\
-`(igrins_rv) --> python setup.py install\
+`(igrins_rv) --> python setup.py install`
 
-Then you can use\ 
+Then you can use\
 `--> condo list`\
 to check if **Telfit** installed successfully.
 
@@ -79,7 +79,7 @@ to check if **Telfit** installed successfully.
 ## Run igrins_rv
 
 There are three steps in igrins_rv, you can run them by\
-`(igrins_rv) --> python main_step1.py -h`\
+`(igrins_rv) --> python main_step1.py -h`
 
 The -h command here means --help\
 This command will show the basic information of main_step1.py, and tell you what parameters you can put in.\

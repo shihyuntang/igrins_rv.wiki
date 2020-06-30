@@ -9,6 +9,9 @@ _Required if the average RV of the target star is unknown to > 5 km/s precision.
 ***
 It is recommended that the user choose the most precise of the wavelength regions defined in Step 1 for Step 2. This can be specified in the -l_use keyword.
 
+This code can be run on both RV standard stars and stars where RV variability is expected. The difference appears in how you specify the keywords -g and/or -gX. Note that these keywords also allow you to easily use the RV results of a previous Step 2 run as the input RV guesses for a new run.
+
+
 ### The terminal command
 Call as:
 ```python

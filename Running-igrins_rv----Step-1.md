@@ -7,26 +7,28 @@
 _Defines the wavelength regions to be analyzed; generates a synthetic, high-resolution telluric template for use in later model fits on a night by night basis._
 
 ***
-# Defining analysis regions
-By default, IGRINS RV analyzes portions of 5 echelle orders in the H band and 4 in the K band. These regions were handpicked based off visual inspections of preliminary fits to target star spectra.
+###  Defining analysis regions
+By default, **igrins_rv** analyzes portions of 5 echelle orders in the H band and 4 in the K band. These regions were handpicked based off visual inspections of preliminary fits to target star spectra.
 
+**igrins_rv** comes with these regions pre-loaded, but users can also customize their own lists of wavelength regions they would like the code to fit; this is recommended if the user is studying target stars are different spectral types than those presented in the paper linked at the start of this wiki (F,G,K,M). As part of Step 1, **igrins_rv** will automatically take the input list of wavelength ranges and convert it into the echelle orders and pixel ranges that will be fit as part of RV estimation. 
 
-After a spectrum is fit, the telluric template power (see Section \ref{ssec:model}) can be set to zero to give the best fit stellar contribution, and vice versa. This provides a straightforward means of distinguishing the telluric and stellar content of a given order. Each order's suitability for providing precise RV measurements can then be judged by the extent of its telluric and stellar absorption. 
+If you do choose to select your own wavelength regions, be careful! There are a variety of criteria that should be considered (see paper), and you will need to analyze a RV standard to determine the code's precision with the specified regions.
 
-We require each analysis region to have significant, well-spaced telluric and stellar absorption lines. The presence of adequate telluric absorption is necessary for an accurate wavelength solution, and leaves only 10 eligible orders in each of the H and K bands; of these, only 6 in the K band and 6 in the the H band host significant stellar lines.
+To use the default wavelength regions, do not specify any value for the keyword -Wr, or specify the default value of 1.
 
-Beyond these requirements, we also only select regions away from the edge of the detector (typically at least 150 pixels distant) to avoid fitting issues due to the blaze dominating absorption lines. We choose regions that are bookended by telluric absorption as much as possible, as this helps ground the cubic wavelength solution. Lastly, our visual inspections ensure no regions are included where the stellar template is a poor fit to the data, such as when an absorption line is present in observation that is not in the line list of a stellar model.
+To use your own wavelength regions, go to ./Input/UseWv/ and create your own WaveRegions_X_Y.csv file, where X is a greater number than already present and Y is the band you wish to analyze. In the .csv file, list the orders and wavelength ranges (in microns) you'd like to analyze, using a default WaveRegions file as a template. Then specify -Wr X, where X is the number of the file you created, when you run Step 1.
 
-We select our K band wavelength regions by inspection of fits to both GJ 281 and V830 Tau spectra. By using two stars with different RVs, observed at different airmasses, and with drastically different \vsini ($\sim$ 2.5 \kms versus $\sim$ 30.5 \kms), we ensure our selection is robust to a range of target star and atmospheric properties. We do the same with the H band wavelength, using HD 26257 and Tau Boo A for the diagnostic fits. The associated plots for GJ281 and HD 26257 are displayed in Figures \ref{fig:GJ281_1}-\ref{fig:GJ281_2} and \ref{fig:HD26257_1}-\ref{fig:HD26257_2}, respectively.
-
-Some regions selected through this method ultimately performed poorly in our RV standard star analysis (typically because they covered less overall wavelength space than others, see Section \ref{sec:results} for more details). Thus our final analysis regions (Table \ref{tab:waves}) number only 4 in the K band and 5 in the H band.
-
+### The terminal command
 Call as:
 ```python
-(igrins_rv) --> python main_step0.py [target name]
+(igrins_rv) --> python main_step1.py [target name] [keywords]
 ```
 
 With keywords
 
 * -HorK : Specifies which band to process, default = K 
-* -AM : Specifies maximum airmass difference allowed between TAR and STD (A0) stars, default = 0.25 
+* -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)
+* -c : Specifies number of CPU threads to use, default is 1/2 of available ones
+* -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder
+* -plot : If set, will generate plots of A0 fitting results under ./Output/A0Fits/*target/fig/
+* -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots under ./Temp/Debug/*target_*band/main_step1

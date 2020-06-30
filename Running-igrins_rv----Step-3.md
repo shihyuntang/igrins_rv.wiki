@@ -1,0 +1,42 @@
+
+
+***
+
+# **Step 3 - Full Analysis**
+
+_Performs a full analysis of each target star observation to produce accurate and precise RVs._
+
+***
+Now, all the wavelength regions defined in Step 1 are used, and the code analyzes each exposure that is part of a given observation separately (this allows estimates of the RV uncertainties). In other words, if a star is observed with the ABBA beam pattern, Step 2 analyzes one spectrum made from the combination of the four exposures, while Step 3 analyzes each A and B separately. 
+
+Unless the target vsini is already known to high accuracy, an initial run of Step 3 in which vsini is allowed to vary is required. This will provide an estimate of vsini, which will then be plugged in as a fixed value in the second run of Step 3. 
+
+Even if vsini is already known, it is recommended to run Step 3 twice, as it allows the user to confirm that RVs between consecutive runs have converged within the calculated uncertainties. Additional runs may be necessary depending on the quality of the observed spectra and the vsini of the target star. 
+
+Like Step 2, this code can be run on both RV standard stars and stars where RV variability is expected. The difference appears in how you specify the keywords -mode, -g, -gS, and/or -gX. Note that these keywords also allow you to easily use the RV results of a previous Step 3 run as the input RV guesses for a new run.
+
+### The terminal command
+Call as:
+```python
+(igrins_rv) --> python main_step3.py [target name] [keywords]
+```
+
+With keywords
+
+* -mode : Specifies whether analysis is of RV standard (STD) or a normal target (TAR). 
+* -g : For STD star. Initial guess for RV (km/s) that will be uniformly applied to all nights. Given by Step 2 results. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each night. 
+* -gS : For TAR star. Source for list of initial RV guesses. 'init' = Initguesser_results_X = past Step 2 result OR 'rvre' = RV_results_X = past Step 3 result
+* -gX : For TAR star. The number, X, under ./*targname/Initguesser_results_X or ./*targname/RV_results_X, that you wish to use. Prefix determined by -gS.
+* -nAB : Specifies minimum number of separte A/B exposures within a set for a given observation (ensures accuracy of uncertainy estimates). Default = 2 for STD, 3 for TAR
+
+* -HorK : Specifies which band to process, default = K 
+* -sp : The spectral type of the target (Letter only)
+* -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)
+* -SN : Spectrum S/N quality cut. Spectra with median S/N below this will not be analyzed. Default = 50 
+* -i : Initial vsini guess (km/s)
+* -v : Range of allowed vsini variation during optimization (if set to zero vsini will be held constant), default = 5.0 km/s
+* -t : Stellar template. Pick from 'synthetic', 'livingston', or 'user_defined'. Default = 'synthetic'
+* -c : Specifies number of CPU threads to use, default is 1/2 of available ones
+* -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder
+* -plot : If set, will generate plots of A0 fitting results under ./Output/A0Fits/*target/fig/
+* -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots under ./Temp/Debug/*target_*band/main_step1

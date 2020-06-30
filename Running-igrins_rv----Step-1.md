@@ -2,7 +2,7 @@
 
 ***
 
-**Step 1 - Telluric Modelling**
+# **Step 1 - Telluric Modelling**
 
 _Defines the wavelength regions to be analyzed; generates a synthetic, high-resolution telluric template for use in later model fits on a night by night basis._
 

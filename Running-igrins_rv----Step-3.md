@@ -29,6 +29,7 @@ With keywords
 * -gX : For TAR star. The number, X, under ./*targname/Initguesser_results_X or ./*targname/RV_results_X, that you wish to use. Prefix determined by -gS.
 * -nAB : Specifies minimum number of separte A/B exposures within a set for a given observation (ensures accuracy of uncertainy estimates). Default = 2 for STD, 3 for TAR
 
+
 * -HorK : Specifies which band to process, default = K 
 * -sp : The spectral type of the target (Letter only)
 * -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)

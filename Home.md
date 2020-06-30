@@ -10,7 +10,11 @@ News:\
 
 These pages will help you start running **igrins_rv**
 * [Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation)
-* [How to run](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
+* [Running igrins_rv - Introduction](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
+* [Running igrins_rv - Step 0](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
+* [Running igrins_rv - Step 1](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
+* [Running igrins_rv - Step 2](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
+* [Running igrins_rv - Step 3](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
 
 
 

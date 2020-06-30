@@ -65,11 +65,10 @@ line 60: num_rundirs = 4
 ```
 to a number that is **THREE** times the threads you intend to use.
 
-Now, enter the `igrins_rv` environment (within which Telfit must be installed)\
-and cd into `Telluric-Fitter-master`, then run\
+Now, enter the `igrins_rv` environment (within which Telfit must be installed) and cd into `Telluric-Fitter-master`, then run\
 `(igrins_rv) --> python setup.py build`\
 `(igrins_rv) --> python setup.py install`
 
 Then, you can use\
 `--> condo list`\
-to check if **Telfit** installed successfully.
+to check if Telfit installed successfully.

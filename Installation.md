@@ -1,12 +1,13 @@
-Setting up and running **igrins_rv** is easy if you have **Conda** installed.\
-The current version (v0.85) of **igrins_rv** is only tested on Ubuntu machine...
+Setting up and running **igrins_rv** is easy if you have **Conda** installed!\
+
+NOTE:The current version (v0.85) of **igrins_rv** has only been tested on Ubuntu machines...
 
 ***
 
 ## Package installation (part 1)
 
 ### Package installation with conda
-Single command to setup environment with all pkg needed (but not Telfit) by\
+You can use a single command to setup an environment with all needed packages (except Telfit):\
 `--> conda env create` \
 (using the environment.yml file)
 

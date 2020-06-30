@@ -10,11 +10,11 @@ News:\
 
 These pages will help you start running **igrins_rv**
 * [Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation)
-* [Running igrins_rv - Introduction](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
-* [Running igrins_rv - Step 0](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
-* [Running igrins_rv - Step 1](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
-* [Running igrins_rv - Step 2](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
-* [Running igrins_rv - Step 3](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
+* [Overview](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
+* [Step 0: Setup](https://github.com/shihyuntang/igrins_rv/wiki/Step-0:-Setup)
+* [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling)
+* [Step 2: Initial Convergence](https://github.com/shihyuntang/igrins_rv/wiki/Step-2:-Initial-Convergence)
+* [Step 3: Full Analysis](https://github.com/shihyuntang/igrins_rv/wiki/Step-3:-Full-Analysis)
 
 
 

@@ -2,8 +2,6 @@
 
 ***
 
-# **Step 2 - Initial Convergence**
-
 _Required if the average RV of the target star is unknown to > 5 km/s precision. Performs an abbreviated analysis of the target star observations in order to converge to coarsely accurate RVs, which will be used as starting points for the more precise analysis in the next step; simultaneously does the same for target star's vsini. Only a single echelle region is used, and all separate exposures for a given observation are combined into one higher S/N spectrum before fitting occurs._
 
 ***

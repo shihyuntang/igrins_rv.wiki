@@ -2,8 +2,6 @@
 
 ***
 
-# **Step 0 - Setup**
-
 _Collects and organizes the available data for the target spectra and their associated telluric (A0) standards._
 
 ***

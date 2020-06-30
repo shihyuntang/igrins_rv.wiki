@@ -1,16 +1,16 @@
-Setup and run **igrins_rv** is easy if you have **Conda** installed.\
+Setting up and running **igrins_rv** is easy if you have **Conda** installed.\
 The current version (v0.85) of **igrins_rv** is only tested on Ubuntu machine...
 
 ***
 
-## Packages installation (part 1)
+## Package installation (part 1)
 
-### Packages installation with conda
-One-click to setup environment with all pkg needed (but not Telfit) by\
+### Package installation with conda
+Single command to setup environment with all pkg needed (but not Telfit) by\
 `--> conda env create` \
 (using the environment.yml file)
 
-This will create an environment called "igrins_rv", and you can use\
+This will create an environment called "igrins_rv". You can use\
 `--> conda info --envs`\
 to check all available environments.
 
@@ -20,12 +20,12 @@ or\
 `--> source activate igrins_rv`\
 to enter the environment.
 
-If you success, your command line will look like\
+If you are successful, your command line will look like\
 `(igrins_rv) -->`
 
-### Packages installation manually
+### Manual package installation
 If you do not have **Conda**, the basic requirement for running **igrins_rv**\
-is with python.3.7 or later, and for the version for individual pkg that been tested are listed below:\
+is with python.3.7 or later, and following packages/versions:\
 * python=3.7
 * matplotlib=3.1.3
 * numpy=1.18.1
@@ -39,34 +39,39 @@ is with python.3.7 or later, and for the version for individual pkg that been te
 * via pip: pysynphot=0.9.14
 
 
-## Packages installation (part 2) **Telfit**
+## Packages installation (part 2) - **Telfit**
 
-Note the origin Telfit pkg is on https://github.com/kgullikson88/Telluric-Fitter by kgullikson88\
-One line in the original code in ./src/TelluricFitter.py is modified:\
+IGRINS RV comes with the files for Telfit, but they need to be installed.\
+Note that the original Telfit pkg is available on https://github.com/kgullikson88/Telluric-Fitter, by kgullikson88.\
+But the files that come with IGRINS RV are modified, such that one line in ./src/TelluricFitter.py is different:
 ```python
-line 672: resolution=None, vac2air=self.air_wave) --> resolution=None, vac2air=False)
+line 672: resolution=None, vac2air=self.air_wave) 
+```
+becomes:
+```python
+line 672: resolution=None, vac2air=False) 
 ```
 
-To install Telfit pkg, first, check your machine's gcc version by\
+To install Telfit:\
+First, check your machine's gcc version by\
 `--> gcc --version`\
 Telfit will not work with version later than v9.X.X (not sure for v8.X.X),\
-but v5.5.0 & v7.5.0 had been tested and work fine.
+but v5.5.0 & v7.5.0 have been tested and work fine.
 
-Also, Telfit only recognize "gcc", so please make sure the new installed gcc\
+Also, Telfit only recognizes "gcc", so please make sure the installed gcc\
 is callable by `--> gcc`
 
-If you intend to use more the 6 threads to run this pipeline.\
-You are recommended to go in the `setup.py`, and modify 
+If you intend to use more the 6 threads to run this pipeline, we recommend you go to Telfit's `setup.py`, and modify 
 ```python
 line 60: num_rundirs = 4
 ```
 to a number that is **THREE** times the threads you intend to use.
 
-Now, enter the `igrins_rv` environment (because be need to install Telfit in the environment)\
-and cd into `Telluric-Fitter-master`, than do\
+Now, enter the `igrins_rv` environment (within which Telfit must be installed)\
+and cd into `Telluric-Fitter-master`, then run\
 `(igrins_rv) --> python setup.py build`\
 `(igrins_rv) --> python setup.py install`
 
-Then you can use\
+Then, you can use\
 `--> condo list`\
 to check if **Telfit** installed successfully.

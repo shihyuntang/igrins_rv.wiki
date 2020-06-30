@@ -2,8 +2,6 @@
 
 ***
 
-# **Step 3 - Full Analysis**
-
 _Performs a full analysis of each target star observation to produce accurate and precise RVs._
 
 ***

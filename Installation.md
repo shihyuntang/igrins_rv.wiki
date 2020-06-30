@@ -42,9 +42,8 @@ is with python.3.7 or later, and following packages/versions:\
 
 ## Packages installation (part 2) - **Telfit**
 
-IGRINS RV comes with the files for Telfit, but they need to be installed.\
-Note that the original Telfit pkg is available on https://github.com/kgullikson88/Telluric-Fitter, by kgullikson88.\
-But the files that come with IGRINS RV are modified, such that one line in ./src/TelluricFitter.py is different:
+**igrins_rv** comes with the files for Telfit, but they need to be installed.\
+Note that the original Telfit pkg is available on https://github.com/kgullikson88/Telluric-Fitter, but the files that come with **igrins_rv** are modified, such that one line in ./src/TelluricFitter.py is different:
 ```python
 line 672: resolution=None, vac2air=self.air_wave) 
 ```
@@ -53,7 +52,7 @@ becomes:
 line 672: resolution=None, vac2air=False) 
 ```
 
-To install Telfit:\
+**To install Telfit:**\
 First, check your machine's gcc version by\
 `--> gcc --version`\
 Telfit will not work with version later than v9.X.X (not sure for v8.X.X),\

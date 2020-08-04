@@ -9,7 +9,7 @@ News:\
 ***
 Please read all of the following in order before running igrins_rv.:
 * [Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation)
-* [Overview](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
+* [Overview](https://github.com/shihyuntang/igrins_rv/wiki/Overview)
    * [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra)
    * [Setup: PrepData Files (Step 0)](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files)
    * [Setup: Stellar Templates](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Stellar-Templates)

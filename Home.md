@@ -3,6 +3,7 @@ This Wiki page in currently under construction...
 **igrins_rv** is not public available!
 
 News:\
+2020/08/04: igrins_rv v0.9 public beta is under internal review and testing!!
 2020/06/23: igrins_rv v0.85 is under internal review.. will come to public soon!!
 
 

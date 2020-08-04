@@ -10,7 +10,7 @@ _Collects and organizes the available data for the target spectra and their asso
 
 **If you have a copy of the IGRINS Observation MASTERLOG:** Step 0 will automatically consult the log to retrieve the relevant information on filenames, observing times, and observing conditions. It will then output the information to two PrepData files under ./Input/PrepData.
 
-**If you DO NOT have a copy of the IGRINS Observation MASTERLOG:** You must make the PrepData files yourself. Details on their contents and format are given below.
+**If you DO NOT have a copy of the IGRINS Observation MASTERLOG:** You cannot run Step 0, but must make the PrepData files yourself. Details on their contents and format are given below.
 
 Each target star run with IGRINS RV requires two PrepData files. 
 

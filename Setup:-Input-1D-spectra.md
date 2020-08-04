@@ -10,8 +10,7 @@ Download or clone the [shihyuntang/plp](https://github.com/shihyuntang/plp) to h
 ***
 
 
-* Running IGRINS pipeline version 2.2 (plp v2.2)
-
+* Running IGRINS pipeline version 2.2 (plp v2.2)\
 Since we only modify the input raw fits data and the input of the recipe, making sure that the plp v2.2 is able to run on your machine is the first step. See [https://github.com/igrins/plp/wiki/How-to-run-pipeline](https://github.com/igrins/plp/wiki/How-to-run-pipeline) for more detail. 
 
 

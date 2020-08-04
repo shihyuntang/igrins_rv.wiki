@@ -11,7 +11,7 @@ In order to run, _igrins_rv requires two "PrepData" files that list information 
 **If you have a copy of the IGRINS Observation MASTERLOG:** Run Step 0 and it will automatically consult the log to retrieve the relevant information on filenames, observing times, and observing conditions. It will then output the information to two PrepData files under ./Input/PrepData. Detailed on how to run step0.py see below [The terminal command](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files#the-terminal-command). The IGRINS Observation MASTERLOG should be place under ./Engine/
 
 **If you DO NOT have a copy of the IGRINS Observation MASTERLOG:** You cannot run Step 0, but must make the PrepData files yourself. Details on their contents and format are given below.
----
+
 Each target star run with IGRINS RV requires two PrepData files, **PrepData_targ_[target name].txt** and **PrepData_A0_[target name].txt**. 
 
 #### PrepData_targ_[target name].txt:
@@ -54,7 +54,7 @@ night tag humid temp zd press obs airmass
 Only one A0 observation corresponds to each night (actual night). "temp" refers to the temperature at the observatory, "zd" to the zenith distance, and "press" to the atmospheric pressure. 
 
 Note that for McDonald data, "NOINFO" is filled in some A0 columns because the information is not provided in the fits file headers. Such a night would still be used, but these parameters would be allowed to vary. However, "NA" means no A0 star was observed, and *igrins_rv* will automatically skip over such an observation and refuse to analyze it.
----
+
 ### The terminal command for step0.py (!!only for user having IGRINS Observation MASTERLOG!!)
 
 Call as:

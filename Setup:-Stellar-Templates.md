@@ -1,7 +1,7 @@
 
 ***
 
-_igrins_rv_ comes with a handful of synthetic stellar templates, but the user may wish to supply their own.
+_igrins_rv comes with a handful of synthetic stellar templates, but the user may wish to supply their own._
 
 ***
 

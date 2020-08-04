@@ -12,8 +12,9 @@ In order to run, _igrins_rv requires two "PrepData" files that list information 
 
 **If you DO NOT have a copy of the IGRINS Observation MASTERLOG:** You cannot run Step 0, but must make the PrepData files yourself. Details on their contents and format are given below.
 
-Each target star run with IGRINS RV requires two PrepData files. 
+Each target star run with IGRINS RV requires two PrepData files, PrepData_targ_[target name].txt and PrepData_A0_[target name].txt. 
 
+#### PrepData_targ_[target name].txt
 PrepData_targ_[target name].txt contains the relevant information on the target star observations themselves. An example:
 
 ```python
@@ -40,6 +41,7 @@ night beam tag mjd facility airmass bvc
 
 This splitting can be done somehow...shih-yun....?
 
+#### PrepData_A0_[target name].txt
 PrepData_A0_[target name].txt contains the relevant information on the associated A0 star observations. An example:
 
 ```python

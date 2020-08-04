@@ -1,6 +1,6 @@
 Setting up and running **igrins_rv** is easy if you have **Conda** installed!\
 
-NOTE:The current version (v0.85) of **igrins_rv** has only been tested on Ubuntu machines...
+NOTE:The current version (v0.9) of **igrins_rv** has only been tested on Ubuntu machines...
 
 ***
 

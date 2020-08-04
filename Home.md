@@ -10,11 +10,13 @@ News:\
 Please read all of the following in order before running igrins_rv.:
 * [Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation)
 * [Overview](https://github.com/shihyuntang/igrins_rv/wiki/Run-igrins_rv)
-* [Setup: PrepData Files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files)
-* [Setup: Stellar Templates](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Stellar-Templates)
-* [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling)
-* [Step 2: Initial Convergence](https://github.com/shihyuntang/igrins_rv/wiki/Step-2:-Initial-Convergence)
-* [Step 3: Full Analysis](https://github.com/shihyuntang/igrins_rv/wiki/Step-3:-Full-Analysis)
+   * [Setup: Input 1D spectra]()
+   * [Setup: PrepData Files (Step 0)](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files)
+   * [Setup: Stellar Templates](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Stellar-Templates)
+* Main RV program
+   * [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling)
+   * [Step 2: Initial Convergence](https://github.com/shihyuntang/igrins_rv/wiki/Step-2:-Initial-Convergence)
+   * [Step 3: Full Analysis](https://github.com/shihyuntang/igrins_rv/wiki/Step-3:-Full-Analysis)
 
 
 

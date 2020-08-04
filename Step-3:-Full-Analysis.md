@@ -36,8 +36,8 @@ With keywords
 * -SN : Spectrum S/N quality cut. Spectra with median S/N below this will not be analyzed. Default = 50 
 * -i : Initial vsini guess (km/s)
 * -v : Range of allowed vsini variation during optimization (if set to zero vsini will be held constant), default = 5.0 km/s
-* -t : Stellar template. Pick from 'synthetic', 'livingston', or 'user_defined'. Default = 'synthetic'
-* -teff : Synthetic stellar template Teff (K). See ./Engine/syn_template for all those available.
+* -t : Stellar template. Pick from 'synthetic' or 'livingston'. Default = 'synthetic'
+* -temp : Synthetic stellar template Teff (K). See ./Engine/syn_template for all those available.
 * -logg : Synthetic stellar template log(g) (cgs). See ./Engine/syn_template for all those available.
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
 * -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder

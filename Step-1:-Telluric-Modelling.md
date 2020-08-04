@@ -6,7 +6,7 @@ _Defines the wavelength regions to be analyzed; generates a synthetic, high-reso
 
 ***
 ###  Defining analysis regions
-By default, **igrins_rv** analyzes portions of 5 echelle orders in the H band and 4 in the K band. These regions were handpicked based off visual inspections of preliminary fits to target star spectra.
+By default, **igrins_rv** analyzes portions of 6 echelle orders in the H band and 4 in the K band. These regions were handpicked based off visual inspections of preliminary fits to target star spectra.
 
 **igrins_rv** comes with these regions pre-loaded, but users can also customize their own lists of wavelength regions they would like the code to fit; this is recommended if the user is studying target stars are different spectral types than those presented in the paper linked at the start of this wiki (F,G,K,M). As part of Step 1, **igrins_rv** will automatically take the input list of wavelength ranges and convert it into the echelle orders and pixel ranges that will be fit as part of RV estimation. 
 

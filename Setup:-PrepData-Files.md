@@ -8,7 +8,7 @@ In order to run, _igrins_rv requires two "PrepData" files that list information 
 
 ### Creating PrepData Files
 
-**If you have a copy of the IGRINS Observation MASTERLOG:** Run Step 0 and it will automatically consult the log to retrieve the relevant information on filenames, observing times, and observing conditions. It will then output the information to two PrepData files under ./Input/PrepData. Detailed on how to run step0.py see below "The terminal command".
+**If you have a copy of the IGRINS Observation MASTERLOG:** Run Step 0 and it will automatically consult the log to retrieve the relevant information on filenames, observing times, and observing conditions. It will then output the information to two PrepData files under ./Input/PrepData. Detailed on how to run step0.py see below [The terminal command](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files#the-terminal-command).
 
 **If you DO NOT have a copy of the IGRINS Observation MASTERLOG:** You cannot run Step 0, but must make the PrepData files yourself. Details on their contents and format are given below.
 

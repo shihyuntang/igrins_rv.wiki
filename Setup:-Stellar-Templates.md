@@ -1,5 +1,9 @@
 
+***
+
 _igrins_rv_ comes with a handful of synthetic stellar templates, but the user may wish to supply their own.
+
+***
 
 Details on how the supplied templates were constructed, as well as how mismatches in Teff and log(g) between template and star affect RVs, are given in the paper. The following templates come with the package:
 

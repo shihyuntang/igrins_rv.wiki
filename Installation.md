@@ -72,3 +72,10 @@ Now, enter the `igrins_rv` environment (within which Telfit must be installed) a
 Then, you can use\
 `--> condo list`\
 to check if Telfit installed successfully.
+
+
+## Packages installation (part 3) - **igrins plp**
+To enable error estimation, igrins_rv cannot get RVs from the 1D spectra reduced by igrins plp v2.2 from muti-exposure.\
+Thus, one will alway need to re-run igrins plp.
+Download or clone igrins plp v2.2 at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).
+See [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra) for more detail.

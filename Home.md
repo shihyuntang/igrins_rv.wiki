@@ -16,9 +16,9 @@ Please read all of the following in order before running igrins_rv.:
    * [Setup: Stellar Templates](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Stellar-Templates)
 * Main RV program
    * [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling)
-* [FAQ](https://github.com/shihyuntang/igrins_rv/wiki/FAQ)
    * [Step 2: Initial Convergence](https://github.com/shihyuntang/igrins_rv/wiki/Step-2:-Initial-Convergence)
    * [Step 3: Full Analysis](https://github.com/shihyuntang/igrins_rv/wiki/Step-3:-Full-Analysis)
+* [FAQ](https://github.com/shihyuntang/igrins_rv/wiki/FAQ)
 
 
 

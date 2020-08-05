@@ -31,7 +31,6 @@ With keywords
 
 
 * -HorK : Specifies which band to process, default = K 
-* -sp : The spectral type of the target (Letter only)
 * -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)
 * -SN : Spectrum S/N quality cut. Spectra with median S/N below this will not be analyzed. Default = 50 
 * -i : Initial vsini guess (km/s)

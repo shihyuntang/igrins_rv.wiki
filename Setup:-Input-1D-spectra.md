@@ -32,7 +32,7 @@ One or more .sh bash script are generated under ./run_sh/, one can run them via 
 **Note that** depends on how you setup your environment, line 10 in ./functions/run_IGRINS.py might need to be changed.\
 The default is `fh.write("source activate igr-pipe\n")`, one might need to change `source` to `conda`, or change `igr-pipe` to their environment names.
 
-* Make the outdate
+* Make the outdate\
 After seeing the `IGRINS Pipeline Finished` print out, we are ready for main_step2.py\
 Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`\
 Move the entire folder, the `./[target_name]` to `igrins_rv/input/`, and you are ready to get RVs out from your data!

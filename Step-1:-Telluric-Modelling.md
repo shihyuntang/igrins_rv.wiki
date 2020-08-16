@@ -1,23 +1,21 @@
 
-
+***
+*Defines the wavelength regions to be analyzed; generates a synthetic, high-resolution telluric template for use in later model fits on a night by night basis.*
 ***
 
-_Defines the wavelength regions to be analyzed; generates a synthetic, high-resolution telluric template for use in later model fits on a night by night basis._
-
-***
 ###  Defining analysis regions
-By default, **igrins_rv** analyzes portions of 6 echelle orders in the H band and 4 in the K band. These regions were handpicked based off visual inspections of preliminary fits to target star spectra.
+By default, ``IGRINS RV`` analyzes portions of 6 echelle orders in the H band and 4 in the K band. These regions were handpicked based off visual inspections of preliminary fits to target star spectra.
 
-**igrins_rv** comes with these regions pre-loaded, but users can also customize their own lists of wavelength regions they would like the code to fit; this is recommended if the user is studying target stars are different spectral types than those presented in the paper linked at the start of this wiki (F,G,K,M). As part of Step 1, **igrins_rv** will automatically take the input list of wavelength ranges and convert it into the echelle orders and pixel ranges that will be fit as part of RV estimation. 
+``IGRINS RV`` comes with these regions pre-loaded, but users can also customize their own lists of wavelength regions they would like the code to fit; this is recommended if the user is studying target stars are different spectral types than those presented in the paper linked at the start of this wiki (F,G,K,M). As part of Step 1, ``IGRINS RV`` will automatically take the input list of wavelength ranges and convert it into the echelle orders and pixel ranges that will be fit as part of RV estimation. 
 
 If you do choose to select your own wavelength regions, be careful! There are a variety of criteria that should be considered, and you will need to monitor a RV standard to determine the code's precision with the specified regions.
 
-To use the default wavelength regions, do not specify any value for the keyword -Wr, or specify the default value of 1.
+To use the default wavelength regions, do not specify any value for the keyword `-Wr`, or specify the default value of `1`.
 
-To use your own wavelength regions, go to ./Input/UseWv/ and create your own WaveRegions_X_Y.csv file, where X is a greater number than already present and Y is the band you wish to analyze. In the .csv file, list the orders and wavelength ranges (in microns) you'd like to analyze, using a default WaveRegions file as a template. Then specify -Wr X, where X is the number of the file you created, when you run Step 1.
+To use your own wavelength regions, go to `./Input/UseWv/` and create your own `WaveRegions_X_Y.csv` file, where `X` is a greater number than already present and `Y` is the band (H or K) you wish to analyze. In the `.csv` file, list the orders and wavelength ranges (in microns) you'd like to analyze, using a default WaveRegions file as a template. Then specify `-Wr X`, where `X` is the number of the file you created, when you run Step 1.
+
 
 ###  Generating telluric templates
-
 The bus mostly drives itself here, with nothing required beyond the PrepData files and the wavelength regions.
 
 ### The terminal command

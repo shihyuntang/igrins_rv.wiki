@@ -72,10 +72,4 @@ After seeing the `IGRINS Pipeline Finished` print out, we are ready for plp_main
 Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`\
 Move the entire folder, the `./[target_name]` under `igrins_rv/input/`, and you are ready to get RVs out from your data!
 
----
-[<-- Previous Step: Overview](https://github.com/shihyuntang/igrins_rv/wiki/Overview)
-&nbsp; &nbsp; &nbsp; &nbsp;
-[--> next Step: PrepData-Files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files)
-
-
 

@@ -88,4 +88,10 @@ Then call as:
 
 > After this step, **Muti-RVs Per Night** runs just like the normal run.
 
+---
+[<-- Previous Step: Input-1D-spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra)
+&nbsp; &nbsp; &nbsp; &nbsp;
+[--> next Step: Stellar-Templates](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Stellar-Templates)
+
+
 

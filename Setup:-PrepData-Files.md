@@ -67,12 +67,22 @@ Call as:
 ```
 
 With keywords
-
 * -HorK : Specifies which band to process, default = K 
 * -AM : Specifies maximum airmass difference allowed between TAR and STD (A0) stars, default = 0.25 
 * -coord : GaiaDR2 coordinates of target star  at J2015.5, in decimal degrees, given in list format ([-XX.xx,-XX.xx]). 
 * -pm : GaiaDR2 proper motion of target star  at J2015.5, in mas/yr, given in list format ([-XX.xx,-XX.xx]). 
 * -dist : GaiaDR2 distance of target star at J2015.5, in pc, given as float.
 
+>You can search for coordinates and proper motion information at [VizierGaiaDR2](https://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=I/345/gaia2&-out.max=50&-out.form=HTML%20Table&-out.add=_r&-out.add=_RAJ,_DEJ&-sort=_r&-oc.form=sexa). For distance, you can either use 1000/parallax[mas], or from [Bailer-Jones wt al. 2018](https://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=I/347&-out.max=50&-out.form=HTML%20Table&-out.add=_r&-out.add=_RAJ,_DEJ&-sort=_r&-oc.form=sexa), the estimated distance (rest).
 
-You can search for coordinates and proper motion information at [VizierGaiaDR2](https://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=I/345/gaia2&-out.max=50&-out.form=HTML%20Table&-out.add=_r&-out.add=_RAJ,_DEJ&-sort=_r&-oc.form=sexa). For distance, you can either use 1000/parallax[mas], or from [Bailer-Jones wt al. 2018](https://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=I/347&-out.max=50&-out.form=HTML%20Table&-out.add=_r&-out.add=_RAJ,_DEJ&-sort=_r&-oc.form=sexa), the estimated distance (rest).
+
+### **Muti-RVs Per Night** version of `step0.py`, `./Night_Split/step0_s.py`
+**(!!only for user having IGRINS Observation MASTERLOG!!)**
+
+Different from the normal `step0.py`, you need to place the `./recipes/[target_name]_recipes/` that you obtained from [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra#muti-rvs-per-night) under `./Night_Split/`. Need the `recipes` to help track the night split you made.
+
+Then call as:
+```python
+(igrins_rv) --> python main_step0_s.py [target name]
+```
+

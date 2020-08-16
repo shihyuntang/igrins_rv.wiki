@@ -15,10 +15,10 @@ Since we only modify the input raw fits data and the input of the recipe, making
 
 
 * Modify the raw data and make new recipe.
-  * place your `.temp` recipe file under `./[target_name]_recipes/`. \
+  * place your `.temp` recipe file under `./recipes/[target_name]_recipes/`. \
 An example is provided: `./recipes/GJ281_recipes/20170216.recipes.tmp`
 
-  * run main_step1.py via `--> python main_stepX.py [target name] [-c -h keywords]`\
+  * run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`\
 This step will generate a new recipe file `20170216.recipes` with additional rows for your target like
 ```python
 GJ 281, TAR, 1, 1, 600.000000, STELLAR_AB, 1060 2060, A B
@@ -33,9 +33,9 @@ One or more `.sh` bash script are generated under `./run_sh/`, one can run them 
 The default is `fh.write("source activate igr-pipe\n")`, one might need to change `source` to `conda`, or change `igr-pipe` to their environment names.
 
 * Getting the **input** data for ``IGRINS RV``\
-After seeing the `IGRINS Pipeline Finished` print out, we are ready for main_step2.py\
+After seeing the `IGRINS Pipeline Finished` print out, we are ready for plp_main_step2.py\
 Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`\
-Move the entire folder, the `./[target_name]` to `igrins_rv/input/`, and you are ready to get RVs out from your data!
+Move the entire folder, the `./[target_name]` under `igrins_rv/input/`, and you are ready to get RVs out from your data!
 
 
 

@@ -106,4 +106,5 @@ Thus, one will alway need to re-run ``igrins plp``.
 Download or clone ``igrins plp v2.2`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).
 See [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra) for more detail.
 
+---
 [--> Next Step: Overview](https://github.com/shihyuntang/igrins_rv/wiki/Overview)

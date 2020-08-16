@@ -10,29 +10,64 @@ Download or clone the [shihyuntang/plp](https://github.com/shihyuntang/plp) to h
 ***
 
 
-* Running IGRINS pipeline version 2.2 (plp v2.2)\
+## Running IGRINS pipeline version 2.2 (plp v2.2)
 Since we only modify the input raw fits data and the input of the recipe, making sure that the ``plp v2.2`` is able to run on your machine is the first step. See [https://github.com/igrins/plp/wiki/How-to-run-pipeline](https://github.com/igrins/plp/wiki/How-to-run-pipeline) for more detail. 
 
-
-* Modify the raw data and make new recipe.
+## Modify the raw data and make new recipe
   * place your `.temp` recipe file under `./recipes/[target_name]_recipes/`. \
-An example is provided: `./recipes/GJ281_recipes/20170216.recipes.tmp`
+An example:
+```python
+OBJNAME, OBJTYPE, GROUP1, GROUP2, EXPTIME, RECIPE, OBSIDS, FRAMETYPES
+# Available recipes : FLAT, THAR, SKY, A0V_AB, A0V_ONOFF, STELLAR_AB, STELLAR_ONOFF, EXTENDED_AB, EXTENDED_ONOFF
+FLAT ON/OFF, FLAT, 11, 1, 30.000000, FLAT,11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30, OFF OFF OFF OFF OFF OFF OFF OFF OFF OFF ON ON ON ON ON ON ON ON ON ON
+ , TAR, 59sky, 1, 300.000000, SKY,59, A
+HR 1482, STD, 39, 1, 60.000000, A0V_AB, 39 40 41 42, A B B A
+GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
+```
+(also provided under: `./recipes/GJ281_recipes/20170216.recipes.tmp`)
 
   * run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`\
-This step will generate a new recipe file `20170216.recipes` with additional rows for your target like
+This step will generate a new recipe file `20170216.recipes` with additional rows appended for your target like:
 ```python
+OBJNAME, OBJTYPE, GROUP1, GROUP2, EXPTIME, RECIPE, OBSIDS, FRAMETYPES
+# Available recipes : FLAT, THAR, SKY, A0V_AB, A0V_ONOFF, STELLAR_AB, STELLAR_ONOFF, EXTENDED_AB, EXTENDED_ONOFF
+FLAT ON/OFF, FLAT, 11, 1, 30.000000, FLAT,11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30, OFF OFF OFF OFF OFF OFF OFF OFF OFF OFF ON ON ON ON ON ON ON ON ON ON
+ , TAR, 59sky, 1, 300.000000, SKY,59, A
+HR 1482, STD, 39, 1, 60.000000, A0V_AB, 39 40 41 42, A B B A
+GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
 GJ 281, TAR, 1, 1, 600.000000, STELLAR_AB, 1060 2060, A B
 GJ 281, TAR, 1, 1, 600.000000, STELLAR_AB, 1061 2060, B A
 GJ 281, TAR, 1, 1, 600.000000, STELLAR_AB, 1062 2062, B A
 GJ 281, TAR, 1, 1, 600.000000, STELLAR_AB, 1063 2062, A B
 ```
-Additional fits file are also made with 10 & 20 in-front of the OBSIDS numbers.\
-One or more `.sh` bash script are generated under `./run_sh/`, one can run them via `bash GJ281_run_igrins1.sh`.
+Additional fits file are also made with 10 & 20 in-front of the OBSIDS numbers.
+
+  * One or more `.sh` bash script are generated under `./run_sh/`. Run them via `bash GJ281_run_igrins1.sh`.
+> Tips: Open/login with muti-terminal and run `bash GJ281_run_igrinsX.sh` one by one in each terminal to save time.
 
 **Note that** depends on how you setup your environment, line 10 in `./functions/run_IGRINS.py` might need to be changed.\
 The default is `fh.write("source activate igr-pipe\n")`, one might need to change `source` to `conda`, or change `igr-pipe` to their environment names.
 
-* Getting the **input** data for ``IGRINS RV``\
+
+### Muti-RVs Per Night
+If you have an intense observation on a target per night, like in the `./temp` file with:
+```python
+GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63 64 65 66 67 68 69 70 71, A B B A A B B A A B B A
+```
+you can modify it to:
+```python
+GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
+GJ 281, TAR, 64, 54, 600.000000, STELLAR_AB,64 65 66 67, A B B A
+GJ 281, TAR, 68, 54, 600.000000, STELLAR_AB,68 69 70 71, A B B A
+```
+This will help generate three RVs instead of one RV in the ``IGRINS RV``.
+
+  * Then you can run `plp_main_step1.py` like the normal run.
+
+> Note that for the **Muti-RVs Per Night**, files under `./recipes/[target_name]_recipes/` is important for ``IGRINS RV`` to track the split you did in the later process.
+
+
+## Getting the **input** data for ``IGRINS RV``
 After seeing the `IGRINS Pipeline Finished` print out, we are ready for plp_main_step2.py\
 Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`\
 Move the entire folder, the `./[target_name]` under `igrins_rv/input/`, and you are ready to get RVs out from your data!

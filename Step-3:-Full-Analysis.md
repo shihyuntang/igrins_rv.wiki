@@ -1,17 +1,15 @@
 
-
+***
+*Performs a full analysis of each target star observation to produce accurate and precise RVs.*
 ***
 
-_Performs a full analysis of each target star observation to produce accurate and precise RVs._
-
-***
 Now, all the wavelength regions defined in Step 1 are used, and the code analyzes each exposure that is part of a given observation separately (this allows estimates of the RV uncertainties). In other words, if a star is observed with the ABBA beam pattern, Step 2 analyzes one spectrum made from the combination of the four exposures, while Step 3 analyzes each A and B separately. 
 
 Unless the target vsini is already known to high accuracy, an initial run of Step 3 in which vsini is allowed to vary is required. This will provide an estimate of vsini, which will then be plugged in as a fixed value in the second run of Step 3. 
 
 Even if vsini is already known, it is recommended to run Step 3 twice, as it allows the user to confirm that RVs between consecutive runs have converged within the calculated uncertainties. Additional runs may be necessary depending on the quality of the observed spectra and the vsini of the target star. 
 
-Like Step 2, this code can be run on both RV standard stars and stars where RV variability is expected. The difference appears in how you specify the keywords -mode, -g, -gS, and/or -gX. Note that these keywords also allow you to easily use the RV results of a previous Step 3 run as the input RV guesses for a new run.
+Like Step 2, this code can be run on both RV standard stars and stars where RV variability is expected. The difference appears in how you specify the keywords `-mode`, `-g`, `-gS`, and/or `-gX`. Note that these keywords also allow you to easily use the RV results of a previous Step 3 run as the input RV guesses for a new run.
 
 ### The terminal command
 Call as:
@@ -26,9 +24,6 @@ With keywords
 * -gS : For TAR star. Source for list of initial RV guesses. 'init' = Initguesser_results_X = past Step 2 result OR 'rvre' = RV_results_X = past Step 3 result
 * -gX : For TAR star. The number, X, under ./*targname/Initguesser_results_X or ./*targname/RV_results_X, that you wish to use. Prefix determined by -gS.
 * -nAB : Specifies minimum number of separte A/B exposures within a set for a given observation (ensures accuracy of uncertainy estimates). Default = 2 for STD, 3 for TAR
-
-
-
 
 * -HorK : Specifies which band to process, default = K 
 * -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)

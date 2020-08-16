@@ -1,6 +1,6 @@
-Setting up and running **igrins_rv** is easy if you have **Conda** installed!\
+Setting up and running ``IGRINS RV`` is easy if you have **Conda** installed!\
 
-NOTE:The current version (v0.9) of **igrins_rv** has only been tested on Ubuntu machines...
+NOTE:The current version (v0.9) of ``IGRINS RV`` has only been tested on Linux machines...
 
 ***
 
@@ -11,7 +11,7 @@ You can use a single command to setup an environment with all needed packages (e
 `--> conda env create` \
 (using the environment.yml file)
 
-This will create an environment called "igrins_rv". You can use\
+This will create an environment called ``igrins_rv``. You can use\
 `--> conda info --envs`\
 to check all available environments.
 
@@ -25,7 +25,7 @@ If you are successful, your command line will look like\
 `(igrins_rv) -->`
 
 ### Manual package installation
-If you do not have **Conda**, the basic requirement for running **igrins_rv**\
+If you do not have **Conda**, the basic requirement for running ``IGRINS RV``\
 is with python.3.7 or later, and following packages/versions:\
 * python=3.7
 * matplotlib=3.1.3
@@ -42,8 +42,8 @@ is with python.3.7 or later, and following packages/versions:\
 
 ## Packages installation (part 2) - **Telfit**
 
-**igrins_rv** comes with the files for Telfit, but they need to be installed.\
-Note that the original Telfit pkg is available on https://github.com/kgullikson88/Telluric-Fitter, but the files that come with **igrins_rv** are modified, such that one line in ./src/TelluricFitter.py is different:
+``IGRINS RV`` comes with the files for Telfit, but they need to be installed.\
+Note that the original ``Telfit` package is available on https://github.com/kgullikson88/Telluric-Fitter, but the files that come with ``IGRINS RV`` are modified, such that one line in ./src/TelluricFitter.py is different:
 ```python
 line 672: resolution=None, vac2air=self.air_wave) 
 ```
@@ -52,7 +52,7 @@ becomes:
 line 672: resolution=None, vac2air=False) 
 ```
 
-**To install Telfit:**\
+**To install ``Telfit``:**\
 First, check your machine's gcc version with\
 `--> gcc --version`\
 Telfit will not work with versions later than v9.X.X. We are not sure about v8.X.X, but v5.5.0 & v7.5.0 have been tested and work fine.
@@ -101,7 +101,7 @@ This line will unzip again the problematic file that we just fix in (1), so remo
 
 
 ## Packages installation (part 3) - **igrins plp**
-To enable error estimation, igrins_rv cannot get RVs from the 1D spectra reduced by igrins plp v2.2 from muti-exposure.\
-Thus, one will alway need to re-run igrins plp.
-Download or clone igrins plp v2.2 at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).
+To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra reduced by ``igrins plp v2.2`` from muti-exposure.\
+Thus, one will alway need to re-run ``igrins plp``.
+Download or clone ``igrins plp v2.2`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).
 See [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra) for more detail.

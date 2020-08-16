@@ -40,7 +40,7 @@ is with python.3.7 or later, and following packages/versions:\
 * via pip: pysynphot=0.9.14
 
 
-## Packages installation (part 2) - **Telfit**
+## Packages installation (part 2) - ``Telfit``
 
 ``IGRINS RV`` comes with the files for Telfit, but they need to be installed.\
 Note that the original ``Telfit` package is available on https://github.com/kgullikson88/Telluric-Fitter, but the files that come with ``IGRINS RV`` are modified, such that one line in ./src/TelluricFitter.py is different:
@@ -100,7 +100,7 @@ This line will unzip again the problematic file that we just fix in (1), so remo
 3. Rerun `(igrins_rv) --> python setup.py install`
 
 
-## Packages installation (part 3) - **igrins plp**
+## Packages installation (part 3) - ``igrins plp``
 To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra reduced by ``igrins plp v2.2`` from muti-exposure.\
 Thus, one will alway need to re-run ``igrins plp``.
 Download or clone ``igrins plp v2.2`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).

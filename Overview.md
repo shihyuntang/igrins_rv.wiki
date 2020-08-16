@@ -15,7 +15,7 @@ where X is the step number (0-3) and information on the keywords for the step ca
 The -h command here means --help.
 
 ---
-[<-- Previous Step: Overview](https://github.com/shihyuntang/igrins_rv/wiki/Overview)
+[<-- Previous Step: Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation)
 &nbsp; &nbsp; &nbsp; &nbsp;
 [--> next Step: Input-1D-spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra)
 

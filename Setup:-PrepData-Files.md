@@ -31,7 +31,8 @@ Most of these columns are self-explanatory. "tag" refers to the filenumber; if y
 
 **night** means something more like "observation": a subset of data that corresponds to one independent RV measurement. This is not necessarily synonymous with a night in the normal sense of the word, as **an actual night of data on a target can be split up into multiple observations**, as often happens with intense RV monitoring campaigns and/or expected short-period signals. 
 
-**Separate observations within a night** are designated with a subscript. For instance, the first file above could have instead looked like:
+#### Muti-RVs Per Night
+Separate observations within a night are designated with a subscript. For instance, the first file above could have instead looked like:
 
 ```python
 night beam tag mjd facility airmass bvc
@@ -57,7 +58,8 @@ Only one A0 observation corresponds to each night (actual night). **temp** refer
 
 Note that for McDonald data, "NOINFO" is filled in some A0 columns because the information is not provided in the fits file headers. Such a night would still be used, but these parameters would be allowed to vary. However, "NA" means no A0 star was observed, and *igrins_rv* will automatically skip over such an observation and refuse to analyze it.
 
-## The terminal command for step0.py (!!only for user having IGRINS Observation MASTERLOG!!)
+## The terminal command for step0.py 
+**(!!only for user having IGRINS Observation MASTERLOG!!)**
 
 Call as:
 ```python

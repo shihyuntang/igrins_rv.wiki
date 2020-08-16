@@ -24,11 +24,11 @@ These can generally be applied to stars of the same log(g) and a Teff within a f
 
 If you would like to supply your own template, the filename must follow the convention ``syntheticstellar_[band]band_T[temp]_logg[logg].txt``, the file must be placed in ``./Engine/syn_template/`` , and the file itself must follow the format:
 
-'''python
+```python
  #      wave           flux
        19380.000      0.99825212
        19380.036      0.99824445
        19380.073      0.99823262
-'''
+```
 
 with the same first line listed here, followed by the (air) wavelength in angstroms and the normalized flux. There should be no trailing blank lines at the end of the file.

@@ -1,13 +1,12 @@
 
 
 ***
-
-_Required if the average RV of the target star is unknown to > 5 km/s precision. Performs an abbreviated analysis of the target star observations in order to converge to coarsely accurate RVs, which will be used as starting points for the more precise analysis in the next step; simultaneously does the same for target star's vsini. Only a single echelle region is used, and all separate exposures for a given observation are combined into one higher S/N spectrum before fitting occurs._
-
+*Required if the average RV of the target star is unknown to > 5 km/s precision. Performs an abbreviated analysis of the target star observations in order to converge to coarsely accurate RVs, which will be used as starting points for the more precise analysis in the next step; simultaneously does the same for target star's vsini. Only a single echelle region is used, and all separate exposures for a given observation are combined into one higher S/N spectrum before fitting occurs.*
 ***
-It is recommended that the user choose the most precise of the wavelength regions defined in Step 1 for Step 2. This can be specified in the -l_use keyword.
 
-This code can be run on both RV standard stars and stars where RV variability is expected. The difference appears in how you specify the keywords -g and/or -gX. Note that these keywords also allow you to easily use the RV results of a previous Step 2 run as the input RV guesses for a new run.
+It is recommended that the user choose the most precise of the wavelength regions defined in Step 1 for Step 2. This can be specified in the `-l_use` keyword.
+
+This code can be run on both RV standard stars and stars where RV variability is expected. The difference appears in how you specify the keywords `-g` and/or `-gX`. Note that these keywords also allow you to easily use the RV results of a previous Step 2 run as the input RV guesses for a new run.
 
 
 ### The terminal command

@@ -86,3 +86,6 @@ Then call as:
 (igrins_rv) --> python main_step0_s.py [target name]
 ```
 
+> After this step, **Muti-RVs Per Night** runs just like the normal run.
+
+

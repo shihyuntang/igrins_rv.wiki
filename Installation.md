@@ -73,6 +73,32 @@ Then, you can use\
 `--> condo list`\
 to check if Telfit installed successfully.
 
+**Known BUGs during the installation of ``TelFit``**
+If you see error like:
+```
+  File "setup.py", line 223, in MakeLBLRTM
+    subprocess.check_call(["make", "-f", "make_lblrtm", make_str], cwd="{}lblrtm/build".format(TELLURICMODELING))
+  File "/usr/lib/python2.7/subprocess.py", line 541, in check_call
+    raise CalledProcessError(retcode, cmd)
+subprocess.CalledProcessError: Command '['make', '-f', 'make_lblrtm', 'linuxGNUsgl']' returned non-zero exit status 2
+```
+during the installation, don't panic! This is a well know issue and been discussed on https://github.com/kgullikson88/Telluric-Fitter/issues/15.\
+The work around for this are:
+1. Open `~/.TelFit/lblrtm/srclblatm.f90`, and at line 7555 position 31. Change 
+```
+IF (RANGEI .LT. DR) STOP'STOPPED IN FNDPTH' 
+--> IF (RANGEI .LT. DR) STOP 'STOPPED IN FNDPTH'
+```
+A missing **space** between *STOP* and *'STOPPED'*.
+
+2. Open `Telluric-Fitter-master/setup.py` and commented out line 211, 
+```
+subprocess.check_call(["tar", "-xzf", '{}{}'.format(TELLURICMODELING, fname), '-C', TELLURICMODELING])
+```
+This line will unzip again the problematic file that we just fix in (1), so remove/commented it out.
+
+3. Rerun `(igrins_rv) --> python setup.py install`
+
 
 ## Packages installation (part 3) - **igrins plp**
 To enable error estimation, igrins_rv cannot get RVs from the 1D spectra reduced by igrins plp v2.2 from muti-exposure.\

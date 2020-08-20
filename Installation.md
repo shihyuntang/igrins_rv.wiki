@@ -128,3 +128,5 @@ Thus, one will alway need to re-run ``igrins plp``.
 Download or clone ``igrins plp v2.2`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).
 See [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra) for more detail.
 
+> If you already have ``igrins plp v2.2`` on your machine, you can just download `plp_main_step1.py`, `plp_main_step2.py`, and `plp_main_step2_s.py`. Put these three `.py` files at the same level as the `igr_pipe.py`.
+

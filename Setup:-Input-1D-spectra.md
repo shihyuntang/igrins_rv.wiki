@@ -71,7 +71,10 @@ This will help generate three RVs instead of one RV in the ``IGRINS RV``.
 
 
 ## Getting the **input** data for ``IGRINS RV``
-After seeing the `IGRINS Pipeline Finished` print out, we are ready for plp_main_step2.py\
+After seeing the `IGRINS Pipeline Finished` print out, we are ready for `plp_main_step2.py` or `plp_main_step2_s.py`.
+* `plp_main_step2.py` for **normal** usage
+* `plp_main_step2_s.py` for **Muti-RVs Per Night** usage
+
 Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`\
 Move the entire folder, the `./[target_name]` under `igrins_rv/input/`, and you are ready to get RVs out from your data!
 

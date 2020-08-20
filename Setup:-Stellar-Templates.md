@@ -32,3 +32,5 @@ If you would like to supply your own template, the filename must follow the conv
 ```
 
 with the same first line listed here, followed by the (air) wavelength in angstroms and the normalized flux. There should be no trailing blank lines at the end of the file.
+
+> !!Note that the synthetic spectra needed to be flattened before putting into use!!

@@ -1,6 +1,6 @@
 Welcome to the ``IGRINS RV`` wiki page!\
 This Wiki page in currently under construction...
-``IGRINS RV`` is not public available!
+``IGRINS RV`` is **NOT fully** public available yet!
 
 News:\
 **2020/08/04: ``IGRINS RV`` v0.9-beta.1 public beta is under internal review and testing!!**\

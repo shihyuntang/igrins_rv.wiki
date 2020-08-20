@@ -1,5 +1,8 @@
 ***
-*For a detailed understanding of how `IGRINS RV` works and how it should be run, **it is highly recommended that the user reads the associated paper, [Coming soon]().*
+
+*For a detailed understanding of how `IGRINS RV` works and how it should be run,\
+it is **HIGHLY** recommended that the user reads the associated paper, [Coming soon]().*
+
 ***
 
 

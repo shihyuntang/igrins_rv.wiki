@@ -6,7 +6,6 @@ To make uncertainty estimates for the radial velocity measurements, each nodding
 
 Download or clone the [shihyuntang/plp](https://github.com/shihyuntang/plp) to help you quickly generate all the input fits needed for ``IGRINS RV``.
 
-
 ***
 
 
@@ -15,8 +14,10 @@ Because we only modify the **input raw fits data** and the **input of the recipe
 
 > If you already have ``igrins plp v2.2`` on your machine, you can just download `plp_main_step1.py`, `plp_main_step2.py`, and `plp_main_step2_s.py`. Put these three `.py` files at the same level as the `igr_pipe.py`.
 
+> You can follow the step by step tutorials below with example data given under the `./indata/20170216`
+
 ## Modify the raw data and make new recipe
-  * place your `.temp` recipe file under `./recipes/[target_name]_recipes/`. \
+  * place your `.temp` recipe file under `./recipes/[target_name]_recipes/`. 
 An example:
 ```python
 OBJNAME, OBJTYPE, GROUP1, GROUP2, EXPTIME, RECIPE, OBSIDS, FRAMETYPES

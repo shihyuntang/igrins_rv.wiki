@@ -12,6 +12,8 @@
 
 **If you DO NOT have a copy of the IGRINS Observation MASTERLOG:** You cannot run Step 0, but must make the PrepData files yourself. Details on their contents and format are given below.
 
+> Six nights of GJ281 example data are provided under the `./Example/20170216`
+
 Each target star run with ``IGRINS RV`` requires two PrepData files, **PrepData_targ_[target name].txt** and **PrepData_A0_[target name].txt**. 
 
 ### PrepData_targ_[target name].txt:
@@ -32,16 +34,20 @@ Most of these columns are self-explanatory. "tag" refers to the filenumber; if y
 **night** means something more like "observation": a subset of data that corresponds to one independent RV measurement. This is not necessarily synonymous with a night in the normal sense of the word, as **an actual night of data on a target can be split up into multiple observations**, as often happens with intense RV monitoring campaigns and/or expected short-period signals. 
 
 #### Muti-RVs Per Night
-Separate observations within a night are designated with a subscript. For instance, the first file above could have instead looked like:
+Separate observations within a night are designated with a subscript (same as the folder name). For instance, you will have something looks like:
 
 ```python
 night beam tag mjd facility airmass bvc
-20141123_01 A 0142 2456986.0135894674 McDonald 1.2989 22.851453
-20141123_01 B 0143 2456986.0145989231 McDonald 1.2994 22.850274
-20141123_02 A 0144 2456986.0150596066 McDonald 1.3051 22.848429
-20141123_02 B 0145 2456986.0154691237 McDonald 1.3089 22.847463
+20150106_0149 A 0149 2457029.9265153473 McDonald 1.4871 27.3745831555766
+20150106_0149 B 0150 2457029.9285176853 McDonald 1.4699 27.37153633180943
+20150106_0149 A 0151 2457029.9300917825 McDonald 1.4568 27.36910835711791
+20150106_0149 B 0152 2457029.9317816086 McDonald 1.4424 27.36646996299804
+20150106_0153 A 0153 2457029.932753843 McDonald 1.4348 27.364937191253112
+20150106_0153 B 0154 2457029.934189051 McDonald 1.4235 27.36265485322817
+20150106_0153 A 0155 2457029.93503397 McDonald 1.417 27.361300351103434
+20150106_0153 B 0156 2457029.936399722 McDonald 1.4067 27.359093905922283
 ```
-This splitting can be done somehow...shih-yun....?
+
 
 
 ### PrepData_A0_[target name].txt:

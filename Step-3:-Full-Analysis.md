@@ -3,11 +3,11 @@
 *Performs a full analysis of each target star observation to produce accurate and precise RVs.*
 ***
 
-Now, all the wavelength regions defined in Step 1 are used, and the code analyzes each exposure that is part of a given observation separately (this allows estimates of the RV uncertainties). In other words, if a star is observed with the ABBA beam pattern, Step 2 analyzes one spectrum made from the combination of the four exposures, while Step 3 analyzes each A and B separately. 
+Now, all the wavelength regions defined in Step 1 are used, and the code analyzes each exposure that is part of a given observation separately (this allows estimates of the RV uncertainties). In other words, if a star is observed with the ABBA beam pattern, Step 2 analyzes one spectrum made from the combination of the four observations, while Step 3 analyzes each A and B separately. 
 
 Unless the target vsini is already known to high accuracy, an initial run of Step 3 in which vsini is allowed to vary is required. This will provide an estimate of vsini, which will then be plugged in as a fixed value in the second run of Step 3. 
 
-Even if vsini is already known, it is recommended to run Step 3 twice, as it allows the user to confirm that RVs between consecutive runs have converged within the calculated uncertainties. Additional runs may be necessary depending on the quality of the observed spectra and the vsini of the target star. 
+If the user seeks the best possible RV uncertainty estimates, or if their target star has a relatively high vsini (> 10 km/s), they must run Step 3 once with vsini held fixed at its estimated value and once with vsini held fixed at this value plus or minus one sigma. The minor differences in the RVs of the two runs (as low as < 1 m/s and as high as 5 m/s) can then be incorporated into the final uncertainties through Step 4. If vsini is already well-known, it is not necessary to run Step 3 more than once, as the code fully converges to the final RVs (within uncertainty) through just one run. 
 
 Like Step 2, this code can be run on both RV standard stars and stars where RV variability is expected. The difference appears in how you specify the keywords `-mode`, `-g`, `-gS`, and/or `-gX`. Note that these keywords also allow you to easily use the RV results of a previous Step 3 run as the input RV guesses for a new run.
 

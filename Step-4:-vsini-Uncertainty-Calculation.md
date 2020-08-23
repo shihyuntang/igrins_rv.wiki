@@ -3,7 +3,7 @@
 *Updates RV uncertainty estimates to take into account uncertainty in vsini.*
 ***
 
-This step takes two runs of Step 3, one with vsini held fixed at the best guess value and one with vsini held fixed at the best guess value plus or minus one sigma, and uses the difference between the two to produce updated RVs and uncertainties. For the most part, the uncertainties should change little (~1 m/s), but for high vsini (>~ 15 km/s) objects, they may increase by ~5 m/s or so.
+This step takes two runs of Step 3, one with vsini held fixed at the best guess value and one with vsini held fixed at the best guess value plus or minus one sigma, and uses the difference between the two to produce updated RVs and uncertainties. For the most part, the uncertainties should change little (1 m/s), but for high vsini (> 15 km/s) objects, they may increase by ~5 m/s or so.
                                      
 
 ### The terminal command

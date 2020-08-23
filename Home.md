@@ -18,6 +18,7 @@ Please read all of the following in order before running ``IGRINS RV``.:
    * [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling)
    * [Step 2: Initial Convergence](https://github.com/shihyuntang/igrins_rv/wiki/Step-2:-Initial-Convergence)
    * [Step 3: Full Analysis](https://github.com/shihyuntang/igrins_rv/wiki/Step-3:-Full-Analysis)
+   * [Step 4: vsini Uncertainty Calculation](https://github.com/shihyuntang/igrins_rv/wiki/Step-4:-vsini-Uncertainty-Calculation)
 * [FAQ](https://github.com/shihyuntang/igrins_rv/wiki/FAQ)
 
 

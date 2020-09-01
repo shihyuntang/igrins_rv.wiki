@@ -65,15 +65,17 @@ line 672: resolution=None, vac2air=False)
 ```
 
 **To install ``Telfit``:**\
-First, check your machine's gcc version with
+First, check your machine's gcc & gfortran version with
 ```
 gcc --version
+gfortran --version
 ```
 Telfit will not work with versions later than v9.X.X. We are not sure about v8.X.X, but v5.5.0 & v7.5.0 have been tested and work fine.
 
-Also, Telfit only recognizes "gcc", so please make sure the installed gcc is callable by 
+Also, Telfit only recognizes "gcc" & "gfortran", so please make sure the installed gcc is callable by 
 ```
 gcc
+gfortran
 ```
 
 If you intend to use more the 6 threads to run this pipeline, we recommend you go to Telfit's `setup.py`, and modify 

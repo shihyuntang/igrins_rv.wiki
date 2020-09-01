@@ -90,7 +90,7 @@ Now, enter the `igrins_rv` environment (within which Telfit must be installed) a
 
 Then, you can use
 ```
-condo list
+conda list
 ```
 to check if Telfit installed successfully.
 

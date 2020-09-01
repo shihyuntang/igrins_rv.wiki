@@ -107,7 +107,7 @@ subprocess.CalledProcessError: Command '['make', '-f', 'make_lblrtm', 'linuxGNUs
 ```
 during the installation, don't panic! This is a well know issue and been discussed on https://github.com/kgullikson88/Telluric-Fitter/issues/15.\
 The work around for this are:
-1. Open `~/.TelFit/lblrtm/srclblatm.f90`, and at line 7555 position 31. Change 
+1. Open `~/.TelFit/lblrtm/src/lblatm.f90`, and at line 7555 position 31. Change 
 ```
 IF (RANGEI .LT. DR) STOP'STOPPED IN FNDPTH' 
 --> IF (RANGEI .LT. DR) STOP 'STOPPED IN FNDPTH'

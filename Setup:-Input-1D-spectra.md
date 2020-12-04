@@ -1,15 +1,13 @@
 ***
 To enable error estimation, ``IGRINS RV`` **cannot** get RVs from the 1D spectra reduced by [igrins plp v2.2](https://github.com/igrins/plp). **You will need the raw fits file**.
 
-To make uncertainty estimates for the radial velocity measurements, ``IGRINS RV`` analyzes each observation from an exposure (a nodding sequence) separately and calculates an RV from each. When it comes to data reduction, this is done by placing a dark frame in place of either the B frame (for an A extraction) or the A frame (for a B extraction) raw data, and then modifying the "recipe" for the ``igrins plp v2.2`` to take these modified fits raw data in.
-
-Download or clone the [shihyuntang/plp](https://github.com/shihyuntang/plp) to help you quickly generate all the input fits needed for ``IGRINS RV``.
+To make uncertainty estimates for the radial velocity measurements, ``IGRINS RV`` analyzes each observation from an exposure (a nodding sequence) separately and calculates an RV from each. When it comes to data reduction, this is done by adding the ``--frac-slit`` command flag for A0 standard and the science target during reduction.
 
 ***
 
 
 ## Running IGRINS pipeline version 2.2 (plp v2.2)
-Because we are only modifying the **input raw fits data** and the **input of the recipe**, the first step is to make sure that ``plp v2.2`` is able to run on your machine. See [https://github.com/igrins/plp/wiki/How-to-run-pipeline](https://github.com/igrins/plp/wiki/How-to-run-pipeline) for more detail. 
+Because we are only modifying **input of the recipe**, the first step is to make sure that ``plp v2.2`` is able to run on your machine. See [https://github.com/igrins/plp/wiki/How-to-run-pipeline](https://github.com/igrins/plp/wiki/How-to-run-pipeline) for more detail. 
 
 > If you already have ``igrins plp v2.2`` on your machine, you can just download `plp_main_step1.py`, `plp_main_step2.py`, and `plp_main_step2_s.py`. Put these three `.py` files at the same level as the `igr_pipe.py`.
 
@@ -29,22 +27,26 @@ GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
 (also provided under: `./recipes/GJ281_recipes/20170216.recipes.tmp`)
 
   * run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`\
-This step will generate a new recipe file `20170216.recipes` with additional rows appended for your target like:
+This step will generate a new recipe file `20170216.recipes` that separate the ABBA nodding into two pairs of AB and BA:
 ```python
 OBJNAME, OBJTYPE, GROUP1, GROUP2, EXPTIME, RECIPE, OBSIDS, FRAMETYPES
 # Available recipes : FLAT, THAR, SKY, A0V_AB, A0V_ONOFF, STELLAR_AB, STELLAR_ONOFF, EXTENDED_AB, EXTENDED_ONOFF
 FLAT ON/OFF, FLAT, 11, 1, 30.000000, FLAT,11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30, OFF OFF OFF OFF OFF OFF OFF OFF OFF OFF ON ON ON ON ON ON ON ON ON ON
  , TAR, 59sky, 1, 300.000000, SKY,59, A
 HR 1482, STD, 39, 1, 60.000000, A0V_AB, 39 40 41 42, A B B A
-GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
-GJ 281, TAR, 1, 1, 600.000000, STELLAR_AB, 1060 2060, A B
-GJ 281, TAR, 1, 1, 600.000000, STELLAR_AB, 1061 2060, B A
-GJ 281, TAR, 1, 1, 600.000000, STELLAR_AB, 1062 2062, B A
-GJ 281, TAR, 1, 1, 600.000000, STELLAR_AB, 1063 2062, A B
+GJ 281, TAR, 60, 1, 600.000000, STELLAR_AB, 60 61, A B
+GJ 281, TAR, 62, 1, 600.000000, STELLAR_AB, 62 63, B A
 ```
-Additional fits file are also made with 10 & 20 in-front of the OBSIDS numbers.
 
-  * One or more `.sh` bash script are generated under `./run_sh/`. Run them via `bash GJ281_run_igrins1.sh`.
+  * One or more `.sh` bash script are generated under `./run_sh/`. Run them via `bash GJ281_run_igrins1.sh`.\
+The A and B separated spectra are obtain by these commands:
+```bash
+  python igr_pipe.py a0v-ab $UTDATE --basename-postfix="_A" --frac-slit="0,0.5"
+  python igr_pipe.py a0v-ab $UTDATE --basename-postfix="_B" --frac-slit="0.5,1"
+  python igr_pipe.py stellar-ab $UTDATE --basename-postfix="_A" --frac-slit="0,0.5"
+  python igr_pipe.py stellar-ab $UTDATE --basename-postfix="_B" --frac-slit="0.5,1"
+```
+
 > Tips: Open/login with muti-terminal and run `bash GJ281_run_igrinsX.sh` one by one in each terminal to save time.
 
 **Note that** depending on how you setup your environment, line 10 in `./functions/run_IGRINS.py` might need to be changed.\

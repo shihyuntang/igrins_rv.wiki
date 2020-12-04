@@ -9,7 +9,7 @@ NOTE:The current versions (v0.9.X) of ``IGRINS RV`` has only been tested on Linu
 First, download/clone igrins_rv from github and extract it to the directory of your choice. Then cd to the directory. 
 
 ### Package installation with conda
-You can use a single command to setup an environment with all needed packages (except Telfit):
+You can use a single command to setup an environment with all needed packages (except ``Telfit``):
 ```
 conda env create
 ```

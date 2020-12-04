@@ -13,7 +13,7 @@ You can use a single command to setup an environment with all needed packages (e
 ```
 conda env create
 ```
-(using the environment.yml file)
+(using the **environment.yml** file)
 
 This will create an environment called ``igrins_rv``. You can use
 ```
@@ -54,7 +54,7 @@ is with python.3.7 or later, and following packages/versions:\
 
 ## Packages installation (part 2) - ``Telfit``
 
-``IGRINS RV`` comes with the files for Telfit, but they need to be installed.\
+``IGRINS RV`` comes with the files for ``Telfit``, but they need to be installed.\
 Note that the original `Telfit` package is available on https://github.com/kgullikson88/Telluric-Fitter, but the files that come with ``IGRINS RV`` are modified, such that one line in ``./src/TelluricFitter.py`` is different:
 ```python
 line 672: resolution=None, vac2air=self.air_wave) 
@@ -65,14 +65,14 @@ line 672: resolution=None, vac2air=False)
 ```
 
 **To install ``Telfit``:**\
-First, check your machine's gcc & gfortran version with
+First, check your machine's **gcc** & **gfortran** version with
 ```
 gcc --version
 gfortran --version
 ```
-Telfit will not work with versions later than v9.X.X. We are not sure about v8.X.X, but v5.5.0 & v7.5.0 have been tested and work fine.
+Currently, ``Telfit`` cannot not work under versions later than v9.X.X. We are not sure about v8.X.X, but v5.5.0 & v7.5.0 have been tested and work fine.
 
-Also, Telfit only recognizes "gcc" & "gfortran", so please make sure the installed gcc is callable by 
+Also, ``Telfit`` only recognizes "gcc" & "gfortran", so please make sure the installed gcc is callable by 
 ```
 gcc
 gfortran
@@ -128,7 +128,7 @@ This line will unzip again the problematic file that we just fix in (1), so remo
 
 ## Packages installation (part 3) - ``igrins plp``
 To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra reduced by ``igrins plp v2.2`` from muti-exposure.\
-Thus, one will alway need to re-run ``igrins plp``.
+Thus, one will alway need to re-run ``igrins plp`` to get separated A and B frame 1D spectra.
 Download or clone ``igrins plp v2.2`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).
 See [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra) for more detail.
 

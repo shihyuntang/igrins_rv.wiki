@@ -31,6 +31,6 @@ If you would like to supply your own template, the filename must follow the conv
        19380.073      0.99823262
 ```
 
-with the same first line listed here, followed by the (vaccuum) wavelength in angstroms and the normalized flux. There should be no trailing blank lines at the end of the file.
+with the same first line listed here, followed by the (vacuum) wavelength in angstroms and the normalized flux. There should be no trailing blank lines at the end of the file.
 
 > !!Note that the synthetic spectra needed to be flattened before putting into use!!

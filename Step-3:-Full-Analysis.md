@@ -30,11 +30,11 @@ With keywords
 * -SN : Spectrum S/N quality cut. Spectra with median S/N below this will not be analyzed. Default = 50 
 * -i : Initial vsini guess (km/s)
 * -v : Range of allowed vsini variation during optimization (if set to zero vsini will be held constant), default = 5.0 km/s
-* -t : Stellar template. Pick from 'synthetic' or 'livingston'. Default = 'synthetic'
+* -t : Stellar template. Pick from 'synthetic', 'PHOENIX', or 'livingston'. Default = 'synthetic'
 * -temp : Synthetic stellar template Teff (K). See ./Engine/syn_template for all those available.
 * -logg : Synthetic stellar template log(g) (cgs). See ./Engine/syn_template for all those available.
 * -abs_out : Set to 'REL' for more precise, relative RVs (default); set to 'ABS' for slightly less precise absolute RVs.
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
 * -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder
 * -plot : If set, will generate plots of A0 fitting results under ./Output/A0Fits/*target/fig/
-* -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots under ./Temp/Debug/*target_*band/main_step1
+* -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots

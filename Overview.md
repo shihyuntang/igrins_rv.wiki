@@ -7,7 +7,7 @@ it is **HIGHLY** recommended that the user reads the associated paper, [Coming s
 
 Example data files are provided for user to follow the step by step tutorials below.
 
-**igrins_rv** is divided into three main steps: Telluric Modelling, Initial Convergence, and Analysis. There are also two other steps that me be run, depending on the user and their science. Each step is provided in the package as a separate file and can be run from the command line with keywords specifying all relevant information.
+**igrins_rv** is divided into three main steps: **Telluric Modeling**, **Initial Convergence**, and **Analysis**. There are also two other steps that can be run, depending on the user and their science. Each step is provided in the package as a separate file and can be run from the command line with keywords specifying all relevant information.
 
 All steps are run as 
 ```

@@ -1,7 +1,7 @@
 
 
 ***
-*Required if the average RV of the target star is unknown to > 5 km/s precision. Performs an abbreviated analysis of the target star observations in order to converge to coarsely accurate RVs, which will be used as starting points for the more precise analysis in the next step; simultaneously does the same for target star's vsini. Only a single echelle region is used, and all separate exposures for a given observation are combined into one higher S/N spectrum before fitting occurs.*
+*Required if the average RV of the target star is unknown to > 5 km/s precision. Performs an abbreviated analysis of the target star observations in order to converge to coarsely accurate RVs, which will be used as starting points for the more precise analysis in the next step; simultaneously does the same for target star's vsini. Only a single echelle region is used.*
 ***
 
 It is recommended that the user choose the most precise of the wavelength regions defined in Step 1 for Step 2. This can be specified in the `-l_use` keyword.
@@ -31,4 +31,4 @@ With keywords
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
 * -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder
 * -plot : If set, will generate plots of A0 fitting results under ./Output/A0Fits/*target/fig/
-* -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots under ./Temp/Debug/*target_*band/main_step1
+* -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots

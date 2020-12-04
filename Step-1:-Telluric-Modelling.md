@@ -31,4 +31,4 @@ With keywords
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
 * -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder
 * -plot : If set, will generate plots of A0 fitting results under ./Output/A0Fits/*target/figs_HorK/
-* -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots under ./Temp/Debug/*target_*band/main_step1
+* -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots

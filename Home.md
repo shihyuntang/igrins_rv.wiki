@@ -3,7 +3,9 @@ This Wiki page in currently under construction...
 ``IGRINS RV`` is **NOT fully** public available yet!
 
 News:\
-**2020/08/04: ``IGRINS RV`` v0.9-beta.1 public beta is under internal review and testing!!**\
+**2020/12/05: igrins_rv v0.9.5-beta.1 public beta is under internal review and testing!!**\
+------------>  update with moding the flux suppression effect\
+2020/08/04: ``IGRINS RV`` v0.9-beta.1 public beta is under internal review and testing!!\
 2020/06/23: ``IGRINS RV`` v0.85 is under internal review.. will come to public soon!!
 
 

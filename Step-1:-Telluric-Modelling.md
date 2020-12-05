@@ -1,6 +1,6 @@
 
 ***
-*Defines the wavelength regions to be analyzed; generates a synthetic, high-resolution telluric template for use in later model fits on a night by night basis.*
+*Defines the wavelength regions to be analyzed; generates a synthetic, high-resolution telluric template for use in later model fits on a night by night and frame by frame (i.e. A vs B) basis.*
 ***
 
 ###  Defining analysis regions
@@ -16,7 +16,7 @@ To use your own wavelength regions, go to `./Input/UseWv/` and create your own `
 
 
 ###  Generating telluric templates
-The bus mostly drives itself here, with nothing required beyond the PrepData files and the wavelength regions.
+The bus mostly drives itself here, with nothing required beyond the PrepData files and the wavelength regions. IGRINS RV will process all the B frames first for all orders and nights, then all the A frames.
 
 ### The terminal command
 Call as:
@@ -29,6 +29,7 @@ With keywords
 * -HorK : Specifies which band to process, default = K 
 * -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
+* -SN: Specifies spectrum S/N quality cut. Spectra with median S/N below this will not be analyzed. Default = 50
 * -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder
 * -plot : If set, will generate plots of A0 fitting results under ./Output/A0Fits/*target/figs_HorK/
 * -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots

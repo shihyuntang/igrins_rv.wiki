@@ -24,7 +24,7 @@ Call as:
 (igrins_rv) --> python main_step1.py [target name] [keywords]
 ```
 
-With keywords
+With keywords (bold keywords are required):
 
 * -HorK : Specifies which band to process, default = K 
 * -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)

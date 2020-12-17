@@ -17,3 +17,5 @@ With keywords
 * -run1 : First step3 run that will be used, the one with vsini held fixed AT THE BEST GUESS. Takes the string that suffixes 'RV_results_', e.g. for 'RV_results_1', you would set this to '1'.
 * -run2 : Second step3 run that will be used, the one with vsini held fixed at the best guess PLUS OR MINUS SIGMA.
 * -HorK : Which band to process? H or K?. Default = K
+
+Keywords -run1 and -run2 are mandatory.

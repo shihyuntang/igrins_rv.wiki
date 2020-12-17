@@ -23,6 +23,7 @@ Call as:
 ```python
 (igrins_rv) --> python main_step1.py [target name] [keywords]
 ```
+NOTE: In Step 1, the keywords all have values that they will automatically default to, and so the code will technically run without any specified. However, the user must be sure to specify keywords as needed if their desired run of the code varies from the defaults (e.g. if they want to run H band instead of K, or use a different number of CPU threads).
 
 With keywords 
 

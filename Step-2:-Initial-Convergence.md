@@ -15,7 +15,9 @@ Call as:
 (igrins_rv) --> python main_step2.py [target name] [keywords]
 ```
 
-With keywords (NOTE: SOME OF THESE ARE REQUIRED! THESE ARE IN **BOLD**)
+NOTE: Not all keywords have default values, meaning that **the code will not run without certain keywords explicitly specified**. These keywords are -i, -temp, -logg, and either one of -g or -gX. The user must be sure to specify keywords as needed if their desired run of the code varies from the defaults, as well (e.g. if they want to run H band instead of K, or use a different number of CPU threads).
+
+With keywords
 
 * -HorK : Specifies which band to process, default = K 
 * -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)

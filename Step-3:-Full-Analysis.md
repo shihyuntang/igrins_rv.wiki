@@ -17,6 +17,8 @@ Call as:
 (igrins_rv) --> python main_step3.py [target name] [keywords]
 ```
 
+NOTE: Not all keywords have default values, meaning that **the code will not run without certain keywords explicitly specified**. These keywords are -mode, -i, -temp, -logg, and either -g or both -gS and -gX. The user must be sure to specify keywords as needed if their desired run of the code varies from the defaults, as well (e.g. if they want to run H band instead of K, or use a different number of CPU threads).
+
 With keywords
 
 * -mode : Specifies whether analysis is of RV standard (STD) or a normal target (TAR). 

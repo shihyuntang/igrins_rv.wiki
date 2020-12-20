@@ -9,7 +9,7 @@ Unless the target vsini is already known to high accuracy, an initial run of Ste
 
 If the user seeks the best possible RV uncertainty estimates, or if their target star has a relatively high vsini (> 10 km/s), they must run Step 3 once with vsini held fixed at its estimated value and once with vsini held fixed at this value plus or minus one sigma. The minor differences in the RVs of the two runs (as low as < 1 m/s and as high as 5 m/s) can then be incorporated into the final uncertainties through Step 4. If vsini is already well-known, it is not necessary to run Step 3 more than once, as the code fully converges to the final RVs (within uncertainty) through just one run. 
 
-Like Step 2, this code can be run on both RV standard stars and stars where RV variability is expected. The difference appears in how you specify the keywords `-mode`, `-g`, `-gS`, and/or `-gX`. Note that these keywords also allow you to easily use the RV results of a previous Step 3 run as the input RV guesses for a new run.
+Like Step 2, this code can be run on both RV standard stars (use "-mode STD") and stars where RV variability is expected (use "-mode TAR"). The difference appears in how you specify the keywords `-mode`, `-g`, `-gS`, and/or `-gX`. Note that these keywords also allow you to easily use the RV results of a previous Step 3 run as the input RV guesses for a new run.
 
 ### The terminal command
 Call as:
@@ -23,7 +23,7 @@ Call as:
 With keywords
 
 * -mode : Specifies whether analysis is of RV standard (STD) or a normal target (TAR). 
-* -g : For STD star. Initial guess for RV (km/s) that will be uniformly applied to all nights. Given by Step 2 results. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each night. 
+* -g : For STD star (-mode STD). Initial guess for RV (km/s) that will be uniformly applied to all nights. Given by Step 2 results. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each night (-mode TAR). 
 * -gS : For TAR star. Source for list of initial RV guesses. 'init' = Initguesser_results_X = past Step 2 result OR 'rvre' = RV_results_X = past Step 3 result
 * -gX : For TAR star. The number, X, under ./*targname/Initguesser_results_X or ./*targname/RV_results_X, that you wish to use. Prefix determined by -gS.
 * -nAB : Specifies minimum number of separte A/B exposures within a set for a given observation (ensures accuracy of uncertainy estimates). Default = 2 for STD, 3 for TAR

@@ -24,8 +24,8 @@ With keywords
 
 * -mode : Specifies whether analysis is of RV standard (STD) or a normal target (TAR). 
 * -g : For STD star (-mode STD). Initial guess for RV (km/s) that will be uniformly applied to all nights. Given by Step 2 results. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each night (-mode TAR). 
-* -gS : For TAR star. Source for list of initial RV guesses. 'init' = Initguesser_results_X = past Step 2 result OR 'rvre' = RV_results_X = past Step 3 result
-* -gX : For TAR star. The number, X, under ./*targname/Initguesser_results_X or ./*targname/RV_results_X, that you wish to use. Prefix determined by -gS.
+* -gS : Take `init` and `rare`. Use for "-mode TAR" only. Source for list of initial RV guesses. `init` = Initguesser_results_X = past Step 2 result OR `rvre` = RV_results_X = past Step 3 result
+* -gX : Take number. For "-mode TAR" only. The number, X, of ./*targname/Initguesser_results_X O ./*targname/RV_results_X, that you wish to use. Prefix determined by -gS.
 * -nAB : Specifies minimum number of separte A/B exposures within a set for a given observation (ensures accuracy of uncertainy estimates). Default = 2 for STD, 3 for TAR
 
 * -HorK : Specifies which band to process, default = K 

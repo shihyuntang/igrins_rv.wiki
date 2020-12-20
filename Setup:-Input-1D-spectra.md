@@ -7,7 +7,7 @@ To make uncertainty estimates for the radial velocity measurements, ``IGRINS RV`
 
 
 ## Running IGRINS pipeline version 2.2 (plp v2.2)
-First, open a new terminal and cd into the plp directory. Make sure you are not still in the igrins_rv conda environment, but rather whatever environment you use to run plp.
+First, open a new terminal and cd into the plp directory. Make sure you are not in **ANY** conda environment. All plp_main_stepXs will open/close the environment for you.
 
 Because we are only modifying **input of the recipe**, the first step is to make sure that ``plp v2.2`` is able to run on your machine. See [https://github.com/igrins/plp/wiki/How-to-run-pipeline](https://github.com/igrins/plp/wiki/How-to-run-pipeline) for more detail. 
 

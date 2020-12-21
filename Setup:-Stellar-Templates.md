@@ -3,7 +3,7 @@
 *``IGRINS RV`` comes with a handful of synthetic stellar templates, but the user may wish to supply their own.*
 ***
 
-Details on how the supplied templates were constructed, as well as how mismatches in Teff and log(g) between template and star affect RVs, are given in the paper. The following templates come with the package:
+Details on how the supplied templates were constructed, as well as how sub-optimal choices of template Teff and log(g) may affect RVs, are given in the paper. The following templates come with the package:
 
 | Band | Teff (K)  | log(g) (cgs) |
 | ---- | ------------- | ------------- |
@@ -22,7 +22,8 @@ Details on how the supplied templates were constructed, as well as how mismatche
 
 These can generally be applied to stars of the same log(g) and a Teff within a few hundred K of the template. 
 
-If you would like to supply your own template, the filename must follow the convention ``syntheticstellar_[band]band_T[temp]_logg[logg].txt``, the file must be placed in ``./Engine/syn_template/`` , and the file itself must follow the format:
+If you would like to supply your own template, the filename must follow the convention 
+``user_T[temperature]_logg[logg]_[band]band.txt``, the file must be placed in ``./Engine/user_templates/`` , and the file itself must follow the format:
 
 ```python
  #      wave           flux

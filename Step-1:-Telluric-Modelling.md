@@ -1,6 +1,6 @@
 
 ***
-*Defines the wavelength regions to be analyzed; generates a synthetic, high-resolution telluric template for use in later model fits on a night by night and frame by frame (i.e. A vs B) basis.*
+*Defines the wavelength regions to be analyzed; generates a synthetic, high-resolution telluric template for use in later model fits on a night by night basis.*
 ***
 
 ###  Defining analysis regions

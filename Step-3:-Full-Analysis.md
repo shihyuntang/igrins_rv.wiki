@@ -23,10 +23,10 @@ Call as:
 With keywords
 
 * -mode : Specifies whether analysis is of RV standard (STD) or a normal target (TAR). 
-* -g : For STD star (-mode STD). Initial guess for RV (km/s) that will be uniformly applied to all nights. Given by Step 2 results. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each night (-mode TAR). 
+* -g : For STD star (-mode STD). Initial guess for RV (km/s) that will be uniformly applied to all observations. Given by Step 2 results. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each observation (-mode TAR). 
 * -gS : Takes `init` or `rvre`. Source for list of initial RV guesses. `init` means initial RV guesses come from the file Initguesser_results_X, where X is specified by -gX. This is a past Step 2 result. OR, specify `rvre` to have initial RV guesses come from the file RV_results_X, a past Step 3 result. Use for "-mode TAR" only. 
 * -gX : Takes number. For "-mode TAR" only. The number, X, of ./*targname/Initguesser_results_X OR ./*targname/RV_results_X, that you wish to use. Prefix determined by -gS.
-* -nAB : Specifies minimum number of separte A/B exposures within a set for a given observation (ensures accuracy of uncertainy estimates). Default = 2 for STD, 3 for TAR
+* -nAB : Specifies minimum number of separate A/B exposures within a set for a given observation (ensures accuracy of uncertainy estimates). Default = 2 for STD, 3 for TAR
 
 * -HorK : Specifies which band to process, default = K 
 * -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)
@@ -38,6 +38,6 @@ With keywords
 * -logg : Synthetic stellar template log(g) (cgs). See ./Engine/syn_template for all those available.
 * -abs_out : Set to 'REL' for more precise, relative RVs (default); set to 'ABS' for slightly less precise absolute RVs.
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
-* -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder
+* -n_use : Specifies an array of observations you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the observations in the ./Input/*target/ folder
 * -plot : If set, will generate plots of A0 fitting results under ./Output/A0Fits/*target/fig/
 * -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots

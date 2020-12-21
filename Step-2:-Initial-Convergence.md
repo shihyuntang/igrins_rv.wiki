@@ -28,7 +28,7 @@ With keywords
 * -v : Range of allowed vsini variation during optimization (if set to zero vsini will be held constant), default = 5.0 km/s
 * -g : Initial guess for RV (km/s) that will be uniformly applied to all observations. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each observation. 
 * -gX : The number, X, that refers to the ./*targname/Initguesser_results_X file you wish to use for initial RV guesses
-* -t : Stellar template. Pick from 'synthetic' or 'livingston'. Default = 'synthetic'
+* -t : Stellar template kind. Pick from 'synthetic' or 'user' (which then needs to be supplied in ./Engine/user_templates). Default = 'synthetic'"
 * -temp : Synthetic stellar template Teff (K). See ./Engine/syn_template for all those available.
 * -logg : Synthetic stellar template log(g) (cgs). See ./Engine/syn_template for all those available.
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones

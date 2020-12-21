@@ -55,8 +55,8 @@ The A and B separated spectra are obtain by these commands:
 The default is `fh.write("source activate igr-pipe\n")`, one might need to change `source` to `conda`, or change `igr-pipe` to their environment names.
 
 
-### Muti-RVs Per Night
-If you have an intense observation on a target per night, like in the `./temp` file with:
+### Analyzing Multiple Observations Per Night (i.e. Multiple RVs)
+If you have intensely observed a target such that you have enough data to constitute multiple observations per night, you can change the reduction accordingly. In the `./temp` file with:
 ```python
 GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63 64 65 66 67 68 69 70 71, A B B A A B B A A B B A
 ```
@@ -66,11 +66,11 @@ GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
 GJ 281, TAR, 64, 54, 600.000000, STELLAR_AB,64 65 66 67, A B B A
 GJ 281, TAR, 68, 54, 600.000000, STELLAR_AB,68 69 70 71, A B B A
 ```
-This will help generate three RVs instead of one RV in the ``IGRINS RV``.
+This would set up ``IGRINS RV`` to ultimately generate three RVs instead of one for the night.
 
   * Then you can run `plp_main_step1.py` normally.
 
-> Note that for the **Muti-RVs Per Night** analysis, the files under `./recipes/[target_name]_recipes/` is important for ``IGRINS RV`` to track the split you did in the later processing.
+> Note that for the **Muti-RVs Per Night** analysis, the files under `./recipes/[target_name]_recipes/` are important for ``IGRINS RV`` to track the split you did in the later processing.
 
 
 ## Getting the **input** data for ``IGRINS RV``

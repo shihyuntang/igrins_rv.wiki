@@ -26,12 +26,12 @@ With keywords
 * -SN : Spectrum S/N quality cut. Spectra with median S/N below this will not be analyzed. Default = 50 
 * -i : Initial vsini guess (km/s)
 * -v : Range of allowed vsini variation during optimization (if set to zero vsini will be held constant), default = 5.0 km/s
-* -g : Initial guess for RV (km/s) that will be uniformly applied to all nights. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each night. 
+* -g : Initial guess for RV (km/s) that will be uniformly applied to all observations. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each observation. 
 * -gX : The number, X, that refers to the ./*targname/Initguesser_results_X file you wish to use for initial RV guesses
 * -t : Stellar template. Pick from 'synthetic' or 'livingston'. Default = 'synthetic'
 * -temp : Synthetic stellar template Teff (K). See ./Engine/syn_template for all those available.
 * -logg : Synthetic stellar template log(g) (cgs). See ./Engine/syn_template for all those available.
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
-* -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder
+* -n_use : Specifies an array of observations you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the observations in the ./Input/*target/ folder
 * -plot : If set, will generate plots of A0 fitting results under ./Output/A0Fits/*target/fig/
 * -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots

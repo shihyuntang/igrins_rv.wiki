@@ -33,5 +33,5 @@ With keywords
 * -logg : Synthetic stellar template log(g) (cgs). See ./Engine/syn_template for all those available.
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
 * -n_use : Specifies an array of observations you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the observations in the ./Input/*target/ folder
-* -plot : If set, will generate plots of A0 fitting results under ./Output/A0Fits/*target/fig/
+* -plot : If set, will generate plots of fitting results under ./Output/[target_name][band]/figs/main_step2[band]_[run_number]
 * -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots

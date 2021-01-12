@@ -50,7 +50,7 @@ Output files are saved to ./Output/[target_name]_[band]/RV_results_[run_number].
 * 'RVfinal' - Final RV estimate for each 'NIGHT'
 * 'STDfinal' - Final uncertainty estimates of RVs
 
-This is likely all you are looking for. In case you would like to consider your observations taken during the time when IGRINS experienced the defocus, IGRINS RV also automatically outputs this main summary file subdivided into the observations taken during the defocus (RVresultsSummary_Defocus.fits ) and otherwise (RVresultsSummary_Focus.fits). The same goes for the summary plots.
+This is likely all you are looking for. If any of your observations were taken during the time when IGRINS experienced the defocus, IGRINS RV also automatically outputs this main summary file subdivided into the observations taken during the defocus (RVresultsSummary_Defocus.fits ) and otherwise (RVresultsSummary_Focus.fits). The same goes for the summary plots.
 
 Plots of individual spectral fits will be under ./Output/[target_name]_[band]/figs/main_step3_[band]_[run_number]. The plots titled "parfit" is the full spectral fit to the data; "parfitS" shows solely the stellar template contribution, and "parfitT" shows solely the telluroc template contribution.
 

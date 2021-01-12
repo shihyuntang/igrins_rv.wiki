@@ -39,7 +39,7 @@ With keywords
 * -abs_out : Set to 'REL' for more precise, relative RVs (default); set to 'ABS' for slightly less precise absolute RVs.
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
 * -n_use : Specifies an array of observations you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the observations in the ./Input/*target/ folder
-* -plot : If set, will generate plots of A0 fitting results under ./Output/[target_name]_[band]/figs/main_step3_[band]_[run_number]
+* -plot : If set, will generate plots of fitting results under ./Output/[target_name]_[band]/figs/main_step3_[band]_[run_number]
 * -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots
 
 ### Outputs
@@ -50,7 +50,9 @@ Output files are saved to ./Output/[target_name]_[band]/RV_results_[run_number].
 * 'RVfinal' - Final RV estimate for each 'NIGHT'
 * 'STDfinal' - Final uncertainty estimates of RVs
 
-This is likely all you are looking for. In case you would like to consider your observations taken during the time when IGRINS experienced the defocus, IGRINS RV also automatically outputs this main summary file subdivided into the observations taken during the defocus (RVresultsSummary_Defocus.fits ) and otherwise (RVresultsSummary_Focus.fits). The same goes for the plots.
+This is likely all you are looking for. In case you would like to consider your observations taken during the time when IGRINS experienced the defocus, IGRINS RV also automatically outputs this main summary file subdivided into the observations taken during the defocus (RVresultsSummary_Defocus.fits ) and otherwise (RVresultsSummary_Focus.fits). The same goes for the summary plots.
+
+Plots of individual spectral fits will be under ./Output/[target_name]_[band]/figs/main_step3_[band]_[run_number]. The plots titled "parfit" is the full spectral fit to the data; "parfitS" shows solely the stellar template contribution, and "parfitT" shows solely the telluroc template contribution.
 
 ### Outputs (Advanced)
 

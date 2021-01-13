@@ -21,7 +21,7 @@ where X is the step number (0-4) and information on the keywords for the step ca
 
 The -h command here means --help.
 
-## Workflow 
+## Workflow (Read this)
 
 1. First, check through the three "Setup" pages on this wiki to make sure your input data has been properly reduced, your PrepData files are in order, and to decide on what stellar template you plan on using.
 

@@ -6,7 +6,7 @@ NOTE:The current versions (v0.9.X) of ``IGRINS RV`` has only been tested on Linu
 
 ## Package installation (part 1)
 
-First, download/clone igrins_rv from github and extract it to the directory of your choice. Then cd to the directory. 
+First, download/clone **igrins_rv** from github and extract it to the directory of your choice. Then cd to the directory. 
 
 ### Package installation with conda
 You can use a single command to setup an environment with all needed packages (except ``Telfit``):
@@ -90,13 +90,10 @@ Now, enter the `igrins_rv` environment (within which Telfit must be installed) a
 (igrins_rv) --> python setup.py install
 ```
 
-Then, you can use
+```diff
+---Known BUGs during the installation of ``TelFit``---
 ```
-conda list
-```
-to check if Telfit installed successfully.
 
-**Known BUGs during the installation of ``TelFit``**
 If you see error like:
 ```
   File "setup.py", line 223, in MakeLBLRTM
@@ -125,12 +122,18 @@ This line will unzip again the problematic file that we just fix in (1), so remo
 (igrins_rv) --> python setup.py install
 ```
 
+Then, you can use
+```
+conda list
+```
+to check if Telfit installed successfully.
+
 
 ## Packages installation (part 3) - ``igrins plp``
-To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra reduced by ``igrins plp v2.2`` from muti-exposure.\
+To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra reduced by ``igrins plp v2.2.0`` from muti-exposure.\
 Thus, one will alway need to re-run ``igrins plp`` to get separated A and B frame 1D spectra.
-Download or clone ``igrins plp v2.2`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).
+Download or clone ``igrins plp v2.2.0`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).
 See [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra) for more detail.
 
-> If you already have ``igrins plp v2.2`` on your machine, you can just download `plp_main_step1.py`, `plp_main_step2.py`, and `plp_main_step2_s.py`. Put these three `.py` files at the same level as the `igr_pipe.py`.
+> If you already have ``igrins plp v2.2.0`` on your machine, you can just download `plp_main_step1.py`, `plp_main_step2.py`, and `plp_main_step2_s.py`. Put these three `.py` files at the same level as the `igr_pipe.py`.
 

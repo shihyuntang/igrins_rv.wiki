@@ -37,7 +37,7 @@ An example for TAR mode
 >  In the above command, we have also set the keyword `-abs_out rel`, which will give relative RVs (more precise) rather than absolute RVs (less precise). 
 
 
-#### With keywords
+#### Keywords
 
 * -mode : Specifies whether analysis is of RV standard (STD) or a normal target (TAR). 
 * -g : For STD star (-mode STD). Initial guess for RV (km/s) that will be uniformly applied to all observations. Given by Step 2 results. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each observation (-mode TAR). 

@@ -28,17 +28,16 @@ NOTE: In Step 1, the keywords all have values that they will automatically defau
 With keywords 
 
 * -HorK : Specifies which band to process, default = K 
-* -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)
+* -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions\_X to use, default is those used in methods paper (-Wr 1)
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
 * -SN: Specifies spectrum S/N quality cut. Spectra with median S/N below this will not be analyzed. Default = 50
 * -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder
-* -plot : If set, will generate plots of A0 fitting results under ./Output/[target_name]_[band]/A0Fits/figs_[band]/"
+* -plot : If set, will generate plots of A0 fitting results under ./Output/[target\_name]\_[band]/A0Fits/figs\_[band]/"
 * -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots
 
 
 ### Outputs
 
-The synthetic telluric templates are saved to "./Output/[target_name]_[band]/A0Fits" as\\
-**[NIGHT]A0_[A/B nodding]treated_[band].fits**
+The synthetic telluric templates are saved to "./Output/[target\_name]\_[band]/A0Fits" as \\[NIGHT]A0_[A/B nodding]treated_[band].fits
 
-Visualization of the 'Telfit' fitting result can be found under "./Output/[target\_name]\_[band]/A0Fits/figs\_[band]". Where users will mostly (or only) need the A0Telfit_OrderXX_[NIGHT]_[A/B nodding].png, which shows the final fitting result.
+Visualization of the 'Telfit' fitting result can be found under "./Output/[target\_name]\_[band]/A0Fits/figs\_[band]". Where users will mostly (or only) need the A0Telfit\\_OrderXX\_[NIGHT]\_[A/B nodding].png, which shows the final fitting result.

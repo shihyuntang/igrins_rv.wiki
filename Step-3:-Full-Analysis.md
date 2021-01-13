@@ -61,7 +61,7 @@ An example for TAR mode
 
 ## Outputs
 ### --RVs--
-Output files are saved to "./Output/[target\_name]\_[band]/RV\_results\_[run\_number]". The primary output is the **RVresultsSummary.fits** file, which contains the following columns in its table:
+Output files are saved to `./Output/[target\_name]\_[band]/RV\_results\_[run\_number]`. The primary output is the `RVresultsSummary.fits` file, which contains the following columns in its table:
 * 'NIGHT' : Designation of observation based on PrepData files, either in format YYYYMMDD or YYYYMMDD_XXXX, where XXXX is for Multi-RVs per Night mode (see Setup: PrepData Files page)
 * 'JD' : Julian date
 * 'RVfinal' - Final RV estimate for each 'NIGHT'
@@ -70,9 +70,9 @@ Output files are saved to "./Output/[target\_name]\_[band]/RV\_results\_[run\_nu
 
 This is likely all you are looking for. 
 
-> the csv file under "./Output/[target\_name]\_[band]/", **RVresultsSummary\_[run\_number].csv** has the same content as the **RVresultsSummary.fits**. 
+> the csv file under `./Output/[target\_name]\_[band]/`, `RVresultsSummary\_[run\_number].csv` has the same content as the **RVresultsSummary.fits**. 
 
-> **RVresultsSummary.fits** file is a fits table, therefore, you can read it by
+> `RVresultsSummary.fits` file is a fits table, therefore, you can read it by
 ```python
 from astropy.table import Table
 data = Table.read('RVresultsSummary.fits', format='fits')
@@ -82,7 +82,7 @@ data = Table.read('RVresultsSummary.fits', format='fits')
 
 A plot summarizing the final RV measurements will be in the same directory as the RVresultsSummary file. If some of your observations were taken during the time when IGRINS experienced the defocus and some during other times, IGRINS RV will also produce separate plots for each of these epochs.
 
-Additionally, if the -plot keyword was specified, plots of individual spectral fits will be under "./Output/[target\_name]\_[band]/figs/main\_step3\_[band]\_[run\_number]". The plots with the prefix:
+Additionally, if the -plot keyword was specified, plots of individual spectral fits will be under `./Output/[target\_name]\_[band]/figs/main\_step3\_[band]\_[run\_number]`. The plots with the prefix:
 * "parfit" show the full spectral fit to the data
 * "parfitS" shows solely the stellar template contribution
 * "parfitT" shows solely the telluric template contribution

@@ -40,9 +40,23 @@ HR 1482, STD, 39, 1, 60.000000, A0V_AB, 39 40 41 42, A B B A
 GJ 281, TAR, 60, 1, 600.000000, STELLAR_AB, 60 61, A B
 GJ 281, TAR, 62, 1, 600.000000, STELLAR_AB, 62 63, B A
 ```
+> There will be one `[NIGHT].recipes` save under `./recipes/[target_name]_recipes/`, and also be copied to `./recipes_logs`. 
+> This is because `igrins plp` only reads recipes under `./recipes_logs`. An example file structure:
+```
+plp 
+├── recipe_logs
+│   └── 20170216.recipes
+|
+├── recipes                  
+│   ├── GJ281_recipes
+│   │   ├── 20170216.recipes
+│   │   └── 20170216.recipes.tmp   
+│   ├── [Target]_recipes   
+│   └── ...          
+└── ...
+```
 
-> **Note that** depending on how you setup your environment, line 10 in `./functions/run_IGRINS.py` might need to be changed.\
-The default is `fh.write("source activate igr-pipe\n")`, one might need to change `source` to `conda`, or change `igr-pipe` to their environment names.
+> **Note that** depending on how you setup your environment, line 10 in `./functions/run_IGRINS.py` might need to be changed. The default is `fh.write("source activate igr-pipe\n")`, one might need to change `source` to `conda`, or change `igr-pipe` to their environment names.
 
   * One or more `.sh` bash script are generated under `./run_sh/`. Run them via `bash GJ281_run_igrins1.sh`.\
 The A and B separated spectra are obtain by these commands:

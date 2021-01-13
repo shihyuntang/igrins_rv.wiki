@@ -21,3 +21,4 @@ where X is the step number (0-4) and information on the keywords for the step ca
 
 The -h command here means --help.
 
+## Workflow 

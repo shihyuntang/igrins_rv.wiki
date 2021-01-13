@@ -44,7 +44,7 @@ With keywords
 
 ## Outputs
 ### --RVs--
-Output files are saved to "./Output/[target\_name]\_[band]/RV\_results\_[run\_number]". The primary output is the **RVresultsSummary.fits/csv** file, which contains the following columns in its table:
+Output files are saved to "./Output/[target\_name]\_[band]/RV\_results\_[run\_number]". The primary output is the **RVresultsSummary.fits** file, which contains the following columns in its table:
 * 'NIGHT' : Designation of observation based on PrepData files, either in format YYYYMMDD or YYYYMMDD_XXXX, where XXXX is for Multi-RVs per Night mode (see Setup: PrepData Files page)
 * 'JD' : Julian date
 * 'RVfinal' - Final RV estimate for each 'NIGHT'
@@ -53,7 +53,9 @@ Output files are saved to "./Output/[target\_name]\_[band]/RV\_results\_[run\_nu
 
 This is likely all you are looking for. 
 
-> the **RVresultsSummary.fits** file is a fits table, therefore, you can read it by
+> the csv file under "./Output/[target\_name]\_[band]/", **RVresultsSummary\_[run\_number].csv** has the same content as the **RVresultsSummary.fits**. 
+
+> **RVresultsSummary.fits** file is a fits table, therefore, you can read it by
 ```python
 from astropy.table import Table
 data = Table.read('RVresultsSummary.fits', format='fits')

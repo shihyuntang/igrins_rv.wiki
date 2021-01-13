@@ -93,7 +93,9 @@ Now, enter the `igrins_rv` environment (within which Telfit must be installed) a
 (igrins_rv) --> python setup.py install
 ```
 
+```diff
 ---KNOWN BUG DURING ``TelFit`` INSTALLATION ---
+```
 
 If you see error like:
 ```

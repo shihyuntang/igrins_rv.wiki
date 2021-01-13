@@ -52,11 +52,11 @@ An example:
 
 ## Outputs
 ### --RVs and vsin(i)s--
-Output files are saved as "./Output/[target\_name]\_[band]/Initguesser_results\_[run\_number].csv". The mean RV and vsin(i) of the observations are printed from the terminal.
+Output files are saved as `./Output/[target\_name]\_[band]/Initguesser_results\_[run\_number].csv`. The mean RV and vsin(i) of the observations are printed from the terminal.
 
 ### --Plots--
 
-If the -plot keyword was specified, plots of individual spectral fits will be under "./Output/[target\_name]\_[band]/figs/main\_step3\_[band]\_[run\_number]". The plots with the prefix:
+If the -plot keyword was specified, plots of individual spectral fits will be under `./Output/[target\_name]\_[band]/figs/main\_step3\_[band]\_[run\_number]`. The plots with the prefix:
 * "parfit" show the full spectral fit to the data
 * "parfitS" shows solely the stellar template contribution
 * "parfitT" shows solely the telluric template contribution

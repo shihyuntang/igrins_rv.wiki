@@ -52,7 +52,7 @@ In this way, you can run Step 2 as many times as you'd like, using the outputs o
 
    * If you choose to run Step 3 more than once, and want your subsequent runs of Step 3 to use the previous runs' outputs as starting points, then **those runs must be set to output absolute - not relative - RVs** via the appropriate keyword ("-abs_out abs"). 
 
-   * If you want the most precise RVs, don't care about measuring the absolute RV of the star, and don't plan on using the output of the run as starting guesses for another run, then Step 3 should be set via keyword to compute relative RVs ("-abs_out rel"). 
+   * If you want the most precise RVs, don't care about measuring the absolute RV of the star, and don't plan on using the output of the Step 3 run you're about to do as starting guesses for another Step 3 run, then set the keyword to compute relative RVs ("-abs_out rel"). 
 
 6. If the user seeks the best possible RV uncertainty estimates, or if their target star has a relatively high vsin(i) (> 10 km/s), then an additional run of Step 3 is required, this one with vsin(i) held fixed at its estimated value plus or minus one sigma. The user then runs Step 4, which simply incorporates the minor differences in the RVs of the two runs (as low as < 1 m/s and as high as 9 m/s) to revise the final RV uncertainties. 
 

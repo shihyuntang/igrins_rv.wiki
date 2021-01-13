@@ -71,7 +71,7 @@ They contain commands to obtain the A and B separated spectra, e.g:
 
 
 ### Analyzing Multiple Observations Per Night (i.e. Multiple RVs)
-If you have intensely observed a target such that you have enough data to constitute multiple observations per night, you can change the reduction accordingly. In the `./temp` file with:
+If you have intensely observed a target such that you have enough data to constitute multiple observations per night, you can change the reduction accordingly. In the `./tmp` file with:
 ```python
 GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63 64 65 66 67 68 69 70 71, A B B A A B B A A B B A
 ```

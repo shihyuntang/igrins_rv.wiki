@@ -19,3 +19,15 @@ With keywords
 * -HorK : Which band to process? H or K?. Default = K
 
 Keywords -run1 and -run2 are mandatory.
+
+
+## Outputs
+### --RVs--
+Output files are saved to "./Output/[target\_name]\_[band]/RV\_results\_[run\_number\_1]\_[run\_number\_2]_combined". The primary output is the **RVresultsSummary.fits/csv** file, which contains the following columns in its table:
+* 'NIGHT' : Designation of observation based on PrepData files, either in format YYYYMMDD or YYYYMMDD_XXXX, where XXXX is for Multi-RVs per Night mode (see Setup: PrepData Files page)
+* 'JD' : Julian date
+* 'RVfinal' - Final RV estimate for each 'NIGHT'
+* 'STDfinal' - Final uncertainty estimates of RVs
+* 'VSINI' - Final vsin(i) estimate for each 'NIGHT'
+
+This is the same as in Step 3.

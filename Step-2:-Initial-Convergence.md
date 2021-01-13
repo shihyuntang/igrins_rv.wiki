@@ -35,3 +35,15 @@ With keywords
 * -n_use : Specifies an array of observations you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the observations in the ./Input/*target/ folder
 * -plot : If set, will generate plots of fitting results under ./Output/[target_name][band]/figs/main_step2[band]_[run_number]
 * -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots
+
+
+## Outputs
+### --RVs and vsin(i)s--
+Output files are saved as "./Output/[target\_name]\_[band]/Initguesser_results\_[run\_number].csv". 
+
+### --Plots--
+
+If the -plot keyword was specified, plots of individual spectral fits will be under "./Output/[target\_name]\_[band]/figs/main\_step3\_[band]\_[run\_number]". The plots with the prefix:
+* "parfit" show the full spectral fit to the data
+* "parfitS" shows solely the stellar template contribution
+* "parfitT" shows solely the telluric template contribution

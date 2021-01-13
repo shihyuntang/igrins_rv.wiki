@@ -17,8 +17,21 @@ Call as:
 
 > NOTE: Not all keywords have default values, meaning that **the code will not run without certain keywords explicitly specified**. These keywords are **-i**, **-temp**, **-logg**, and either one of **-g** or **-gX**. The user must be sure to specify keywords as needed if their desired run of the code varies from the defaults, as well (e.g. if they want to run H band instead of K, or use a different number of CPU threads).
 
+An example:
+```python
+(igrins_rv) --> python main_step2.py GJ281 HorK K -Wr 1 -i 10 -v 5 -g 25 -t synthetic -temp 4000 -logg 4.5 -c 36 -plot -l_use 6
+```
+When this code is done executing, it would print the mean RV and vsin(i) of the input observations. The measurements of each individual observation is saved in a Initguesser_results\_[run\_number].csv file, under "./Output/[target\_name]\_[band]/".
 
-With keywords
+Say in this case, for the sake of example, the code output a mean RV of 20.2 km/s and vsin(i) of 2.5 km/s. If you were then comfortable with these estimates (perhaps std of these estimates are to your liking, or the fit plots all look nice), you would proceed to Step 3. On the other hand, if you wanted to refine these estimates, you would run Step 2 again, but this time with its starting guesses for RV and vsin(i) given by the estimates just produced:
+
+```python
+(igrins_rv) --> python main_step2.py GJ281 HorK K -Wr 1 -i 2.5 -v 3 (-g 20.2 OR -gX 1) -t synthetic -temp 4000 -logg 4.5 -c 36 -plot -l_use 6
+```
+
+where -g 20.2 applies a singular initial guess RV uniformly to all observations, while -gX 1 would apply a different starting guess for each observation based on the contents of Initguesser_results\_1.csv. The former is used for targets where little intrinsic variance is expected (like RV standards); the latter is used for targets where RV variance is expected. The -g keyword is also used the first time the user runs Step 2, since presumably even if the RV variance is expected, the user only has an idea of the average absolute RV of the star.
+
+# Keywords
 
 * -HorK : Specifies which band to process, default = K 
 * -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions_X to use, default is those used in methods paper (-Wr 1)
@@ -39,7 +52,7 @@ With keywords
 
 ## Outputs
 ### --RVs and vsin(i)s--
-Output files are saved as "./Output/[target\_name]\_[band]/Initguesser_results\_[run\_number].csv". 
+Output files are saved as "./Output/[target\_name]\_[band]/Initguesser_results\_[run\_number].csv". The mean RV and vsin(i) of the observations are printed from the terminal.
 
 ### --Plots--
 

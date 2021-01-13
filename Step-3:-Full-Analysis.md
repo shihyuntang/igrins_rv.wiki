@@ -30,7 +30,7 @@ An example for TAR mode
 ```
 > The keyword `-gS init -gX 1` will tell `IGRINS RV` to look for RV initial guesses in the output of Step2, run #1, **Initguesser_results_1.csv**.
 
-If you want or need to run Step 3 multiple times on the same data set (see top of page) then you can instruct `IGRINS RV` to look for RV initial guesses in the output of Step3. The keyword `-gS rvre -gX 1` would fetch initial guesses from **RVresultsSummary_1.csv**, for example: 
+> If you want or need to run Step 3 multiple times on the same data set (see top of page) then you can instruct `IGRINS RV` to look for RV initial guesses in the output of Step3. The keyword `-gS rvre -gX 1` would fetch initial guesses from **RVresultsSummary_1.csv**, for example: 
 ```python
 (igrins_rv) --> python main_step3.py HD189733 -mode TAR -HorK K -Wr 1 -i 4.3789 -v 0 -gS rvre -gX 1 -c 36 -plot -t synthetic -temp 5000 -logg 4.5 -abs_out rel
 ```

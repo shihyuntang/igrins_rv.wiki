@@ -28,13 +28,13 @@ An example for TAR mode
 ```python
 (igrins_rv) --> python main_step3.py HD189733 -mode TAR -HorK K -Wr 1 -i 4.0276 -v 5 -gS init -gX 1 -c 36 -plot -t synthetic -temp 5000 -logg 4.5 -abs_out abs
 ```
-> The keyword `-gS init -gX 1` will let `IGRINS RV` looking for RVs as initial guess from the output of Step2, **Initguesser_results_1.csv**.
+> The keyword `-gS init -gX 1` will tell `IGRINS RV` to look for RV initial guesses in the output of Step2, run #1, **Initguesser_results_1.csv**.
 
-If you have a larger number of spectra and want a higher precision of RVs, you might want to use the result from above command, and run under `-abs_out rel` mode
+If you want or need to run Step 3 multiple times on the same data set (see top of page) then you can instruct `IGRINS RV` to look for RV initial guesses in the output of Step3. The keyword `-gS rvre -gX 1` would fetch initial guesses from **RVresultsSummary_1.csv**, for example: 
 ```python
 (igrins_rv) --> python main_step3.py HD189733 -mode TAR -HorK K -Wr 1 -i 4.3789 -v 0 -gS rvre -gX 1 -c 36 -plot -t synthetic -temp 5000 -logg 4.5 -abs_out rel
 ```
-> The keyword `-gS rvre -gX 1` will let `IGRINS RV` looking for RVs as from the output of Step3, **RVresultsSummary_1.csv**.
+>  In the above command, we have also set the keyword `-abs_out rel`, which will give relative RVs (more precise) rather than absolute RVs (less precise). 
 
 
 #### With keywords

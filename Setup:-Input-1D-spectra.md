@@ -16,7 +16,7 @@ Because we are only modifying **input of the recipe**, the first step is to make
 > You can follow the step by step tutorials below with example data given under the `./indata/20170216`
 
 ## Modify the raw data and make new recipe
-  * place your `.tmp` recipe file under `./recipes/[target_name]_recipes/`. 
+  * Place your `.tmp` recipe file under `./recipes/[target_name]_recipes/`. 
 An example:
 ```python
 OBJNAME, OBJTYPE, GROUP1, GROUP2, EXPTIME, RECIPE, OBSIDS, FRAMETYPES
@@ -26,10 +26,10 @@ FLAT ON/OFF, FLAT, 11, 1, 30.000000, FLAT,11 12 13 14 15 16 17 18 19 20 21 22 23
 HR 1482, STD, 39, 1, 60.000000, A0V_AB, 39 40 41 42, A B B A
 GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
 ```
-(also provided under: `./recipes/GJ281_recipes/20170216.recipes.tmp`)
-> !!! There is a "space" in the first column of the SKY !!!
+> (also provided under: `./recipes/GJ281_recipes/20170216.recipes.tmp`)
+* !!! There is a "space" in the first column of the SKY !!!
 
-  * run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`\
+* Run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`\
 This step will generate a new recipe file `20170216.recipes` that separate the ABBA nodding into two pairs of AB and BA:
 ```python
 OBJNAME, OBJTYPE, GROUP1, GROUP2, EXPTIME, RECIPE, OBSIDS, FRAMETYPES
@@ -40,8 +40,8 @@ HR 1482, STD, 39, 1, 60.000000, A0V_AB, 39 40 41 42, A B B A
 GJ 281, TAR, 60, 1, 600.000000, STELLAR_AB, 60 61, A B
 GJ 281, TAR, 62, 1, 600.000000, STELLAR_AB, 62 63, B A
 ```
-> There will be one `[NIGHT].recipes` file save under `./recipes/[target_name]_recipes/`, and it will also be copied to `./recipes_logs`. 
-> The `igrins plp` only monitors (reads) recipes under `./recipes_logs`. An example file structure:
+* There will be one `[NIGHT].recipes` file saved under `./recipes/[target_name]_recipes/`, and it will also be copied to `./recipes_logs`. 
+  The `igrins plp` only monitors (reads) recipes under `./recipes_logs`. An example file structure:
 ```
 plp 
 ├── recipe_logs
@@ -56,10 +56,10 @@ plp
 └── ...
 ```
 
-> **Note that** depending on how you setup your environment, line 10 in `./functions/run_IGRINS.py` might need to be changed. The default is `fh.write("source activate igr-pipe\n")`, one might need to change `source` to `conda`, or change `igr-pipe` to their environment names.
+* Note that depending on how you setup your environment, line 10 in `./functions/run_IGRINS.py` **might need to be changed**. The default is `fh.write("source activate igr-pipe\n")`, one might need to change `source` to `conda`, or change `igr-pipe` to their environment names.
 
-  * One or more `.sh` bash script are generated under `./run_sh/`. Run them via `bash GJ281_run_igrins1.sh`.\
-The A and B separated spectra are obtain by these commands:
+  > One or more `.sh` bash scripts are generated under `./run_sh/`. Run them via `bash GJ281_run_igrins1.sh`.\
+They contain commands to obtain the A and B separated spectra, e.g:
 ```bash
   python igr_pipe.py a0v-ab $UTDATE --basename-postfix="_A" --frac-slit="0,0.5"
   python igr_pipe.py a0v-ab $UTDATE --basename-postfix="_B" --frac-slit="0.5,1"
@@ -67,7 +67,7 @@ The A and B separated spectra are obtain by these commands:
   python igr_pipe.py stellar-ab $UTDATE --basename-postfix="_B" --frac-slit="0.5,1"
 ```
 
-> Tips: Open/login with muti-terminal and run `bash GJ281_run_igrinsX.sh` one by one in each terminal to save time.
+* Tip: Open/login with muti-terminal and run `bash GJ281_run_igrinsX.sh` one by one in each terminal to save time.
 
 
 ### Analyzing Multiple Observations Per Night (i.e. Multiple RVs)

@@ -41,4 +41,4 @@ With keywords
 The synthetic telluric templates are saved to "./Output/[target_name]_[band]/A0Fits" as\\
 **[NIGHT]A0_[A/B nodding]treated_[band].fits**
 
-Visualization of the 'Telfit' fitting result can be found under "./Output/[target_name]_[band]/A0Fits/figs_[band]". Where users will mostly (or only) need the **A0Telfit_OrderXX_[NIGHT]_[A/B nodding].png**, which shows the final fitting result.
+Visualization of the 'Telfit' fitting result can be found under "./Output/[target_name]_[band]/A0Fits/figs_[band]". Where users will mostly (or only) need the A0Telfit_OrderXX_[NIGHT]_[A/B nodding].png, which shows the final fitting result.

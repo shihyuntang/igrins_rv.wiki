@@ -52,6 +52,9 @@ is with python.3.7 or later, and following packages/versions:\
 * via pip: pysynphot=0.9.14
 
 
+
+***
+
 ## Packages installation (part 2) - ``Telfit``
 
 ``IGRINS RV`` comes with the files for ``Telfit``, but they need to be installed.\
@@ -128,6 +131,9 @@ conda list
 ```
 to check if Telfit installed successfully.
 
+
+
+***
 
 ## Packages installation (part 3) - ``igrins plp``
 To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra reduced by ``igrins plp v2.2.0`` from muti-exposure.\

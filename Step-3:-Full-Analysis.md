@@ -44,14 +44,14 @@ With keywords
 
 ## Outputs
 ### --RVs--
-Output files are saved to "./Output/[target\_name]\_[band]/RV\_results\_[run\_number]". The primary output is the **RVresultsSummary.fits** file, which contains the following columns in its table:
+Output files are saved to "./Output/[target\_name]\_[band]/RV\_results\_[run\_number]". The primary output is the **RVresultsSummary.fits/csv** file, which contains the following columns in its table:
 * 'NIGHT' : Designation of observation based on PrepData files, either in format YYYYMMDD or YYYYMMDD_XXXX, where XXXX is for Multi-RVs per Night mode (see Setup: PrepData Files page)
 * 'JD' : Julian date
 * 'RVfinal' - Final RV estimate for each 'NIGHT'
 * 'STDfinal' - Final uncertainty estimates of RVs
 * 'VSINI' - Final vsin(i) estimate for each 'NIGHT'
 
-This is likely all you are looking for. (**RVresultsSummary\_Defocus.fits**) and otherwise (**RVresultsSummary\_Focus.fits**). 
+This is likely all you are looking for. 
 
 ### --Plots--
 

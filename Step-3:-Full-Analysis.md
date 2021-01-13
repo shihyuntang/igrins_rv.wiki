@@ -53,6 +53,12 @@ Output files are saved to "./Output/[target\_name]\_[band]/RV\_results\_[run\_nu
 
 This is likely all you are looking for. 
 
+> the **RVresultsSummary.fits** file is a fits table, therefore, you can read it by
+```python
+from astropy.table import Table
+data = Table.read('RVresultsSummary.fits', format='fits')
+```
+
 ### --Plots--
 
 A plot summarizing the final RV measurements will be in the same directory as the RVresultsSummary file. If some of your observations were taken during the time when IGRINS experienced the defocus and some during other times, IGRINS RV will also produce separate plots for each of these epochs.

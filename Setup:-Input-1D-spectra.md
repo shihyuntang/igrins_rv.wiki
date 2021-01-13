@@ -1,5 +1,5 @@
 ***
-To enable error estimation, ``IGRINS RV`` **cannot** get RVs from the 1D spectra reduced by [igrins plp v2.2](https://github.com/igrins/plp). **You will need the raw fits file**.
+To enable error estimation, ``IGRINS RV`` **cannot** get RVs from the 1D spectra reduced by [igrins plp v2.2.0](https://github.com/igrins/plp). **You will need the raw fits file**.
 
 To make uncertainty estimates for the radial velocity measurements, ``IGRINS RV`` analyzes each observation from an exposure (a nodding sequence) separately and calculates an RV from each. When it comes to data reduction, this is done by adding the ``--frac-slit`` command flag for A0 standard and the science target during reduction.
 
@@ -9,14 +9,14 @@ To make uncertainty estimates for the radial velocity measurements, ``IGRINS RV`
 ## Running IGRINS pipeline version 2.2.0 (plp v2.2.0)
 First, open a new terminal and cd into the plp directory. Make sure you are not in **ANY** conda environment. All plp_main_stepXs will open/close the environment for you.
 
-Because we are only modifying **input of the recipe**, the first step is to make sure that ``plp v2.2`` is able to run on your machine. See [https://github.com/igrins/plp/wiki/How-to-run-pipeline](https://github.com/igrins/plp/wiki/How-to-run-pipeline) for more detail. 
+Because we are only modifying **input of the recipe**, the first step is to make sure that ``plp v2.2.0`` is able to run on your machine. See [https://github.com/igrins/plp/wiki/How-to-run-pipeline](https://github.com/igrins/plp/wiki/How-to-run-pipeline) for more detail. 
 
-> If you already have ``igrins plp v2.2`` on your machine, you can just download `plp_main_step1.py`, `plp_main_step2.py`, and `plp_main_step2_s.py`. Put these three `.py` files at the same level as the `igr_pipe.py`.
+> If you already have ``igrins plp v2.2.0`` on your machine, you can just download `plp_main_step1.py`, `plp_main_step2.py`, and `plp_main_step2_s.py`. Put these three `.py` files at the same level as the `igr_pipe.py`.
 
 > You can follow the step by step tutorials below with example data given under the `./indata/20170216`
 
 ## Modify the raw data and make new recipe
-  * place your `.temp` recipe file under `./recipes/[target_name]_recipes/`. 
+  * place your `.tmp` recipe file under `./recipes/[target_name]_recipes/`. 
 An example:
 ```python
 OBJNAME, OBJTYPE, GROUP1, GROUP2, EXPTIME, RECIPE, OBSIDS, FRAMETYPES
@@ -41,6 +41,9 @@ GJ 281, TAR, 60, 1, 600.000000, STELLAR_AB, 60 61, A B
 GJ 281, TAR, 62, 1, 600.000000, STELLAR_AB, 62 63, B A
 ```
 
+> **Note that** depending on how you setup your environment, line 10 in `./functions/run_IGRINS.py` might need to be changed.\
+The default is `fh.write("source activate igr-pipe\n")`, one might need to change `source` to `conda`, or change `igr-pipe` to their environment names.
+
   * One or more `.sh` bash script are generated under `./run_sh/`. Run them via `bash GJ281_run_igrins1.sh`.\
 The A and B separated spectra are obtain by these commands:
 ```bash
@@ -51,9 +54,6 @@ The A and B separated spectra are obtain by these commands:
 ```
 
 > Tips: Open/login with muti-terminal and run `bash GJ281_run_igrinsX.sh` one by one in each terminal to save time.
-
-**Note that** depending on how you setup your environment, line 10 in `./functions/run_IGRINS.py` might need to be changed.\
-The default is `fh.write("source activate igr-pipe\n")`, one might need to change `source` to `conda`, or change `igr-pipe` to their environment names.
 
 
 ### Analyzing Multiple Observations Per Night (i.e. Multiple RVs)

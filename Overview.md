@@ -21,7 +21,9 @@ where X is the step number (0-4) and information on the keywords for the step ca
 
 The -h command here means --help.
 
-## Workflow (Read this)
+## Workflow Summary (Read this)
+
+Read the individual wiki pages of the different Steps as you come to them!
 
 1. First, check through the three "Setup" pages on this wiki to make sure your input data has been properly reduced, your PrepData files are in order, and to decide on what stellar template you plan on using.
 
@@ -34,11 +36,11 @@ In this way, you can run Step 2 as many times as you'd like, using the outputs o
 
 5. Run Step 3. 
 
-If you know the vsin(i) and the average RV, and you know the RV variance of your star is < 5 km/s, then you can provide an initial guess for the average RV of your star that will be uniformly applied to all your observations. Otherwise, you may use your favorite output from Step 2 to provide the initial RV guesses for Step 3.
+   If you know the vsin(i) and the average RV, and you know the RV variance of your star is < 5 km/s, then you can provide an initial guess for the average RV of your star that will be uniformly applied to all your observations. Otherwise, you may use your favorite output from Step 2 to provide the initial RV guesses for Step 3.
 
-If the target star vsin(i) is already known to high accuracy (< ~1 km/s), then Step 3 needs only be run once - the code will fully converge to the final RVs (within uncertainty) through just one run.
+   If the target star vsin(i) is already known to high accuracy (< ~1 km/s), then Step 3 needs only be run once - the code will fully converge to the final RVs (within uncertainty) through just one run.
 
-If not, an initial run of Step 3 in which vsin(i) is allowed to vary is required. This will provide a more precise estimate of vsin(i), which you will then plug in as a fixed value in a second run of Step 3.
+   If not, an initial run of Step 3 in which vsin(i) is allowed to vary is required. This will provide a more precise estimate of vsin(i), which you will then plug in as a fixed value in a second run of Step 3.
 
 6. If the user seeks the best possible RV uncertainty estimates, or if their target star has a relatively high vsin(i) (> 10 km/s), then an additional run of Step 3 is required, this one with vsin(i) held fixed at its estimated value plus or minus one sigma. The user then runs Step 4, which simply incorporates the minor differences in the RVs of the two runs (as low as < 1 m/s and as high as 9 m/s) to revise the final RV uncertainties. 
 

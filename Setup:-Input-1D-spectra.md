@@ -27,6 +27,7 @@ HR 1482, STD, 39, 1, 60.000000, A0V_AB, 39 40 41 42, A B B A
 GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
 ```
 (also provided under: `./recipes/GJ281_recipes/20170216.recipes.tmp`)
+> !!! There is a "space" in the first column of the SKY !!!
 
   * run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`\
 This step will generate a new recipe file `20170216.recipes` that separate the ABBA nodding into two pairs of AB and BA:

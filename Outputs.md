@@ -2,10 +2,6 @@
 
 ## Step1
 
-The telluric fitting results using the `Telfit` package are saved to "./Output/[target_name]_[band]/A0Fits". The best fitted telluric spectra are save as\\
-**[NIGHT]A0_[A/B nodding]treated_[band].fits**
-
-Visualization of the fitting result can be find under "./Output/[target_name]_[band]/A0Fits/figs_K". Where users will mostly (or only) need the **A0Telfit_OrderXX_[NIGHT]_[A/B nodding].png**, which show the final fitting result.
 
 ## Step2
 

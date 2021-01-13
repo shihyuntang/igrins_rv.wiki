@@ -40,13 +40,13 @@ HR 1482, STD, 39, 1, 60.000000, A0V_AB, 39 40 41 42, A B B A
 GJ 281, TAR, 60, 1, 600.000000, STELLAR_AB, 60 61, A B
 GJ 281, TAR, 62, 1, 600.000000, STELLAR_AB, 62 63, B A
 ```
-> There will be one `[NIGHT].recipes` save under `./recipes/[target_name]_recipes/`, and also be copied to `./recipes_logs`. 
-> This is because `igrins plp` only reads recipes under `./recipes_logs`. An example file structure:
+> There will be one `[NIGHT].recipes` file save under `./recipes/[target_name]_recipes/`, and it will also be copied to `./recipes_logs`. 
+> The `igrins plp` only monitors (reads) recipes under `./recipes_logs`. An example file structure:
 ```
 plp 
 ├── recipe_logs
 │   └── 20170216.recipes
-|
+│
 ├── recipes                  
 │   ├── GJ281_recipes
 │   │   ├── 20170216.recipes

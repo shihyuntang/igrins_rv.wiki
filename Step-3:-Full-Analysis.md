@@ -19,8 +19,23 @@ Call as:
 
 > NOTE: Not all keywords have default values, meaning that **the code will not run without certain keywords explicitly specified**. These keywords are **-i**, **-temp**, **-logg**, and either one of **-g** or **-gX**. The user must be sure to specify keywords as needed if their desired run of the code varies from the defaults, as well (e.g. if they want to run H band instead of K, or use a different number of CPU threads).
 
+An example for STD mode
+```python
+(igrins_rv) --> python main_step3.py GJ281 -mode STD -HorK K -Wr 1 -nAB 1 -i 2.7561 -v 5 -g 20.1478 -t synthetic -temp 4000 -logg 4.5 -c 36 -plot -abs_out abs
+```
 
-With keywords
+An example for TAR mode
+```python
+(igrins_rv) --> python main_step3.py HD189733 -mode TAR -HorK K -Wr 1 -i 4.0276 -v 5 -gS init -gX 1 -c 36 -plot -t synthetic -temp 5000 -logg 4.5 -abs_out abs
+```
+The keyword `-gS init -gX 1` will let `IGRINS RV` looking for RVs as initial guess from the output of Step2, **Initguesser_results_1.csv**.
+
+If you have larger numbers of spectra and want higher precision of RVs, you might want to use the results from above command, and run
+```python
+(igrins_rv) --> python main_step3.py HD189733 -mode TAR -HorK K -Wr 1 -i 4.3789 -v 0 -gS rvre -gX 1 -c 36 -plot -t synthetic -temp 5000 -logg 4.5 -abs_out rel
+```
+
+#### With keywords
 
 * -mode : Specifies whether analysis is of RV standard (STD) or a normal target (TAR). 
 * -g : For STD star (-mode STD). Initial guess for RV (km/s) that will be uniformly applied to all observations. Given by Step 2 results. Use -gX instead if you want to reference an Initguesser_results file from a previous run of Step 2, which will have a different initial guess for each observation (-mode TAR). 

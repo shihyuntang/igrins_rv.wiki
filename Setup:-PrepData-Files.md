@@ -58,11 +58,14 @@ night tag humid temp zd press obs airmass
 20141123 0146 NOINFO NOINFO NOINFO NOINFO McD 1.3051
 20170128 0056 36.0 -0.3 34.035 1031.0 DCT 1.21
 20170216 NA NA NA NA NA NA NA
+20200105 0063 22.1 NOINFO 34.035 NOINFO GeminiS 1.15
 ```
 
 Only one A0 observation corresponds to each night (actual night). **temp** refers to the temperature at the observatory, **zd** to the zenith distance, and **press** to the atmospheric pressure. 
 
-Note that for McDonald data, "NOINFO" is filled in some A0 columns because the information is not provided in the fits file headers. Such a night would still be used, but these parameters would be allowed to vary. However, "NA" means no A0 star was observed, and *igrins_rv* will automatically skip over such an observation and refuse to analyze it.
+Note that for McDonald data, "NOINFO" is filled in some A0 columns because the information is not provided in the fits file headers. Such a night would still be used, but these parameters would be allowed to vary. However, "NA" means no A0 star was observed, and *igrins_rv* will automatically skip over such an observation and refuse to analyze it. 
+
+Likewise, for Gemini South data, "NOINFO" is filled for the temperature and pressure columns, although humidity and zenith distance have values.
 
 ## The terminal command for step0.py 
 **(!!only for user having IGRINS Observation MASTERLOG!!)**

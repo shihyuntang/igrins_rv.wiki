@@ -6,7 +6,7 @@ The following templates come with the package:
 ***
 
 
-### SYNTHMAG
+## SYNTHMAG
 The following templates are from the `SYNTHMAG IDL code` (Kochukhov 2007) with atmospheres profile from the PHOENIX NextGen model (Hauschildt et al. 1999) and the stellar lines from the VALD database (Ryabchikova et al. 2015). 
 Call these templates via for example:
 ```python 
@@ -36,7 +36,7 @@ If you used any of the about templates, please cite these papers:
 * [Hauschildt et al. 1999 (The NEXTGEN Model Atmosphere Grid. II. Spherically Symmetric Model Atmospheres for Giant Stars with Effective Temperatures between 3000 and 6800 K)](https://ui.adsabs.harvard.edu/abs/1999ApJ...525..871H/abstract)
 * [Ryabchikova et al. 2015 (A major upgrade of the VALD database)](https://iopscience.iop.org/article/10.1088/0031-8949/90/5/054005)
 
-### PHOENIX template from the Gottingen spectral library
+## PHOENIX template from the Gottingen spectral library
 A few sets of [Gottingen spectral templates](http://phoenix.astro.physik.uni-goettingen.de/?page_id=15) are available.
 Call these templates via for example:
 ```python 
@@ -53,7 +53,7 @@ Call these templates via for example:
 ```diff
 ---All stellar templates needed to be **flattened** before putting into use!!---
 ```
-### User supply templates
+## User supply templates
 If you would like to supply your own template, the filename must follow the convention 
 `user_T[temperature]_logg[logg]_[band]band.txt`, the file must be placed in ``./Engine/user_templates/`` , and the file itself must follow the format:
 

@@ -31,6 +31,11 @@ Call these templates via for example:
 
 > These can generally be applied to stars of the same log(g) and a Teff within a few hundred K of the template. 
 
+If you used any of the about templates, please cite these papers:
+* [Kochukhov 2007 (Spectrum synthesis for magnetic, chemically stratified stellar atmospheres)](https://ui.adsabs.harvard.edu/abs/2007pms..conf..109K/abstract)
+* [Hauschildt et al. 1999 (The NEXTGEN Model Atmosphere Grid. II. Spherically Symmetric Model Atmospheres for Giant Stars with Effective Temperatures between 3000 and 6800 K)](https://ui.adsabs.harvard.edu/abs/1999ApJ...525..871H/abstract)
+* [Ryabchikova et al. 2015 (A major upgrade of the VALD database)](https://iopscience.iop.org/article/10.1088/0031-8949/90/5/054005)
+
 ### PHOENIX template from the Gottingen spectral library
 A few sets of [Gottingen spectral templates](http://phoenix.astro.physik.uni-goettingen.de/?page_id=15) are available.
 Call these templates via for example:

@@ -45,6 +45,9 @@ Call these templates via for example:
 | H     | 6200 | 4.5 |
 
 
+```diff
+---All stellar templates needed to be **flattened** before putting into use!!---
+```
 ### User supply templates
 If you would like to supply your own template, the filename must follow the convention 
 `user_T[temperature]_logg[logg]_[band]band.txt`, the file must be placed in ``./Engine/user_templates/`` , and the file itself must follow the format:
@@ -58,4 +61,4 @@ If you would like to supply your own template, the filename must follow the conv
 
 with the same first line listed here, followed by the (vacuum) wavelength in angstroms and the normalized flux. There should be no trailing blank lines at the end of the file.
 
-> !!Note that the synthetic spectra needed to be flattened before putting into use!!
+

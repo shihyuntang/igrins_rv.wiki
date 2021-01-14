@@ -1,29 +1,53 @@
 
 ***
-*``IGRINS RV`` comes with a handful of synthetic stellar templates, but the user may wish to supply their own.*
+*``IGRINS RV`` comes with a handful of synthetic stellar templates, but the user may wish to supply their own.*\
+Details on how the supplied templates were constructed, as well as how sub-optimal choices of template Teff and log(g) may affect RVs, are given in the paper. \
+The following templates come with the package:
 ***
 
-Details on how the supplied templates were constructed, as well as how sub-optimal choices of template Teff and log(g) may affect RVs, are given in the paper. The following templates come with the package:
 
-| Band | Teff (K)  | log(g) (cgs) |
-| ---- | ------------- | ------------- |
-| H | 4000  | 4.5 |
-| H | 5000  | 4.5 |
-| H | 6200  | 4.5 |
-| H | 6400  | 4.5 |
-| K | 3600  | 4.0 |
-| K | 3600  | 4.5 |
-| K | 3700  | 4.5 |
-| K | 3900  | 4.5 |
-| K | 4000  | 3.5 |
-| K | 4000  | 4.5 |
-| K | 4400  | 4.5 |
-| K | 5000  | 4.5 |
+### SYNTHMAG
+The following templates are from the `SYNTHMAG IDL code` (Kochukhov 2007) with atmospheres profile from the PHOENIX NextGen model (Hauschildt et al. 1999) and the stellar lines from the VALD database (Ryabchikova et al. 2015). 
+Call these templates via for example:
+```python 
+(igrins_rv) --> python main_stepX.py [target name] -HorK H -t synthetic -temp 5000 -logg 4.5
+```
+|  Band  |   Teff (K)    |  log(g) (cgs) |
+| :----: | :-----------: | ------------- |
+| H & K | 3000 | 4.0 |
+| K     | 3500 | 4.0 |
+| H & K | 3500 | 4.5 |
+| K     | 3600 | 4.5 |
+| K     | 3700 | 4.5 |
+| K     | 3900 | 4.5 |
+| K     | 4000 | 3.5 |
+| H & K | 4000 | 4.5 |
+| K     | 4400 | 3.5 |
+| H & K | 5000 | 4.5 |
+| H     | 5800 | 4.5 |
+| H     | 6200 | 3.5 & 4.5 |
+| H     | 6400 | 4.5 |
+| H     | 6600 | 4.5 |
 
-These can generally be applied to stars of the same log(g) and a Teff within a few hundred K of the template. 
+> These can generally be applied to stars of the same log(g) and a Teff within a few hundred K of the template. 
 
+### PHOENIX template from the Gottingen spectral library
+A few sets of [Gottingen spectral templates](http://phoenix.astro.physik.uni-goettingen.de/?page_id=15) are available.
+Call these templates via for example:
+```python 
+(igrins_rv) --> python main_stepX.py [target name] -HorK K -t PHOENIX -temp 3700 -logg 4.5
+```
+|  Band  |   Teff (K)    |  log(g) (cgs) |
+| :----: | :-----------: | ------------- |
+| H & K | 3000 | 4.0 & 4.5 |
+| K     | 3700 | 4.5 |
+| K     | 4000 | 4.5 |
+| H     | 6200 | 4.5 |
+
+
+### User supply templates
 If you would like to supply your own template, the filename must follow the convention 
-``user_T[temperature]_logg[logg]_[band]band.txt``, the file must be placed in ``./Engine/user_templates/`` , and the file itself must follow the format:
+`user_T[temperature]_logg[logg]_[band]band.txt`, the file must be placed in ``./Engine/user_templates/`` , and the file itself must follow the format:
 
 ```python
  #      wave           flux

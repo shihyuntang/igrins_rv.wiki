@@ -13,11 +13,13 @@ Because we are only modifying **input of the recipe**, the first step is to make
 
 > If you already have ``igrins plp v2.2.0`` on your machine, you can just download `plp_main_step1.py`, `plp_main_step2.py`, and `plp_main_step2_s.py`. Put these three `.py` files at the same level as the `igr_pipe.py`.
 
-> You can follow the step by step tutorials below with example data given under the `./indata/20170216`
+> You can follow the step by step tutorials below with example data of the *GJ281* given under the `./indata/20170216` 
 
 ## Modify the raw data and make new recipe
   * Place your `.tmp` recipe file under `./recipes/[target_name]_recipes/`. 
-An example:
+> The `.tmp` recipe file can be obtained via simple command `python igr_pipe.py prepare-recipe-logs [NIGHT]` build-in the ``igrins plp`` **IF** you have the observation log under ``indata/[NIGHT]/IGRINS_DT_Log_[NIGHT]-1_[band].txt`` (More detail please visit [How to prepare recipe logs](https://github.com/igrins/plp/wiki/How-to-prepare-recipe-logs)). Without the observation log, one will need to make the `.tmp` recipe file manually.
+
+An example of the `.tmp` recipe file:
 ```python
 OBJNAME, OBJTYPE, GROUP1, GROUP2, EXPTIME, RECIPE, OBSIDS, FRAMETYPES
 # Available recipes : FLAT, THAR, SKY, A0V_AB, A0V_ONOFF, STELLAR_AB, STELLAR_ONOFF, EXTENDED_AB, EXTENDED_ONOFF
@@ -26,10 +28,14 @@ FLAT ON/OFF, FLAT, 11, 1, 30.000000, FLAT,11 12 13 14 15 16 17 18 19 20 21 22 23
 HR 1482, STD, 39, 1, 60.000000, A0V_AB, 39 40 41 42, A B B A
 GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
 ```
-> (also provided under: `./recipes/GJ281_recipes/20170216.recipes.tmp`)
+> Example .tmp for GJ281 is provided under: `./recipes/GJ281_recipes/20170216.recipes.tmp`
 * !!! There is a "space" in the first column of the SKY !!!
 
 * Run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`\
+Example command for the example data:
+```bash
+python plp_main_step1.py GJ\ 281 -c 4 
+```
 This step will generate a new recipe file `20170216.recipes` that separate the ABBA nodding into two pairs of AB and BA:
 ```python
 OBJNAME, OBJTYPE, GROUP1, GROUP2, EXPTIME, RECIPE, OBSIDS, FRAMETYPES
@@ -101,7 +107,9 @@ After seeing the `IGRINS Pipeline Finished` print out, we are ready for `plp_mai
 * `plp_main_step2.py` for **normal** usage
 * `plp_main_step2_s.py` for **Muti-RVs Per Night** usage
 
-Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`\
-Move the entire folder, the `./[target_name]` under `igrins_rv/input/`, and you are ready to get RVs out from your data!
+Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`.\
+Now, move the entire folder, the `./[target_name]`, in `plp-master/final_A_B_spec/` to `./igrins_rv-master/input/`. 
+
+Voilà, you are ready to get RVs out from your data with `IGRINS RV`!
 
 

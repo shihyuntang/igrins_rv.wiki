@@ -43,7 +43,11 @@ GJ 281, TAR, 62, 1, 600.000000, STELLAR_AB, 62 63, B A
 * There will be one `[NIGHT].recipes` file saved under `./recipes/[target_name]_recipes/`, and it will also be copied to `./recipes_logs`. 
   The `igrins plp` only monitors (reads) recipes under `./recipes_logs`. An example file structure:
 ```
-plp 
+plp(-master)
+├── functions
+│   ├── run_IGRINS.py
+│   └── ...
+│
 ├── recipe_logs
 │   └── 20170216.recipes
 │
@@ -52,7 +56,11 @@ plp
 │   │   ├── 20170216.recipes
 │   │   └── 20170216.recipes.tmp   
 │   ├── [Target]_recipes   
-│   └── ...          
+│   └── ... 
+│
+├── igr_pipe.py     
+├── plp_main_step1.py
+├── plp_main_step2.py
 └── ...
 ```
 

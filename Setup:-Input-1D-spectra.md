@@ -17,7 +17,7 @@ Because we are only modifying **input of the recipe**, the first step is to make
 
 ## Modify the raw data and make new recipe
   * Place your `.tmp` recipe file under `./recipes/[target_name]_recipes/`. 
-> The `.tmp` recipe file can be obtained via simple command `python igr_pipe.py prepare-recipe-logs [NIGHT]` build-in the ``igrins plp`` **IF** you have the observation log under ``indata/[NIGHT]/IGRINS_DT_Log_[NIGHT]-1_[band].txt`` (More detail please visit [How to prepare recipe logs](https://github.com/igrins/plp/wiki/How-to-prepare-recipe-logs)). Without the observation log, one will need to make the `.tmp` recipe file manually.
+> The `.tmp` recipe file can be obtained via the simple command `python igr_pipe.py prepare-recipe-logs [NIGHT]` built into ``igrins plp`` **IF** you have the observation log under ``indata/[NIGHT]/IGRINS_DT_Log_[NIGHT]-1_[band].txt`` (For more detail, please visit [How to prepare recipe logs](https://github.com/igrins/plp/wiki/How-to-prepare-recipe-logs)). Without the observation log, one will need to make the `.tmp` recipe file manually.
 
 An example of the `.tmp` recipe file:
 ```python

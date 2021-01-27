@@ -26,7 +26,7 @@ Call these templates via for example:
 | H & K | 5000 | 4.5 |
 | H     | 5800 | 4.5 |
 | H     | 6200 | 3.5 & 4.5 |
-| H     | 6400 | 4.5 |
+| H & K | 6400 | 4.5 |
 | H     | 6600 | 4.5 |
 
 > These can generally be applied to stars of the same log(g) and a Teff within a few hundred K of the template. 

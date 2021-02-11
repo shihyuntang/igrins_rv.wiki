@@ -19,7 +19,7 @@ Call as:
 
 An example:
 ```python
-(igrins_rv) --> python main_step2.py GJ281 HorK K -Wr 1 -i 10 -v 5 -g 25 -t synthetic -temp 4000 -logg 4.5 -c 36 -plot -l_use 6
+(igrins_rv) --> python main_step2.py GJ281 -HorK K -Wr 1 -i 10 -v 5 -g 25 -t synthetic -temp 4000 -logg 4.5 -c 36 -plot -l_use 6
 ```
 > When this code is done executing, it would print the mean RV and vsin(i) of the input observations. The measurements of each individual observation would be saved in a Initguesser_results\_[run\_number].csv file, under "./Output/[target\_name]\_[band]/".
 

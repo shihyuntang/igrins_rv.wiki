@@ -25,7 +25,6 @@ Please read all of the following in order before running ``IGRINS RV``.:
    * [Step 4: vsini Uncertainty Calculation](https://github.com/shihyuntang/igrins_rv/wiki/Step-4:-vsini-Uncertainty-Calculation)
 * [FAQ](https://github.com/shihyuntang/igrins_rv/wiki/FAQ)
 
-
 Please cite these papers if you use ``IGRINS RV``:
 * `` igrins plp v2.2.0`` paper https://zenodo.org/record/845059#.Xzlp5C0wJQI
 * ``Telfit`` paper https://ui.adsabs.harvard.edu/abs/2014AJ....148...53G/abstract

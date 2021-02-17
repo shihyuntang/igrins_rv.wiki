@@ -6,14 +6,14 @@ NOTE:The current versions (v0.9.X) of ``IGRINS RV`` has only been tested on Linu
 
 ## Package installation (part 1)
 
-First, download/clone **igrins_rv** from github and extract it to the directory of your choice. Then cd to the directory. 
+First, download/clone **igrins_rv** from github (and extract it) to the directory of your choice. Then `cd` to the directory. 
 
 ### Package installation with conda
 You can use a single command to setup an environment with all needed packages (except ``Telfit``):
 ```
 conda env create
 ```
-(using the **environment.yml** file)
+(reading the **environment.yml** file, and install all the package listed inside)
 
 This will create an environment called ``igrins_rv``. You can use
 ```
@@ -37,8 +37,8 @@ If you are successful, your command line will look like
 ```
 
 ### Manual package installation
-If you do not have **Conda**, the basic requirement for running ``IGRINS RV``\
-is with python.3.7 or later, and following packages/versions:\
+If you do not have **Conda**, the basic requirement for running ``IGRINS RV`` 
+is with python.3.7 or later, and following packages/versions:
 * python=3.7
 * matplotlib=3.1.3
 * numpy=1.18.1
@@ -87,7 +87,7 @@ line 60: num_rundirs = 4
 ```
 to a number that is **THREE** times the threads you intend to use.
 
-Now, enter the `igrins_rv` environment (within which Telfit must be installed) and cd into `Telluric-Fitter-master`, then run
+Now, enter the `igrins_rv` environment (within which Telfit must be installed) and `cd` into `Telluric-Fitter-master`, then run
 ```
 (igrins_rv) --> python setup.py build
 (igrins_rv) --> python setup.py install
@@ -116,7 +116,7 @@ A missing **space** between *STOP* and *'STOPPED'*.
 
 2. Open `Telluric-Fitter-master/setup.py` and commented out line 211, 
 ```
-subprocess.check_call(["tar", "-xzf", '{}{}'.format(TELLURICMODELING, fname), '-C', TELLURICMODELING])
+#subprocess.check_call(["tar", "-xzf", '{}{}'.format(TELLURICMODELING, fname), '-C', TELLURICMODELING])
 ```
 This line will unzip again the problematic file that we just fix in (1), so remove/commented it out.
 
@@ -129,7 +129,7 @@ Then, you can use
 ```
 conda list
 ```
-to check if Telfit installed successfully.
+to check if `Telfit` installed successfully.
 
 
 
@@ -140,6 +140,8 @@ To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra red
 Thus, one will alway need to re-run ``igrins plp`` to get separated A and B frame 1D spectra.
 Download or clone ``igrins plp v2.2.0`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).
 See [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra) for more detail.
+
+> If you are only testing the function of `IGRINS RV`, you can skip steps related to `plp`, and go to the **Main RV program**: [Step 1: Telluric Modeling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modeling). Example data for running through **Main RV program** are provided.
 
 > If you already have ``igrins plp v2.2.0`` on your machine, you can just download `plp_main_step1.py`, `plp_main_step2.py`, and `plp_main_step2_s.py`. Put these three `.py` files at the same level as the `igr_pipe.py`.
 

@@ -110,6 +110,8 @@ After seeing the `IGRINS Pipeline Finished` print out, we are ready for `plp_mai
 Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`.\
 Now, move the entire folder `plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`. 
 
-Voilà, you are ready to get RVs out from your data with `IGRINS RV`!
+Voilà, you are almost ready to get RVs out from your data with `IGRINS RV`!\
+you will next need to [setup the PrepData file](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files),
+and choose the stellar template you would like to use [here](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Stellar-Templates)
 
 

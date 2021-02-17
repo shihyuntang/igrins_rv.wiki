@@ -19,7 +19,7 @@ Call as:
 
 > NOTE: Not all keywords have default values, meaning that **the code will not run without certain keywords explicitly specified**. These keywords are **-i**, **-temp**, **-logg**, and either one of **-g** or **-gX**. The user must be sure to specify keywords as needed if their desired run of the code varies from the defaults, as well (e.g. if they want to run H band instead of K, or use a different number of CPU threads).
 
-*An example for STD mode (for the example data, GJ281)*
+*&dagger; An example for STD mode (for the example data, GJ281)*
 ```bash
 (igrins_rv) --> python main_step3.py GJ281 -mode STD -HorK K -Wr 1 -nAB 1 -i 2.7561 -v 5 -g 20.1478 -t synthetic -temp 4000 -logg 4.5 -c 4 -plot -abs_out abs
 ```
@@ -36,8 +36,7 @@ An example for TAR mode
 ```
 >  In the above command, we have also set the keyword `-abs_out rel`, which will give relative RVs (more precise) rather than absolute RVs (less precise). 
 
-
-*An example for target GJ281 to get the relative RVs*
+*&dagger; An example for target GJ281 to get the relative RVs*
 ```bash
 (igrins_rv) --> python main_step3.py GJ281 -mode STD -HorK K -Wr 1 -nAB 1 -i 3.0755 -v 0 -g 19.9611 -t synthetic -temp 4000 -logg 4.5 -c 4 -plot -abs_out rel
 ```

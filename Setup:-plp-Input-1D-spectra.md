@@ -31,7 +31,8 @@ GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
 > Example .tmp for GJ281 is provided under: `./recipes/GJ281_recipes/20170216.recipes.tmp`
 * !!! There is a "space" in the first column of the SKY !!!
 
-* Run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`\
+* Run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`
+
 Example command for the example data:
 ```bash
 python plp_main_step1.py GJ\ 281 -c 4 
@@ -106,6 +107,11 @@ This would set up ``IGRINS RV`` to ultimately generate three RVs instead of one 
 After seeing the `IGRINS Pipeline Finished` print out, we are ready for `plp_main_step2.py` or `plp_main_step2_s.py`.
 * `plp_main_step2.py` for **normal** usage
 * `plp_main_step2_s.py` for **Muti-RVs Per Night** usage
+
+Example command:
+```bash
+python plp_main_step2.py GJ\ 281
+```
 
 Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`.\
 Now, move the entire folder `plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`. 

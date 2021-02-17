@@ -25,7 +25,8 @@ Please read all of the following in order before running ``IGRINS RV``.:
    * [Step 4: vsini Uncertainty Calculation](https://github.com/shihyuntang/igrins_rv/wiki/Step-4:-vsini-Uncertainty-Calculation)
 * [FAQ](https://github.com/shihyuntang/igrins_rv/wiki/FAQ)
 
-**Example data**:
+**Example data/Example Commands**:\
+All example commands shown in wiki pages work with example data listed below!
 1. Under the `plp/indata/`. Contain raw spectral image for testing all `plp` related steps.
 2. Under the `igrins_rv/Example/`. Contain 1D spectra reduced via the `plp` package, for testing all `IGRINS RV`  related steps.
 > If you are only testing the function of `IGRINS RV`, please skip all steps related to `plp`.

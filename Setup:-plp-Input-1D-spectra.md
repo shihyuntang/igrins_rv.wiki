@@ -108,7 +108,7 @@ After seeing the `IGRINS Pipeline Finished` print out, we are ready for `plp_mai
 * `plp_main_step2_s.py` for **Muti-RVs Per Night** usage
 
 Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`.\
-Now, move the entire folder, the `./[target_name]`, in `plp-master/final_A_B_spec/` to `./igrins_rv-master/input/`. 
+Now, move the entire folder `plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`. 
 
 Voilà, you are ready to get RVs out from your data with `IGRINS RV`!
 

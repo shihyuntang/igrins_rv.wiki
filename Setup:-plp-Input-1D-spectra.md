@@ -33,7 +33,7 @@ GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
 
 * Run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`
 
-Example command for the example data:
+*Example command for the example data*:
 ```bash
 python plp_main_step1.py GJ\ 281 -c 4 
 ```
@@ -108,7 +108,7 @@ After seeing the `IGRINS Pipeline Finished` print out, we are ready for `plp_mai
 * `plp_main_step2.py` for **normal** usage
 * `plp_main_step2_s.py` for **Muti-RVs Per Night** usage
 
-Example command:
+*Example command*:
 ```bash
 python plp_main_step2.py GJ\ 281
 ```

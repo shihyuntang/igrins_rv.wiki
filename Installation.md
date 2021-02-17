@@ -136,7 +136,7 @@ to check if `Telfit` installed successfully.
 ***
 ## Packages installation (part 3) - ``igrins plp``
 
-> If you are only testing the function of `IGRINS RV`, you can skip steps related to `plp`, and go to the **Main RV program**: [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling). Example data for running through **Main RV program** are provided.
+> If you are only testing the function of `IGRINS RV`, you can skip steps related to `plp`, and go to the **Main RV program**: [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling). Example data and PrepData files for running through **Main RV program** are provided.
 
 To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra reduced by ``igrins plp v2.2.0`` from muti-exposure. Thus, one will alway need to re-run ``igrins plp`` to get separated A and B frame 1D spectra.
 Download or clone ``igrins plp v2.2.0`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).

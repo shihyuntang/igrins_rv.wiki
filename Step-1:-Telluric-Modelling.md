@@ -3,6 +3,32 @@
 *Defines the wavelength regions to be analyzed; generates a synthetic, high-resolution telluric template for use in later model fits on a night by night basis.*
 ***
 
+### Input data
+If you get the 1D spectra from running through `igrins plp`, please check if you already move the entire folder `plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`.
+
+If you wish to use six nights of example 1D spectra data for star, GJ281, please move the `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. And also move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` under `./igrins_rv-master/input/Prepdata/`
+
+The folder structure should look like:
+```
+igrins_rv(-master)
+├── Engine
+│   └── ...
+│
+├── Input
+│   ├── Prepdata
+│   │   ├── Prepdata_A0_GJ281.txt
+│   │   └── Prepdata_targ_GJ281.txt
+│   ├── GJ281
+│   │   ├── 20170106
+│   │   ├── 20170128
+│   │   └── ...
+│   └── UseWv
+│       └── ... 
+├── Output
+│   └── ... 
+└── ... 
+```
+
 ###  Defining analysis regions
 By default, ``IGRINS RV`` analyzes portions of 5 echelle orders in the H band and 4 in the K band. These regions were handpicked based off visual inspections of preliminary fits to target star spectra.
 

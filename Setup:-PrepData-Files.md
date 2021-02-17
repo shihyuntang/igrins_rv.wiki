@@ -12,30 +12,7 @@
 
 **If you DO NOT have a copy of the IGRINS Observation MASTERLOG:** You cannot run Step 0, but must make the PrepData files yourself. Details on their contents and format are given below.
 
-> Six nights of example spectra data for star, GJ281, are provided under the `./Example/`\
-> Please copy the `GJ281` folder to the `Input` folder, and put the two `PrepData_A0_GJ281.txt` and `PrepData_targ_GJ281.txt` under the `Prepdata` folder\
-> The folder structure should look like:
-```
-igrins_rv(-master)
-├── Engine
-│   └── ...
-│
-├── Input
-│   ├── Prepdata
-│   │   ├── Prepdata_A0_GJ281.txt
-│   │   └── Prepdata_targ_GJ281.txt
-│   ├── GJ281
-│   │   ├── 20170106
-│   │   ├── 20170128
-│   │   └── ...
-│   └── UseWv
-│       └── ... 
-├── Output
-│   └── ... 
-└── ... 
-```
-
-Each target star run with ``IGRINS RV`` requires two PrepData files, **PrepData_targ_[target name].txt** and **PrepData_A0_[target name].txt**. 
+Each target star run with ``IGRINS RV`` requires two PrepData files, `PrepData_targ_[target name].txt` and `PrepData_A0_[target name].txt`. 
 
 ### PrepData_targ_[target name].txt:
 `PrepData_targ_[target name].txt` contains the relevant information on the target star observations themselves. An example:

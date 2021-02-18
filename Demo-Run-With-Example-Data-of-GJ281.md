@@ -237,6 +237,8 @@ Whole process DONE!!!!!!, Duration: 0:32:15.134722
 Output saved under ./Output/GJ281_K/RV_results_1
 The final RV estimates you are looking for are in the RVresultsSummary files!
 ```
+> Tips: you can visually check how the fitting goes by looking at plots saved under `./Output/GJ281_K/figs/main_step3_K_1/`
+
 
 ### Step 3 - run2 (getting the relative RVs)
 > Command difference from the previous one are:
@@ -263,5 +265,37 @@ The final RV estimates you are looking for are in the RVresultsSummary files!
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.7557 -v 0 -gS rvre -gX 1 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out rel -sk_check
 ...
+RV mean = -0.0075 km/s, std = 0.0316 km/s
+vsini mean = 3.7557 km/s, std = 0.0000 km/s
+
+Whole process DONE!!!!!!, Duration: 0:30:54.705114
+Output saved under ./Output/GJ281_K/RV_results_3
+The final RV estimates you are looking for are in the RVresultsSummary files!
+####################################################################################
+```
 
 ## Step 4: vsini Uncertain Calaualtion
+```shell
+(igrins_rv) ~/igrins_rv-master $ python main_step4.py GJ281 -run1 2 -run2 3 -HorK K
+####################################################################################
+
+---------------------------------------------------------------
+Input Parameters:
+    Tartget             =  GJ281
+    Filter              =  K band 
+    Run 1               =  RV_results_2    <------- Should be run where vsini = best guess
+    Run 2               =  RV_results_3    <------- Should be run where vsini = best guess +- sigma
+    
+Press [Y]es to continue, [N]o to quite...
+ --> y
+---------------------------------------------------------------
+Running Step 4 for GJ281...
+Writing output to ./Output/GJ281_K/RV_results_2_3_combined
+Combined RV results: mean=-0.0071 km/s, std=0.0291 km/s
+
+
+Whole process DONE!!!!!!, Duration: 0:00:02.393307
+Output saved under ./Output/GJ281_K/RV_results_2_3_combined
+####################################################################################
+```
+

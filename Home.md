@@ -15,7 +15,7 @@ News:
 
 For the sake of efficiency, 'IGRINS RV' is broken up into several different steps. After [installing](https://github.com/shihyuntang/igrins_rv/wiki/Installation) all the required packages, the best way to learn how these steps work is to follow our [demo](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281) using the example data provided. The demo will demonstrate how one user might run the steps of 'IGRINS RV' to go from raw data to final RV measurements. 
 
-As you go through the demo, navigate to the other wiki pages as they are linked to get a more detailed description of how each step works and why you're running it. Once you've finished the demo and would like to begin analyzing your real science targets, these other pages will also provide explain what options you have for modifying the code's default inputs to best suit the needs of your science:
+As you go through the demo, navigate to the other wiki pages as they are linked to get a more detailed description of how each step works and why you're running it. Once you've finished the demo and would like to begin analyzing your real science targets, these other pages will also explain what options you have for modifying the code's default inputs to best suit the needs of your science:
 
 * [Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation)
 * [Overview and Workflow](https://github.com/shihyuntang/igrins_rv/wiki/Overview-and-Workflow)

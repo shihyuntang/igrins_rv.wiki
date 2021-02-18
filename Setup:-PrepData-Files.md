@@ -69,8 +69,8 @@ Likewise, for Gemini South data, "NOINFO" is filled for the temperature and pres
 **(!!only for user having IGRINS Observation MASTERLOG!!)**
 
 Call as:
-```python
-(igrins_rv) --> python main_step0.py [target name]
+```shell
+(igrins_rv) ~$ python main_step0.py [target name]
 ```
 
 With keywords
@@ -89,8 +89,8 @@ With keywords
 Different from the normal `step0.py`, you need to place the `./recipes/[target_name]_recipes/` that you obtained from [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra#muti-rvs-per-night) under `./Night_Split/`. Need the `recipes` to help track the night split you made.
 
 Then call as:
-```python
-(igrins_rv) --> python main_step0_s.py [target name]
+```shell
+(igrins_rv) ~$ python main_step0_s.py [target name]
 ```
 
 > After this step, **Muti-RVs Per Night** runs just like the normal run.

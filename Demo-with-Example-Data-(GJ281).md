@@ -18,7 +18,7 @@ Make sure you have all the packages installed, if not, please visit [Installatio
 Input:
 ```shell
 ~/plp-master $ python plp_main_step1.py GJ\ 281 -c 6
-```shell
+```
 
 Output:
 ```shell

@@ -105,7 +105,7 @@ or
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step1.py GJ281 -HorK K -Wr 1 -c 6 -plot
 ```
-> While the code is running, visit [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling) to learn about what you've just started. 
+While the code is running, visit [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling) to learn about what you've just started. And if you're curious about how what you've done so far fits into the larger overall structure of the pipeline, check out [Overview and Workflow](https://github.com/shihyuntang/igrins_rv/wiki/Overview-and-Workflow) (you may want to skim this and return to it once you've finished the demo).
 
 After a long series of printouts from `Telfit`, you should get this final info:
 
@@ -119,16 +119,18 @@ You can now run main_step2.py to produce RV and vsini initial guess(es)
 ####################################################################################
 ```
 
-> Tips: All important printouts are also saved under the `.log` file, e.g., `/igrins_rv-master/Output/GJ281_K/A0Fits/GJ281_K_A0Fits.log`
-
+> Tip: All important printouts are also saved under the `.log` file, e.g., `/igrins_rv-master/Output/GJ281_K/A0Fits/GJ281_K_A0Fits.log`
 
 
 ## Step 2: Initial Convergence
-### Step 2 - run1
+### Step 2 - Run No. 1
 
+Input:
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step2.py GJ281 -HorK K -Wr 1 -i 10 -v 5 -g 25 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -l_use 6
-
+```
+Output:
+```shell
 ####################################################################################
 
 ---------------------------------------------------------------
@@ -163,9 +165,9 @@ Working on order 06, night 004/006 (20170216) PID:67788...
 Working on order 06, night 005/006 (20170910) PID:67789...
 Working on order 06, night 006/006 (20170911) PID:67790...
 ```
-> While the code is running, you can visit [Step 2: Initial Convergence](https://github.com/shihyuntang/igrins_rv/wiki/Step-2:-Initial-Convergence) to learn more about what is going on here!
+While the code is running, visit [Step 2: Initial Convergence](https://github.com/shihyuntang/igrins_rv/wiki/Step-2:-Initial-Convergence) to learn more about what is going on here.
 
-After a while, you should get these final info.
+After a while, you should get this final printout:
 ```shell
 --------!Initial Guess!--------
 RV results:    mean= 20.1224 km/s, median= 20.1315 km/s, std= 0.0404 km/s
@@ -178,17 +180,22 @@ OR, you can go on to the full RV analysis in Step 3.
 ####################################################################################
 ```
 
-### Step 2 - run2 (optional, we still do it here for demonstration purpose)
-Now, let's rerun `Step 2: Initial Convergence` again but with initial RV guess per night taken from `./Output/GJ281_K/Initguesser_results_1.csv`.
+### Step 2 - Run No. 2 (This is optional and we do it here for demonstration purposes)
+Let's rerun `Step 2: Initial Convergence` again, but with each observation's initial RV guess taken from `./Output/GJ281_K/Initguesser_results_1.csv`.
 
-> Command difference from the previous one are:
+> The command will be different from the previous one in that:
 > 1. -i 10 --> -i 5
 > 2. -g 25 --> -gX 1
 
-> Tips: add `-sk_check` in the command to skip the [Y]es and [N]o Input Parameters checking process. Useful when running a sequence of nights in a script.
+> Tip: add `-sk_check` to your command to skip the [Y]es and [N]o Input Parameters checking process. This is useful when running a sequence of commands in a script.
 
+Input:
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step2.py GJ281 -HorK K -Wr 1 -i 5 -v 5 -gX 1 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -l_use 6 -sk_check
+```
+
+Output:
+```shell
 ####################################################################################
 
 ---------------------------------------------------------------
@@ -217,13 +224,16 @@ OR, you can go on to the full RV analysis in Step 3.
 
 
 ## Step 3: Full Analysis
-### Step 3 - run1 (getting the absolute RVs)
-For Step3, the input parameters are based on the results from step2. \
-For the vsini `-i`, use the `vsini results: mean= 3.1850 km/s` from step2 (command: `-i 3.1850`).\
-For the RV, use the `./Output/GJ281_K/Initguesser_results_2.csv` from step2 (command: `-gS init -gX 2`).
+### Step 3 - Run No. 1 (getting precise absolute RVs)
+The input parameters for Step 3 are based on the results from step 2. \
+For the starting vsini guess (`-i`), use the printout from Step2 2: `vsini results: mean= 3.1850 km/s` from step2 (command: `-i 3.1850`).\
+For the starting guesses for the RVs, use the `./Output/GJ281_K/Initguesser_results_2.csv` from Step 2 (command: `-gS init -gX 2`).
 
+Input:
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.1850 -v 5 -gS init -gX 2 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out abs -sk_check
+```
+```shell
 ####################################################################################
 
 ---------------------------------------------------------------
@@ -244,7 +254,7 @@ Working on order 01/04 (3), night 006/006 (20170911) PID:68296...
   --> Bad S/N 26.987 < 50 for 20170216B 0062, SKIP
 ...
 ```
-> While the code is running, you can visit [Step 3: Full Analysis](https://github.com/shihyuntang/igrins_rv/wiki/Step-3:-Full-Analysis) to learn more about what is going on here!
+While the code is running, visit [Step 3: Full Analysis](https://github.com/shihyuntang/igrins_rv/wiki/Step-3:-Full-Analysis) to learn more about what is going on here.
 
 After a while, you should get these final info.
 ```shell
@@ -255,17 +265,21 @@ Whole process DONE!!!!!!, Duration: 0:32:15.134722
 Output saved under ./Output/GJ281_K/RV_results_1
 The final RV estimates you are looking for are in the RVresultsSummary files!
 ```
-> Tips: you can visually check how the fitting goes by looking at plots saved under `./Output/GJ281_K/figs/main_step3_K_1/`
+You can visually check how the fitting went by looking at the plots saved under `./Output/GJ281_K/figs/main_step3_K_1/`
 
 
-### Step 3 - run2 (getting the relative RVs)
-> Command difference from the previous one are:
-> 1. -i 3.1850 --> 3.3244 (vsini mean from RV_results_1)
-> 2. -gS init -gX 2 --> -gS rvre -gX 1
-> 3. -abs_out abs --> -abs_out rel
+### Step 3 - Run No. 2 (getting relative RVs that are more precise than the absolute RVs)
+> The command differences from the previous one are:
+> 1. -i 3.1850 --> 3.3244 (start the mean vsini output by the previous run)
+> 2. -gS init -gX 2 --> -gS rvre -gX 1 (start from the output RVs from the previous run)
+> 3. -abs_out abs --> -abs_out rel (get relative, not absolute, RVs)
 
+Input:
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.3244 -v 0 -gS rvre -gX 1 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out rel -sk_check
+```
+Output:
+```
 ...
 RV mean = -0.0071 km/s, std = 0.0291 km/s
 vsini mean = 3.3244 km/s, std = 0.0000 km/s
@@ -276,12 +290,16 @@ The final RV estimates you are looking for are in the RVresultsSummary files!
 ####################################################################################
 ```
 
-### Step 3 - run3 (getting the relative RVs with vsini + 1sigma)
-> Command difference from the previous one are:
-> 1. -i 3.3244 --> 3.7557 (RV_results_1's vsini mean + std, 3.3244 + 0.4313 = 3.7557)
+### Step 3 - Run No. 3 (getting the relative RVs with vsini fixed at its best fit plus 1 sigma)
+> Difference in the terminal command from the previous one is:
+> 1. -i 3.3244 --> 3.7557 (Use RV_results_1's mean vsini plus the standard deviation of that estimate, 3.3244 + 0.4313 = 3.7557)
 
+Input:
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.7557 -v 0 -gS rvre -gX 1 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out rel -sk_check
+```
+Output:
+```shell
 ...
 RV mean = -0.0075 km/s, std = 0.0316 km/s
 vsini mean = 3.7557 km/s, std = 0.0000 km/s
@@ -292,9 +310,15 @@ The final RV estimates you are looking for are in the RVresultsSummary files!
 ####################################################################################
 ```
 
-## Step 4: vsini Uncertain Calaualtion
+Why would you purposefully try to calculate RVs with vsini offset from your best estimate? Read about [Step 4].(https://github.com/shihyuntang/igrins_rv/wiki/Step-4:-vsini-Uncertainty-Calculation)
+
+## Step 4: Calculating the impact of vsini uncertainty on your RVs
+Input:
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step4.py GJ281 -run1 2 -run2 3 -HorK K
+```
+Output:
+```shell
 ####################################################################################
 
 ---------------------------------------------------------------
@@ -318,6 +342,6 @@ Output saved under ./Output/GJ281_K/RV_results_2_3_combined
 ```
 
 Voilà, you are ready to run `IGRINS RV` with your science data!\
-> It might be useful to take look [Overview and Workflow](https://github.com/shihyuntang/igrins_rv/wiki/Overview-and-Workflow) before you try to run with your science data.
+> It might be useful to take a look at [Overview and Workflow](https://github.com/shihyuntang/igrins_rv/wiki/Overview-and-Workflow) again before you try to run the pipeline with your science data.
 
 

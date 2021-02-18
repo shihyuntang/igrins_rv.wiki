@@ -63,7 +63,7 @@ Now overwrite the fits header from RAW to get the right JD time for each nodding
 Step 2 Ended. You are now ready for running IGRINS RV
 Please copy the reduced 1D spectra target folder under "./final_A_B_spec" to the "input" folder in the "igrins_rv-master"
 ```
-Now you can find all the reduced 1D spectra under `./plp-master/final_A_B_spec/GJ281`. Now copy this folder to `./igrins_rv-master/input/`, where 'IGRINS RV' will look for it. You are now ready to start running the `IGRINS RV` pipeline itself. 
+Now you can find all the reduced 1D spectra under `./plp-master/final_A_B_spec/GJ281`. Copy this folder to `./igrins_rv-master/input/`, where 'IGRINS RV' will look for it. You are ready to start running the `IGRINS RV` pipeline itself. 
 ***
 # Demo for `IGRINS RV`
 ## Input data
@@ -104,9 +104,9 @@ or
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step1.py GJ281 -HorK K -Wr 1 -c 6 -plot
 ```
-> While the code is running, visit [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling) to learn about what you've just done. 
+> While the code is running, visit [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling) to learn about what you've just started. 
 
-After a long printouts from `Telfit`, you should get these final info.
+After a long series of printouts from `Telfit`, you should get this final info:
 
 ```shell
 A0 Fitting Done!

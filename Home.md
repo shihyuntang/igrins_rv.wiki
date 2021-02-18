@@ -12,7 +12,7 @@ News:
 
 
 ***
-Please read all of the following in order before running ``IGRINS RV``.:
+The best way to learn how `IGRINS RV` works is to first play with the example data following steps in [Demo Run With Example Data of GJ281](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281). While you waiting for the example code to finish, please read all of the following pages so you know how to change the command to fit your OWN science targets:
 * [Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation)
 * [Overview and Workflow](https://github.com/shihyuntang/igrins_rv/wiki/Overview-and-Workflow)
    * [Setup: (plp) Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-plp-Input-1D-spectra)
@@ -25,8 +25,7 @@ Please read all of the following in order before running ``IGRINS RV``.:
    * [Step 4: vsini Uncertainty Calculation](https://github.com/shihyuntang/igrins_rv/wiki/Step-4:-vsini-Uncertainty-Calculation)
 * [FAQ](https://github.com/shihyuntang/igrins_rv/wiki/FAQ)
 
-**Example data/Example Commands**:\
-All example commands with &dagger; shown in wiki pages work with example data listed below!
+**Example data:\
 1. Under the `plp/indata/`. Contain raw spectral image for testing all `plp` related steps.
 2. Under the `igrins_rv/Example/`. Contain 1D spectra reduced via the `plp` package, for testing all `IGRINS RV`  related steps.
 > If you are only testing the function of `IGRINS RV`, please skip all steps related to `plp`.

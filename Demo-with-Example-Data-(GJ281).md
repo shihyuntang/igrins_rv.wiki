@@ -7,8 +7,11 @@ If you are only testing the function of `IGRINS RV` -- and not that of the 'plp'
 
 ```diff
 ---GJ281 is an RV standard (STD); however, for the sake of demonstration, we 
+```diff
 treat GJ281 as a normal target (TAR) in this demo.!!! If you want to see how 
+```diff
 the input commands would be different if we were treating GJ281 as an RV standard, 
+```diff
 that information can be found throughout the wiki pages on Step1 -- Step4. ---
 ```
 

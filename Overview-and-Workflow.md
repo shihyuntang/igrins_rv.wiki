@@ -13,13 +13,13 @@ Example data (spectra) for star, GJ281, is provided under the `igrins_rv/Example
 There are also two other steps that can be run, depending on the user and their science. Each step is provided in the package as a separate file and can be run from the command line with keywords specifying all relevant information.
 
 All steps are run as 
-```
-(igrins_rv) --> python main_stepX.py [target name] [keywords]
+```shell
+(igrins_rv) ~$ python main_stepX.py [target name] [keywords]
 ```
 where X is the step number (0-4) and information on the keywords for the step can be found with
 
-```
-(igrins_rv) --> python main_stepX.py [target name] -h
+```shell
+(igrins_rv) ~$ python main_stepX.py [target name] -h
 ```
 
 The -h command here means --help.

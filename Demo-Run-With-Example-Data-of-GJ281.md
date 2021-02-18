@@ -4,14 +4,42 @@ Here, you will find example input commands and the printouts. \
 The purpose of this page is to give users a quick sense on how the `IGRINS RV` works. \
 For real world application on science targets, please find more detailed description that guid you modifying the inputs for your OWN targets.
 
+If you are only testing the function of `IGRINS RV`, please go to [Demo for `IGRINS RV`](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281/_edit#demo-for-igrins-rv) section directly 
+
 > !!!GJ281 is a RV standard (STD); however, for demonstration purpose, we treat GJ281 as a normal target (TAR) in this demo.!!!
 ***
 
+# Demo for getting the 1D spectra with `plp v2.2.0`
+## Step 1: Making the bash run script
+```shell
+~/plp-master $ python plp_main_step1.py GJ\ 281 -c 6
+Step 1...
+-------------------------------------
+process dates:
+ 20170216 
+-------------------------------------
+Making A/B/AB recipes under plp read folder: ./recipe_log
+Clearing dir ./recipe_log/ 
+done
+ processing: 20170216, 100.00% 1/1 -------------------------------------
+Making .sh file
+Step 2 Ended, please run --> bash GJ281_run_igrins.sh manually
+```
 
+## Step 2: run `plp v2.2.0` with the bash script
+Now `cd` to `./run_sh`, and run
+```shell
+~/plp-master $ bash GJ281_run_igrins1.sh
+...
+```
+> While the code is running, you can visit [Setup: plp Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-plp-Input-1D-spectra) to learn more about what is going on here!
+
+## Step 3: 
+
+***
+# Demo for `IGRINS RV`
 ## Input data
-If you get the 1D spectra from running through `igrins plp`, please check if you already move the entire folder `plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`.
-
-If you wish to use six nights of example 1D spectra data for star, GJ281, please move the `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. And also move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` under `./igrins_rv-master/input/Prepdata/`
+Please move the `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. And also move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` under `./igrins_rv-master/input/Prepdata/`
 
 The folder structure should look like:
 ```
@@ -128,6 +156,7 @@ Now, let's rerun `Step 2: Initial Convergence` again but with initial RV guess p
 (igrins_rv) ~/igrins_rv-master $ python main_step2.py GJ281 -HorK K -Wr 1 -i 5 -v 5 -gX 1 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -l_use 6 -sk_check
 ####################################################################################
 
+---------------------------------------------------------------
 Running Step 2 for GJ281...
 This Will Take a While..........
 Writing output to ./Output/GJ281_K/Initguesser_results_2.csv
@@ -178,8 +207,21 @@ Working on order 01/04 (3), night 006/006 (20170911) PID:68296...
 ```
 > While the code is running, you can visit [Step 3: Full Analysis](https://github.com/shihyuntang/igrins_rv/wiki/Step-3:-Full-Analysis) to learn more about what is going on here!
 
+After a while, you should get these final info.
+```shell
+RV mean = 19.9862 km/s, std = 0.0364 km/s
+vsini mean = 3.3244 km/s, std = 0.4313 km/s
+
+Whole process DONE!!!!!!, Duration: 0:32:15.134722
+Output saved under ./Output/GJ281_K/RV_results_1
+The final RV estimates you are looking for are in the RVresultsSummary files!
+```
 
 ### Step 3 - run2 (getting the relative RVs)
+
+```shell
+(igrins_rv) ~/igrins_rv-master $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.3244 -v 0 -gS rvre -gX 1 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out rel -sk_check
+```
 
 ### Step 3 - run3 (getting the relative RVs with vsini + 1sigma)
 

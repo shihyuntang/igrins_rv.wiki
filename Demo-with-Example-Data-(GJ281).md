@@ -1,5 +1,5 @@
 ***
-Step by step walk through `IGRINS RV` with the example data. \
+This is a step by step walkthrough of `IGRINS RV` using the example data provided. \
 Here, you will find example input commands and the printouts. \
 The purpose of this page is to give users a quick sense on how the `IGRINS RV` works. \
 For real world application on science targets, please find more detailed description that guid you modifying the inputs for your OWN targets.

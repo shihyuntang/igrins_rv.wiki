@@ -12,7 +12,9 @@ News:
 
 
 ***
-After [installing](https://github.com/shihyuntang/igrins_rv/wiki/Installation) all the required packages, the best way to learn how `IGRINS RV` works is to play with the example data, following the steps in [Demo Run With Example Data of GJ281](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281). While you are waiting for the runs of the example code to finish, please read the following pages so you can get a sense of how to change the commands in the examples to fit your OWN science targets:
+After [installing](https://github.com/shihyuntang/igrins_rv/wiki/Installation) all the required packages, the best way to learn how `IGRINS RV` works is to follow our [demo](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281) using the example data provided. 
+
+As you run the different steps of the demo and are waiting for them to finish, you'll be encouraged to check out the following pages so you can get a sense of how to change the commands in the examples to fit your OWN science targets:
 * [Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation)
 * [Overview and Workflow](https://github.com/shihyuntang/igrins_rv/wiki/Overview-and-Workflow)
    * [Setup: (plp) Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-plp-Input-1D-spectra)

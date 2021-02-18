@@ -1,0 +1,186 @@
+***
+Step by step walk through `IGRINS RV` with the example data. \
+Here, you will find example input commands and the printouts. \
+The purpose of this page is to give users a quick sense on how the `IGRINS RV` works. \
+For real world application on science targets, please find more detailed description that guid you modifying the inputs for your OWN targets.
+
+> !!!GJ281 is a RV standard (STD); however, for demonstration purpose, we treat GJ281 as a normal target (TAR) in this demo.!!!
+***
+
+
+## Input data
+If you get the 1D spectra from running through `igrins plp`, please check if you already move the entire folder `plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`.
+
+If you wish to use six nights of example 1D spectra data for star, GJ281, please move the `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. And also move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` under `./igrins_rv-master/input/Prepdata/`
+
+The folder structure should look like:
+```
+igrins_rv(-master)
+├── Input
+│   ├── Prepdata
+│   │   ├── Prepdata_A0_GJ281.txt
+│   │   └── Prepdata_targ_GJ281.txt
+│   ├── GJ281
+│   │   ├── 20170106
+│   │   ├── 20170128
+│   │   └── ...
+│   └── UseWv
+│       └── ... 
+├── Output
+│   └── ... 
+└── ... 
+```
+
+Activate the **igrins_rv** environment.
+```shell
+~/igrins_rv-master $ source activate igrins_rv
+```
+or 
+```shell
+~/igrins_rv-master $ conda activate igrins_rv
+```
+
+## Step 1: Telluric Modelling
+```shell
+(igrins_rv) ~/igrins_rv-master $ python main_step1.py GJ281 -HorK K -Wr 1 -c 6 -plot
+```
+After a long printouts from `Telfit`, you should get these final info.
+
+```shell
+A0 Fitting Done!
+A0 Fitting using TelFit finished, Duration: 0:45:41.780903
+The synthetic telluric templates have been saved under ./Output/GJ281_K/A0Fits
+If you chose to generate plots, they are saved under ./Output/GJ281_K/A0Fits/figs
+####################################################################################
+You can now run main_step2.py to produce RV and vsini initial guess(es)
+####################################################################################
+```
+
+> Tips: All important printouts are also saved under the `.log` file, e.g., `/igrins_rv-master/Output/GJ281_K/A0Fits/GJ281_K_A0Fits.log`
+
+
+
+## Step 2: Initial Convergence
+### Step 2 - run1
+
+```shell
+(igrins_rv) ~/igrins_rv-master $ python main_step2.py GJ281 -HorK K -Wr 1 -i 10 -v 5 -g 25 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -l_use 6
+
+####################################################################################
+
+---------------------------------------------------------------
+
+Input Parameters:
+    Tartget             =  GJ281
+    Filter              =  K band 
+    WaveLength file     =  WaveRegions_1 
+    S/N cut             >  50 
+    Order Use           =  Order 6 
+    Initial vsini       =  10.0 km/s 
+    vsini vary range    ±  5.0 km/s 
+    RV initial guess    =  25.0 
+    Stellar template use=  synthetic 
+    syn template temp   =  4000 
+    syn template logg   =  4.5 
+    Threads use         =  6
+    
+Press [Y]es to continue, [N]o to quit...
+ --> y
+---------------------------------------------------------------
+Running Step 2 for GJ281...
+This Will Take a While..........
+Writing output to ./Output/GJ281_K/Initguesser_results_1.csv
+Analyze with 6 nights
+Using K-band synthetic stellar template...
+synthetic stellar template with T4000 logg4.5!!!!!
+Working on order 06, night 001/006 (20170106) PID:67785...
+Working on order 06, night 002/006 (20170128) PID:67786...
+Working on order 06, night 003/006 (20170214) PID:67787...
+Working on order 06, night 004/006 (20170216) PID:67788...
+Working on order 06, night 005/006 (20170910) PID:67789...
+Working on order 06, night 006/006 (20170911) PID:67790...
+```
+> While the code is running, you can visit [Step 2: Initial Convergence](https://github.com/shihyuntang/igrins_rv/wiki/Step-2:-Initial-Convergence) to learn more about what is going on here!
+
+After a while, you should get these final info.
+```shell
+--------!Initial Guess!--------
+RV results:    mean= 20.1224 km/s, median= 20.1315 km/s, std= 0.0404 km/s
+vsini results: mean= 5.0000 km/s, median= 5.0000 km/s, std= 0.0000 km/s
+RV Initial Guess DONE... Duration: 0:01:42.228705
+Output saved under ./Output/GJ281_K/Initguesser_results_1.csv
+---------------------------------------------------------------
+You can now try to get a better RV initial guess with by rerunning Step 2 with -gX set to the run number you just completed.
+OR, you can go on to the full RV analysis in Step 3.
+####################################################################################
+```
+
+### Step 2 - run2 (optional, we still do it here for demonstration purpose)
+Now, let's rerun `Step 2: Initial Convergence` again but with initial RV guess per night taken from `./Output/GJ281_K/Initguesser_results_1.csv`.
+
+> Command difference from the previous one are:
+> 1. -i 10 --> -i 5
+> 2. -g 25 --> -gX 1
+
+> Tips: add `-sk_check` in the command to skip the [Y]es and [N]o Input Parameters checking process. Useful when running a sequence of nights in a script.
+
+```shell
+(igrins_rv) ~/igrins_rv-master $ python main_step2.py GJ281 -HorK K -Wr 1 -i 5 -v 5 -gX 1 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -l_use 6 -sk_check
+####################################################################################
+
+Running Step 2 for GJ281...
+This Will Take a While..........
+Writing output to ./Output/GJ281_K/Initguesser_results_2.csv
+Analyze with 6 nights
+Using K-band synthetic stellar template...
+synthetic stellar template with T4000 logg4.5!!!!!
+Working on order 06, night 001/006 (20170106) PID:68052...
+Working on order 06, night 002/006 (20170128) PID:68053...
+Working on order 06, night 003/006 (20170214) PID:68054...
+Working on order 06, night 004/006 (20170216) PID:68055...
+Working on order 06, night 005/006 (20170910) PID:68056...
+Working on order 06, night 006/006 (20170911) PID:68057...
+--------!Initial Guess!--------
+RV results:    mean= 20.1373 km/s, median= 20.1465 km/s, std= 0.0390 km/s
+vsini results: mean= 3.1850 km/s, median= 3.2428 km/s, std= 0.2046 km/s
+RV Initial Guess DONE... Duration: 0:01:33.994598
+Output saved under ./Output/GJ281_K/Initguesser_results_2.csv
+---------------------------------------------------------------
+You can now try to get a better RV initial guess with by rerunning Step 2 with -gX set to the run number you just completed.
+OR, you can go on to the full RV analysis in Step 3.
+####################################################################################
+```
+
+
+## Step 3: Full Analysis
+### Step 3 - run1 (getting the absolute RVs)
+```shell
+(igrins_rv) ~/igrins_rv-master $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.1850 -v 5 -gS init -gX 2 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out abs -sk_check
+####################################################################################
+
+---------------------------------------------------------------
+Running Step 3 for GJ281...
+This will take a while..........
+Writing output to ./Output/GJ281_K/RV_results_1
+Analyze with 6 nights
+Using K-band synthetic stellar template...
+synthetic stellar template with T4000 logg4.5!!!!!
+Working on order 01/04 (3), night 001/006 (20170106) PID:68291...
+Working on order 01/04 (3), night 002/006 (20170128) PID:68292...
+Working on order 01/04 (3), night 003/006 (20170214) PID:68293...
+Working on order 01/04 (3), night 004/006 (20170216) PID:68294...
+Working on order 01/04 (3), night 005/006 (20170910) PID:68295...
+Working on order 01/04 (3), night 006/006 (20170911) PID:68296...
+  --> Bad S/N 33.711 < 50 for 20170216A 0060, SKIP
+  --> Bad S/N 36.631 < 50 for 20170216B 0061, SKIP
+  --> Bad S/N 26.987 < 50 for 20170216B 0062, SKIP
+...
+```
+> While the code is running, you can visit [Step 3: Full Analysis](https://github.com/shihyuntang/igrins_rv/wiki/Step-3:-Full-Analysis) to learn more about what is going on here!
+
+
+### Step 3 - run2 (getting the relative RVs)
+
+### Step 3 - run3 (getting the relative RVs with vsini + 1sigma)
+
+## Step 4: vsini Uncertain Calaualtion

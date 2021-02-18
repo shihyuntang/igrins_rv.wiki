@@ -299,5 +299,7 @@ Output saved under ./Output/GJ281_K/RV_results_2_3_combined
 ####################################################################################
 ```
 
-Voilà, you are ready to run `IGRINS RV` with your science data!
+Voilà, you are ready to run `IGRINS RV` with your science data!\
+> It might be useful to take look [Overview and Workflow](https://github.com/shihyuntang/igrins_rv/wiki/Overview-and-Workflow) before you try to run with your science data.
+
 

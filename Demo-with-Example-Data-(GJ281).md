@@ -15,8 +15,13 @@ Make sure you have all the packages installed, if not, please visit [Installatio
 
 # Demo for getting the 1D spectra with `plp v2.2.0`
 ## Step 1: Making the bash run script
+Input:
 ```shell
 ~/plp-master $ python plp_main_step1.py GJ\ 281 -c 6
+```shell
+
+Output:
+```shell
 Step 1...
 -------------------------------------
 process dates:

@@ -299,3 +299,5 @@ Output saved under ./Output/GJ281_K/RV_results_2_3_combined
 ####################################################################################
 ```
 
+Voilà, you are ready to run `IGRINS RV` with your science data!
+

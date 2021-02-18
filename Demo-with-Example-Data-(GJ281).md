@@ -67,7 +67,9 @@ Now you can find all the reduced 1D spectra under `./plp-master/final_A_B_spec/G
 ## Input data
 If you skipped the 'plp' step above, we have some reduced data ready for you to use. Simply move `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. 
 
-All users now move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` to `./igrins_rv-master/input/Prepdata/`. These files tell 'IGRINS RV' what data are available for the science target and its associated A0 standards, as well as some information about the observations (e.g. time, barycentric velocity correction, observing conditions). Read this page [Setup: PrepData Files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files) to learn how to make your own `PrepData Files` for your science targets (you may want to wait until you begin running Step 1, below). 
+All users now move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` to `./igrins_rv-master/input/Prepdata/`. 
+
+> These files tell 'IGRINS RV' what data are available for the science target and its associated A0 standards, as well as some information about the observations (e.g. time, barycentric velocity correction, observing conditions). Read [Setup: PrepData Files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files) to learn how to make your own `PrepData Files` for your science targets (you may want to wait until you begin running Step 1, below). 
 
 The folder structure should now look like:
 ```

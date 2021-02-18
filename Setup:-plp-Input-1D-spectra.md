@@ -35,7 +35,7 @@ GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
 
 *&dagger; Example command for the example data*:
 ```shell
-python plp_main_step1.py GJ\ 281 -c 4 
+~$ python plp_main_step1.py GJ\ 281 -c 4 
 ```
 This step will generate a new recipe file `20170216.recipes` that separate the ABBA nodding into two pairs of AB and BA:
 ```python
@@ -110,7 +110,7 @@ After seeing the `IGRINS Pipeline Finished` print out, we are ready for `plp_mai
 
 *&dagger; Example command*:
 ```shell
-python plp_main_step2.py GJ\ 281
+~$ python plp_main_step2.py GJ\ 281
 ```
 
 Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[target_name]`.\

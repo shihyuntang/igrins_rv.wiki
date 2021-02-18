@@ -5,7 +5,7 @@ it is **HIGHLY** recommended that the user reads the associated paper, [Coming s
 
 ***
 
-Example data (spectra) for star, GJ281, is provided under the `igrins_rv/Example/` folder. This can help user to follow the step by step tutorials below. `IGRINS RV` is divided into three main steps: 
+`IGRINS RV` is divided into three main steps: 
 1. Telluric Modeling
 2. Initial Convergence
 3. Analysis

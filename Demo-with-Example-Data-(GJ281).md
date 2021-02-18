@@ -8,7 +8,7 @@ If you are only testing the function of `IGRINS RV` -- and not that of the 'plp'
 Make sure you have all the packages installed, if not, please visit [Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation) first.
 
 
-## AN IMPORTANT CAVEAT TO KEEP IN MIND 
+## AN IMPORTANT NOTE
 GJ281 is an RV standard (STD) in reality, but for the sake of demonstration, we treat GJ281 as a normal target (TAR) in this demo! If you want to see how the input commands would be different if we were treating GJ281 as an RV standard, that information can be found throughout the wiki pages on Step1 -- Step4.
 
 ***

@@ -26,8 +26,8 @@ After [installing](https://github.com/shihyuntang/igrins_rv/wiki/Installation) a
 * [FAQ](https://github.com/shihyuntang/igrins_rv/wiki/FAQ)
 
 **Example data**:
-1. Under the `plp/indata/`. Contain raw spectral image for testing all `plp` related steps.
-2. Under the `igrins_rv/Example/`. Contain 1D spectra reduced spectra for testing all `IGRINS RV`  related steps.
+1. Under `plp/indata/`. Contain raw spectral images for testing all `plp` related steps.
+2. Under `igrins_rv/Example/`. Contain 1D reduced spectra for testing all `IGRINS RV`  related steps.
 > If you are only testing the function of `IGRINS RV`, please skip all steps related to `plp`.
 
 

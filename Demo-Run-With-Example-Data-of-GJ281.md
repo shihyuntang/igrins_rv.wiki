@@ -6,7 +6,7 @@ For real world application on science targets, please find more detailed descrip
 
 If you are only testing the function of `IGRINS RV`, please go to [Demo for `IGRINS RV`](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281/_edit#demo-for-igrins-rv) section directly 
 
-> !!!GJ281 is a RV standard (STD); however, for demonstration purpose, we treat GJ281 as a normal target (TAR) in this demo.!!!
+> !!!GJ281 is a RV standard (STD); however, for demonstration purpose, we treat GJ281 as a normal target (TAR) in this demo.!!! Example input commands treat GJ281 as a RV standard (STD) can be found in wiki pages Step1 -- Step4.
 ***
 
 # Demo for getting the 1D spectra with `plp v2.2.0`
@@ -87,6 +87,8 @@ or
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step1.py GJ281 -HorK K -Wr 1 -c 6 -plot
 ```
+> While the code is running, you can visit [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling) to learn more about what is going on here! You can also use this time to read [Setup: PrepData Files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files) and learn how to make your own `PrepData Files` for your science targets.
+
 After a long printouts from `Telfit`, you should get these final info.
 
 ```shell
@@ -198,6 +200,10 @@ OR, you can go on to the full RV analysis in Step 3.
 
 ## Step 3: Full Analysis
 ### Step 3 - run1 (getting the absolute RVs)
+For Step3, the input parameters are based on the results from step2. \
+For the vsini `-i`, use the `vsini results: mean= 3.1850 km/s` from step2 (command: `-i 3.1850`).\
+For the RV, use the `./Output/GJ281_K/Initguesser_results_2.csv` from step2 (command: `-gS init -gX 2`).
+
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.1850 -v 5 -gS init -gX 2 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out abs -sk_check
 ####################################################################################
@@ -233,11 +239,29 @@ The final RV estimates you are looking for are in the RVresultsSummary files!
 ```
 
 ### Step 3 - run2 (getting the relative RVs)
+> Command difference from the previous one are:
+> 1. -i 3.1850 --> 3.3244 (vsini mean from RV_results_1)
+> 2. -gS init -gX 2 --> -gS rvre -gX 1
+> 3. -abs_out abs --> -abs_out rel
 
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.3244 -v 0 -gS rvre -gX 1 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out rel -sk_check
+...
+RV mean = -0.0071 km/s, std = 0.0291 km/s
+vsini mean = 3.3244 km/s, std = 0.0000 km/s
+
+Whole process DONE!!!!!!, Duration: 0:32:08.984956
+Output saved under ./Output/GJ281_K/RV_results_2
+The final RV estimates you are looking for are in the RVresultsSummary files!
+####################################################################################
 ```
 
 ### Step 3 - run3 (getting the relative RVs with vsini + 1sigma)
+> Command difference from the previous one are:
+> 1. -i 3.3244 --> 3.7557 (RV_results_1's vsini mean + std, 3.3244 + 0.4313 = 3.7557)
+
+```shell
+(igrins_rv) ~/igrins_rv-master $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.7557 -v 0 -gS rvre -gX 1 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out rel -sk_check
+...
 
 ## Step 4: vsini Uncertain Calaualtion

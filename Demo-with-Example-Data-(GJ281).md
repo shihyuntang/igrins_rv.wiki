@@ -1,15 +1,17 @@
 ***
 This is a step by step walkthrough of `IGRINS RV` using the example data provided with the package installation. \
 The purpose of this page is to give users a quick sense on how `IGRINS RV` works. Example input commands and their resultant printouts are provided for the sake of illustration. \\
-Once you have gone through this demo and would like to begin analyzing your real science targets, navigate to the wiki pages of each Step to see a more detailed description of how they work. Those descriptions will explain what options you have for modifying the code's default inputs to best suit the needs of your science.
 
-If you are only testing the function of `IGRINS RV` -- and not that of the 'plp' package it makes use of -- please go to [Demo for IGRINS RV](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281#demo-for-igrins-rv) section directly.
+Once you have gone through this demo and would like to begin analyzing your real science targets, navigate to the wiki pages of each Step to see a more detailed description of how they work. Those descriptions will explain what options you have for modifying the code's default inputs to best suit the needs of your science.
 
 Make sure you have all the packages installed, if not, please visit [Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation) first.
 
-
 ## AN IMPORTANT NOTE
 GJ281 is an RV standard (STD) in reality, but for the sake of demonstration, we treat GJ281 as a normal target (TAR) in this demo! If you want to see how the input commands would be different if we were treating GJ281 as an RV standard, that information can be found throughout the wiki pages on Step1 -- Step4.
+
+
+If you are only testing the function of `IGRINS RV` -- and not that of the 'plp' package it makes use of -- please go to [Demo for IGRINS RV](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281#demo-for-igrins-rv) section directly.
+
 
 ***
 

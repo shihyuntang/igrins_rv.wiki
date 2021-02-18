@@ -41,12 +41,15 @@ Now `cd` to `./run_sh`, and run
 ~/plp-master/run_sh $ bash GJ281_run_igrins1.sh
 ...
 ```
-> While the code is running, you can visit [Setup: plp Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-plp-Input-1D-spectra) to learn more about what is going on here! You might want to pay more attention on the section making the **recipe** for `plp`.
+> While the code is running, visit [Setup: plp Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-plp-Input-1D-spectra) to learn more about what is going on here. You might want to pay special attention to the section about making the **recipe** for `plp`.
 
 ## Step 3: 
 Now, `cd ..`, going back to `./run_sh/`, and run
 ```shell
 ~/plp-master $ python plp_main_step2.py GJ\ 281
+```
+Output:
+```shell
 Step 2...
 -------------------------------------
 process dates:

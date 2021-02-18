@@ -8,8 +8,8 @@ This step takes two runs of Step 3, one with vsini held fixed at the best guess 
 
 ### The terminal command
 Call as:
-```python
-(igrins_rv) --> python main_step4.py [target name] [keywords]
+```shell
+(igrins_rv) ~$ python main_step4.py [target name] [keywords]
 ```
 
 With keywords

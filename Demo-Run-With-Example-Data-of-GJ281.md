@@ -4,7 +4,7 @@ Here, you will find example input commands and the printouts. \
 The purpose of this page is to give users a quick sense on how the `IGRINS RV` works. \
 For real world application on science targets, please find more detailed description that guid you modifying the inputs for your OWN targets.
 
-If you are only testing the function of `IGRINS RV`, please go to [Demo for `IGRINS RV`](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281/_edit#demo-for-igrins-rv) section directly 
+If you are only testing the function of `IGRINS RV`, please go to [Demo for IGRINS RV](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281/_edit#demo-for-igrins-rv) section directly 
 
 > !!!GJ281 is a RV standard (STD); however, for demonstration purpose, we treat GJ281 as a normal target (TAR) in this demo.!!! Example input commands treat GJ281 as a RV standard (STD) can be found in wiki pages Step1 -- Step4.
 ***

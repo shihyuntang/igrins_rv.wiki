@@ -13,32 +13,32 @@ Like Step 2, this code can be run on both RV standard stars (use "-mode STD") an
 
 ### The terminal command
 Call as:
-```bash
-(igrins_rv) --> python main_step3.py [target name] [keywords]
+```shell
+(igrins_rv) ~$ python main_step3.py [target name] [keywords]
 ```
 
 > NOTE: Not all keywords have default values, meaning that **the code will not run without certain keywords explicitly specified**. These keywords are **-i**, **-temp**, **-logg**, and either one of **-g** or **-gX**. The user must be sure to specify keywords as needed if their desired run of the code varies from the defaults, as well (e.g. if they want to run H band instead of K, or use a different number of CPU threads).
 
 *&dagger; An example for STD mode (for the example data, GJ281)*
-```bash
-(igrins_rv) --> python main_step3.py GJ281 -mode STD -HorK K -Wr 1 -nAB 1 -i 2.7561 -v 5 -g 20.1478 -t synthetic -temp 4000 -logg 4.5 -c 4 -plot -abs_out abs
+```shell
+(igrins_rv) ~$ python main_step3.py GJ281 -mode STD -HorK K -Wr 1 -nAB 1 -i 2.7561 -v 5 -g 20.1478 -t synthetic -temp 4000 -logg 4.5 -c 4 -plot -abs_out abs
 ```
 
 An example for TAR mode
-```bash
-(igrins_rv) --> python main_step3.py HD189733 -mode TAR -HorK K -Wr 1 -i 4.0276 -v 5 -gS init -gX 1 -c 4 -plot -t synthetic -temp 5000 -logg 4.5 -abs_out abs
+```shell
+(igrins_rv) ~$ python main_step3.py HD189733 -mode TAR -HorK K -Wr 1 -i 4.0276 -v 5 -gS init -gX 1 -c 4 -plot -t synthetic -temp 5000 -logg 4.5 -abs_out abs
 ```
 > The keyword `-gS init -gX 1` will tell `IGRINS RV` to look for RV initial guesses in the output of Step2, run #1, `Initguesser_results_1.csv`.
 
 > If you want or need to run Step 3 multiple times on the same data set (see top of page) then you can instruct `IGRINS RV` to look for RV initial guesses in the output of Step3. The keyword `-gS rvre -gX 1` would fetch initial guesses from `RVresultsSummary_1.csv`, for example: 
-```python
-(igrins_rv) --> python main_step3.py HD189733 -mode TAR -HorK K -Wr 1 -i 4.3789 -v 0 -gS rvre -gX 1 -c 36 -plot -t synthetic -temp 5000 -logg 4.5 -abs_out rel
+```shell
+(igrins_rv) ~$ python main_step3.py HD189733 -mode TAR -HorK K -Wr 1 -i 4.3789 -v 0 -gS rvre -gX 1 -c 36 -plot -t synthetic -temp 5000 -logg 4.5 -abs_out rel
 ```
 >  In the above command, we have also set the keyword `-abs_out rel`, which will give relative RVs (more precise) rather than absolute RVs (less precise). 
 
 *&dagger; An example for target GJ281 to get the relative RVs*
-```bash
-(igrins_rv) --> python main_step3.py GJ281 -mode STD -HorK K -Wr 1 -nAB 1 -i 3.0755 -v 0 -g 19.9611 -t synthetic -temp 4000 -logg 4.5 -c 4 -plot -abs_out rel
+```shell
+(igrins_rv) ~$ python main_step3.py GJ281 -mode STD -HorK K -Wr 1 -nAB 1 -i 3.0755 -v 0 -g 19.9611 -t synthetic -temp 4000 -logg 4.5 -c 4 -plot -abs_out rel
 ```
 
 #### Keywords

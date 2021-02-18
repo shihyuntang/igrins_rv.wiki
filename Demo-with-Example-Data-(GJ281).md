@@ -61,14 +61,15 @@ Now overwrite the fits header from RAW to get the right JD time for each nodding
 Step 2 Ended. You are now ready for running IGRINS RV
 Please copy the reduced 1D spectra target folder under "./final_A_B_spec" to the "input" folder in the "igrins_rv-master"
 ```
-Now, you can find all the 1D spectra under `./plp-master/final_A_B_spec/[target_name]`. For the real world case, you will then copy the target folder to `./igrins_rv-master/input/` and start running `IGRINS RV`. However, for this demo, we had provided 6 nights of 1D spectra under `igrins_rv/Example/GJ281` for you to test.
-
+Now you can find all the reduced 1D spectra under `./plp-master/final_A_B_spec/GJ281`. Now copy this folder to `./igrins_rv-master/input/`, where 'IGRINS RV' will look for it. You are now ready to start running the `IGRINS RV` pipeline itself. 
 ***
 # Demo for `IGRINS RV`
 ## Input data
-Please move the `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. And also move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` under `./igrins_rv-master/input/Prepdata/`
+If you skipped the 'plp' step above, we have some reduced data ready for you to use. Simply move `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. 
 
-The folder structure should look like:
+All users now move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` to `./igrins_rv-master/input/Prepdata/`. These files tell 'IGRINS RV' what data are available for the science target and its associated A0 standards, as well as some information about the observations (e.g. time, barycentric velocity correction, observing conditions). Read this page [Setup: PrepData Files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files) to learn how to make your own `PrepData Files` for your science targets (you may want to wait until you begin running Step 1, below). 
+
+The folder structure should now look like:
 ```
 igrins_rv(-master)
 ├── Input
@@ -99,7 +100,7 @@ or
 ```shell
 (igrins_rv) ~/igrins_rv-master $ python main_step1.py GJ281 -HorK K -Wr 1 -c 6 -plot
 ```
-> While the code is running, you can visit [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling) to learn more about what is going on here! You can also use this time to read [Setup: PrepData Files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files) and learn how to make your own `PrepData Files` for your science targets.
+> While the code is running, visit [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling) to learn about what you've just done. 
 
 After a long printouts from `Telfit`, you should get these final info.
 

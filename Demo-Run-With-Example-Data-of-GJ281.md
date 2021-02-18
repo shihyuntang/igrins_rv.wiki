@@ -29,12 +29,27 @@ Step 2 Ended, please run --> bash GJ281_run_igrins.sh manually
 ## Step 2: run `plp v2.2.0` with the bash script
 Now `cd` to `./run_sh`, and run
 ```shell
-~/plp-master $ bash GJ281_run_igrins1.sh
+~/plp-master/run_sh $ bash GJ281_run_igrins1.sh
 ...
 ```
-> While the code is running, you can visit [Setup: plp Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-plp-Input-1D-spectra) to learn more about what is going on here!
+> While the code is running, you can visit [Setup: plp Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-plp-Input-1D-spectra) to learn more about what is going on here! You might want to pay more attention on the section making the **recipe** for `plp`.
 
 ## Step 3: 
+Now, `cd ..`, going back to `./run_sh/`, and run
+```shell
+~/plp-master $ python plp_main_step2.py GJ\ 281
+Step 2...
+-------------------------------------
+process dates:
+ 20170216 
+20170216
+-------------------------------------
+Now overwrite the fits header from RAW to get the right JD time for each nodding...
+
+Step 2 Ended. You are now ready for running IGRINS RV
+Please copy the reduced 1D spectra target folder under "./final_A_B_spec" to the "input" folder in the "igrins_rv-master"
+```
+Now, you can find all the 1D spectra under `./plp-master/final_A_B_spec/[target_name]`. For the real world case, you will then copy the target folder to `./igrins_rv-master/input/` and start running `IGRINS RV`. However, for this demo, we had provided 6 nights of 1D spectra under `igrins_rv/Example/GJ281` for you to test.
 
 ***
 # Demo for `IGRINS RV`

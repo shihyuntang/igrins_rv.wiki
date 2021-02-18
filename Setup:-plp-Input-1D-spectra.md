@@ -34,7 +34,7 @@ GJ 281, TAR, 60, 54, 600.000000, STELLAR_AB,60 61 62 63, A B B A
 * Run plp_main_step1.py via `--> python plp_main_stepX.py [target name] [-c -h keywords]`
 
 *&dagger; Example command for the example data*:
-```bash
+```shell
 python plp_main_step1.py GJ\ 281 -c 4 
 ```
 This step will generate a new recipe file `20170216.recipes` that separate the ABBA nodding into two pairs of AB and BA:
@@ -109,7 +109,7 @@ After seeing the `IGRINS Pipeline Finished` print out, we are ready for `plp_mai
 * `plp_main_step2_s.py` for **Muti-RVs Per Night** usage
 
 *&dagger; Example command*:
-```bash
+```shell
 python plp_main_step2.py GJ\ 281
 ```
 

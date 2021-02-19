@@ -135,7 +135,7 @@ to check if `Telfit` installed successfully.
 ***
 ## Packages installation (part 3) - ``igrins plp``
 
-> If you are only testing the function of `IGRINS RV`, you can skip steps related to `plp`, and go to the [Demo for IGRINS RV](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281#demo-for-igrins-rv) section under the [Demo Run With Example Data of GJ281](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281). 
+> If you are only testing the function of `IGRINS RV`, you can skip steps related to `plp`, and go to the [Demo for IGRINS RV](https://github.com/shihyuntang/igrins_rv/wiki/Demo-with-Example-Data-(GJ281)#demo-for-igrins-rv) section under the [Demo with Example Data (GJ281)](https://github.com/shihyuntang/igrins_rv/wiki/Demo-with-Example-Data-(GJ281)). 
 
 To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra reduced by ``igrins plp v2.2.0`` from muti-exposure. Thus, one will alway need to re-run ``igrins plp`` to get separated A and B frame 1D spectra.
 Download or clone ``igrins plp v2.2.0`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).

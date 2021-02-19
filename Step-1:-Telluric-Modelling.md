@@ -4,9 +4,7 @@
 ***
 
 ### Input data
-If you get the 1D spectra from running through `igrins plp`, please check if you already move the entire folder `plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`.
-
-If you wish to use six nights of example 1D spectra data for star, GJ281, please move the `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. And also move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` under `./igrins_rv-master/input/Prepdata/`
+If you got 1D spectra from running `igrins plp`, please make sure you've moved your folder `plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`.
 
 The folder structure should look like:
 ```
@@ -16,11 +14,11 @@ igrins_rv(-master)
 │
 ├── Input
 │   ├── Prepdata
-│   │   ├── Prepdata_A0_GJ281.txt
-│   │   └── Prepdata_targ_GJ281.txt
-│   ├── GJ281
-│   │   ├── 20170106
-│   │   ├── 20170128
+│   │   ├── Prepdata_A0_[targname].txt
+│   │   └── Prepdata_targ_[targname].txt
+│   ├── [targname]
+│   │   ├── YYYYMMDD
+│   │   ├── YYYYMMDD
 │   │   └── ...
 │   └── UseWv
 │       └── ... 
@@ -71,4 +69,4 @@ With keywords
 
 The synthetic telluric templates are saved to `./Output/[target\_name]\_[band]/A0Fits` as \\[NIGHT]A0_[A/B nodding]treated_[band].fits
 
-Visualization of the `Telfit` fitting result can be found under `./Output/[target\_name]\_[band]/A0Fits/figs\_[band]`. Where users will mostly (or only) need the A0Telfit\_OrderXX\_[NIGHT]\_[A/B nodding].png, which shows the final fitting result.
+Visualization of the `Telfit` fitting results can be found under `./Output/[target\_name]\_[band]/A0Fits/figs\_[band]`. Users will mostly (or only) need to check the A0Telfit\_OrderXX\_[NIGHT]\_[A/B nodding].png, which shows the final fitting result.

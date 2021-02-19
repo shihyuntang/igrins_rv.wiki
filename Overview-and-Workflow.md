@@ -22,7 +22,7 @@ where X is the step number (0-4) and information on the keywords for the step ca
 (igrins_rv) ~$ python main_stepX.py [target name] -h
 ```
 
-The -h command here means --help.
+The `-h` command here means --help.
 
 ## Workflow Summary (Read this)
 

@@ -1,7 +1,7 @@
 ***
-To enable error estimation, ``IGRINS RV`` **cannot** get RVs from the standard 1D spectra reduced by [igrins plp v2.2.0](https://github.com/igrins/plp). **You will need the raw fits file, and to perform a specific (automated) reduction procedure**.
+To enable error estimation, ``IGRINS RV`` **cannot** get RVs from the standard 1D spectra reduced by [igrins plp v2.2.0](https://github.com/igrins/plp). **You will need the raw fits file, and to perform a specific (but semi-automated) reduction procedure**.
 
-To make uncertainty estimates for the radial velocity measurements, ``IGRINS RV`` analyzes each observation from an exposure (a nodding sequence) separately and calculates an RV from each. When it comes to data reduction, this is done by adding the ``--frac-slit`` command flag for A0 standard and the science target during reduction.
+To derive uncertainty estimates for its radial velocity measurements, ``IGRINS RV`` analyzes each observation from an exposure (a nodding sequence) separately and calculates an RV from each. When it comes to data reduction, this is done by adding the ``--frac-slit`` command flag for A0 standards and the science targets during reduction.
 
 ***
 

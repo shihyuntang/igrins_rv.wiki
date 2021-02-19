@@ -271,7 +271,7 @@ You can visually check how the fitting went by looking at the plots saved under 
 ### Step 3 - Run No. 2 (getting relative RVs that are more precise than the absolute RVs)
 > The command differences from the previous one are:
 > 1. -i 3.1850 --> 3.3244 (start the mean vsini output by the previous run)
-> 2. -gS init -gX 2 --> -gS rvre -gX 1 (start from the output RVs from the previous run)
+> 2. -gS init -gX 2 --> -gS rvre -gX 1 (start from the output RVs from the previous run, e.g., `./Output/GJ281_K/RVresultsSummary_1.csv`)
 > 3. -abs_out abs --> -abs_out rel (get relative, not absolute, RVs)
 
 Input:

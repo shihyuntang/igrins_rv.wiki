@@ -4,7 +4,8 @@
 ***
 
 ### Input data
-If you got 1D spectra from running `igrins plp`, please make sure you've moved your folder `plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`.
+If you got 1D spectra from running `igrins plp`, please make sure you've moved your folder \
+`plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`.
 
 The folder structure should look like:
 ```

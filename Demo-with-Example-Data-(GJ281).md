@@ -72,7 +72,7 @@ If you skipped the `plp` step above, we have some reduced data ready for you to 
 
 All users now move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` to `./igrins_rv-master/input/Prepdata/`. 
 
-> These files tell 'IGRINS RV' what data are available for the science target and its associated A0 standards, as well as some information about the observations (e.g. time, barycentric velocity correction, observing conditions). Read [Setup: PrepData Files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files) to learn how to make your own `PrepData Files` for your science targets (you may want to wait until you begin running Step 1, below). 
+> These files tell `IGRINS RV` what data are available for the science target and its associated A0 standards, as well as some information about the observations (e.g. time, barycentric velocity correction, observing conditions). Read [Setup: PrepData Files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files) to learn how to make your own `PrepData Files` for your science targets (you may want to wait until you begin running Step 1, below). 
 
 The folder structure should now look like:
 ```
@@ -226,7 +226,7 @@ OR, you can go on to the full RV analysis in Step 3.
 ## Step 3: Full Analysis
 ### Step 3 - Run No. 1 (getting precise absolute RVs)
 The input parameters for Step 3 are based on the results from step 2. \
-For the starting vsini guess (`-i`), use the printout from Step2 2: `vsini results: mean= 3.1850 km/s` from step2 (command: `-i 3.1850`).\
+For the starting vsini guess (`-i`), use the printout from Step2: `vsini results: mean= 3.1850 km/s` from step2 (command: `-i 3.1850`).\
 For the starting guesses for the RVs, use the `./Output/GJ281_K/Initguesser_results_2.csv` from Step 2 (command: `-gS init -gX 2`).
 
 Input:
@@ -310,7 +310,7 @@ The final RV estimates you are looking for are in the RVresultsSummary files!
 ####################################################################################
 ```
 
-Why would you purposefully try to calculate RVs with vsini offset from your best estimate? Read about [Step 4].(https://github.com/shihyuntang/igrins_rv/wiki/Step-4:-vsini-Uncertainty-Calculation)
+Why would you purposefully try to calculate RVs with vsini offset from your best estimate? Read about [Step 4](https://github.com/shihyuntang/igrins_rv/wiki/Step-4:-vsini-Uncertainty-Calculation).
 
 ## Step 4: Calculating the impact of vsini uncertainty on your RVs
 Input:
@@ -341,7 +341,7 @@ Output saved under ./Output/GJ281_K/RV_results_2_3_combined
 ####################################################################################
 ```
 
-Voilà, you are ready to run `IGRINS RV` with your science data!\
+Voilà, you are ready to run `IGRINS RV` with your science data!
 > It might be useful to take a look at [Overview and Workflow](https://github.com/shihyuntang/igrins_rv/wiki/Overview-and-Workflow) again before you try to run the pipeline with your science data.
 
 

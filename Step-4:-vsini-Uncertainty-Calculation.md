@@ -14,7 +14,7 @@ Call as:
 
 With keywords
 
-* -run1 : First step3 run that will be used, the one with vsini held fixed AT THE BEST GUESS. Takes the string that suffixes 'RV_results_', e.g. for 'RV_results_1', you would set this to '1'.
+* -run1 : First step3 run that will be used, the one with vsini held fixed AT THE BEST GUESS. Takes the string that suffixes `RV_results_`, e.g. for `RV_results_1`, you would set this to `1`.
 * -run2 : Second step3 run that will be used, the one with vsini held fixed at the best guess PLUS OR MINUS SIGMA.
 * -HorK : Which band to process? H or K?. Default = K
 
@@ -23,7 +23,7 @@ Keywords -run1 and -run2 are mandatory.
 
 ## Outputs
 ### --RVs--
-Output files are saved to "./Output/[target\_name]\_[band]/RV\_results\_[run\_number\_1]\_[run\_number\_2]_combined". The primary output is the **RVresultsSummary.fits/csv** file, which contains the following columns in its table:
+Output files are saved to `./Output/[target_name]_[band]/RV_results_[run_number_1]_[run_number_2]_combined`. The primary output is the `RVresultsSummary.fits/csv`` file, which contains the following columns in its table:
 * 'NIGHT' : Designation of observation based on PrepData files, either in format YYYYMMDD or YYYYMMDD_XXXX, where XXXX is for Multi-RVs per Night mode (see Setup: PrepData Files page)
 * 'JD' : Julian date
 * 'RVfinal' - Final RV estimate for each 'NIGHT'

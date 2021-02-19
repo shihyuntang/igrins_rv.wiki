@@ -9,8 +9,8 @@ Details on how the supplied templates were constructed, as well as how sub-optim
 ## SYNTHMAG
 The following templates are from the `SYNTHMAG IDL code` (Kochukhov 2007) with atmospheres profile from the PHOENIX NextGen model (Hauschildt et al. 1999) and the stellar lines from the VALD database (Ryabchikova et al. 2015). 
 Call these templates via for example:
-```python 
-(igrins_rv) --> python main_stepX.py [target name] -HorK H -t synthetic -temp 5000 -logg 4.5
+```shell 
+(igrins_rv) ~$ python main_stepX.py [target name] -HorK H -t synthetic -temp 5000 -logg 4.5
 ```
 |  Band  |   Teff (K)    |  log(g) (cgs) |
 | :----: | :-----------: | ------------- |
@@ -39,8 +39,8 @@ If you used any of the above templates, please cite these papers:
 ## PHOENIX template from the Gottingen spectral library
 A few sets of [Gottingen spectral templates](http://phoenix.astro.physik.uni-goettingen.de/?page_id=15) are available.
 Call these templates with (for example):
-```python 
-(igrins_rv) --> python main_stepX.py [target name] -HorK K -t PHOENIX -temp 3700 -logg 4.5
+```shell 
+(igrins_rv) ~$ python main_stepX.py [target name] -HorK K -t PHOENIX -temp 3700 -logg 4.5
 ```
 |  Band  |   Teff (K)    |  log(g) (cgs) |
 | :----: | :-----------: | ------------- |

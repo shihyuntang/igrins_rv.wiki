@@ -22,7 +22,7 @@ As you go through the demo, navigate to the other wiki pages as they are linked 
 * [Installation](https://github.com/shihyuntang/igrins_rv/wiki/Installation)
 * [Overview and Workflow](https://github.com/shihyuntang/igrins_rv/wiki/Overview-and-Workflow)
 * Setup
-   * [Setup: (plp) Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-plp-Input-1D-spectra)
+   * [Setup: Input 1D spectra (plp)](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra-(plp))
    * [Setup: PrepData Files (Step 0)](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files)
    * [Setup: Stellar Templates](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Stellar-Templates)
 * Main RV program

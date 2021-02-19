@@ -33,7 +33,7 @@ As you go through the demo, navigate to the other wiki pages as they are linked 
 **Example data**:
 1. Under `plp/indata/`. Contain raw spectral images for testing all `plp` related steps.
 2. Under `igrins_rv/Example/`. Contain 1D reduced spectra for testing all `IGRINS RV`  related steps.
-> If you are only testing the function of `IGRINS RV`, please skip all steps related to `plp`.
+> If you are only testing the function of `IGRINS RV`, and not the 'plp' package it makes use of, please skip all steps related to `plp`.
 
 
 ***

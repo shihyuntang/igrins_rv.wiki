@@ -23,7 +23,7 @@ Keywords -run1 and -run2 are mandatory.
 
 ## Outputs
 ### --RVs--
-Output files are saved to `./Output/[target_name]_[band]/RV_results_[run_number_1]_[run_number_2]_combined`. The primary output is the `RVresultsSummary.fits/csv`` file, which contains the following columns in its table:
+Output files are saved to `./Output/[target_name]_[band]/RV_results_[run_number_1]_[run_number_2]_combined`. The primary output is the `RVresultsSummary.fits/csv` file, which contains the following columns in its table:
 * 'NIGHT' : Designation of observation based on PrepData files, either in format YYYYMMDD or YYYYMMDD_XXXX, where XXXX is for Multi-RVs per Night mode (see Setup: PrepData Files page)
 * 'JD' : Julian date
 * 'RVfinal' - Final RV estimate for each 'NIGHT'

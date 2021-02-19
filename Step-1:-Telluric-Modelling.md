@@ -30,7 +30,7 @@ igrins_rv(-master)
 ###  Defining analysis regions
 By default, ``IGRINS RV`` analyzes portions of 5 echelle orders in the H band and 4 in the K band. These regions were handpicked based off visual inspections of preliminary fits to target star spectra.
 
-``IGRINS RV`` comes with these regions pre-loaded, but users can also customize their own lists of wavelength regions they would like the code to fit; this is recommended if the user is studying target stars are different spectral types than those presented in the paper linked at the start of this wiki (F,G,K,M). As part of Step 1, ``IGRINS RV`` will automatically take the input list of wavelength ranges and convert it into the echelle orders and pixel ranges that will be fit as part of RV estimation. 
+`IGRINS RV` comes with these regions pre-loaded, but users can also customize their own lists of wavelength regions they would like the code to fit; this is recommended if the user is studying target stars are different spectral types than those presented in the paper linked at the start of this wiki (F,G,K,M). As part of Step 1, `IGRINS RV` will automatically take the input list of wavelength ranges and convert it into the echelle orders and pixel ranges that will be fit as part of RV estimation. 
 
 If you do choose to select your own wavelength regions, be careful! There are a variety of criteria that should be considered, and you will need to monitor a RV standard to determine the code's precision with the specified regions.
 
@@ -40,7 +40,7 @@ To use your own wavelength regions, go to `./Input/UseWv/` and create your own `
 
 
 ###  Generating telluric templates
-The bus mostly drives itself here, with nothing required beyond the PrepData files and the wavelength regions. IGRINS RV will process all the B frames first for all orders and nights, then all the A frames.
+The bus mostly drives itself here, with nothing required beyond the PrepData files and the wavelength regions. `IGRINS RV` will process all the B frames first for all orders and nights, then all the A frames.
 
 ### The terminal command
 Call as:
@@ -57,16 +57,16 @@ NOTE: In Step 1, the keywords all have values that they will automatically defau
 With keywords 
 
 * -HorK : Specifies which band to process, default = K 
-* -Wr : Specifies which wavelength regions file in ./Input/UseWv/WaveRegions\_X to use, default is those used in methods paper (-Wr 1)
+* -Wr : Specifies which wavelength regions file in `./Input/UseWv/WaveRegions_X` to use, default is those used in methods paper (-Wr 1)
 * -c : Specifies number of CPU threads to use, default is 1/2 of available ones
 * -SN: Specifies spectrum S/N quality cut. Spectra with median S/N below this will not be analyzed. Default = 50
-* -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the ./Input/*target/ folder
-* -plot : If set, will generate plots of A0 fitting results under ./Output/[target\_name]\_[band]/A0Fits/figs\_[band]/"
+* -n_use : Specifies an array of nights you wish to process here (e.g. [20181111,20181112]) if you don't want to process all the nights in the `./Input/*target/` folder
+* -plot : If set, will generate plots of A0 fitting results under `./Output/[target_name]_[band]/A0Fits/figs_[band]/`
 * -DeBug : If set, DeBug logging will be output, as well as (lots of) extra plots
 
 
 ### Outputs
 
-The synthetic telluric templates are saved to `./Output/[target\_name]\_[band]/A0Fits` as \\[NIGHT]A0_[A/B nodding]treated_[band].fits
+The synthetic telluric templates are saved to `./Output/[target_name]_[band]/A0Fits` as `[NIGHT]A0_[A/B nodding]treated_[band].fits`
 
-Visualization of the `Telfit` fitting results can be found under `./Output/[target\_name]\_[band]/A0Fits/figs\_[band]`. Users will mostly (or only) need to check the A0Telfit\_OrderXX\_[NIGHT]\_[A/B nodding].png, which shows the final fitting result.
+Visualization of the `Telfit` fitting results can be found under `./Output/[target_name]_[band]/A0Fits/figs_[band]`. Users will mostly (or only) need to check the `A0Telfit_OrderXX_[NIGHT]_[A/B nodding].png`, which shows the final fitting result.

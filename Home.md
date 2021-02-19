@@ -3,8 +3,10 @@ This Wiki page in currently under construction...
 ``IGRINS RV`` is **NOT fully** public available yet!
 
 News:
-* **2021/01/29: `IGRINS RV` v0.9.6-beta.1 public beta is ready for JOSS review!!\
-(update the ability to process IGRINS data at Gemini South)**
+* **2021/02/18: `IGRINS RV` v0.9.6-beta.2 public beta is ready for JOSS review!!\
+(minor bug related to example data fixed)**
+* 2021/01/29: `IGRINS RV` v0.9.6-beta.1 public beta is ready for JOSS review!!\
+(update the ability to process IGRINS data at Gemini South)
 * 2020/12/05: `IGRINS RV` v0.9.5-beta.1 public beta is under internal review and testing!!\
 (update with modeling the flux suppression effect)
 * 2020/08/04: `IGRINS RV` v0.9-beta.1 public beta is under internal review and testing!!
@@ -13,7 +15,7 @@ News:
 
 ***
 
-For the sake of efficiency, 'IGRINS RV' is broken up into several different steps. After [installing](https://github.com/shihyuntang/igrins_rv/wiki/Installation) all the required packages, the best way to learn how these steps work is to follow our [demo](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281) using the example data provided. The demo will demonstrate how one user might run the steps of 'IGRINS RV' to go from raw data to final RV measurements. 
+For the sake of efficiency, `IGRINS RV` is broken up into several different steps. After [installing](https://github.com/shihyuntang/igrins_rv/wiki/Installation) all the required packages, the best way to learn how these steps work is to follow our [demo](https://github.com/shihyuntang/igrins_rv/wiki/Demo-Run-With-Example-Data-of-GJ281) using the example data provided. The demo will demonstrate how one user might run the steps of `IGRINS RV` to go from raw data to final RV measurements. 
 
 As you go through the demo, navigate to the other wiki pages as they are linked to get a more detailed description of how each step works and why you're running it. Once you've finished the demo and would like to begin analyzing your real science targets, these other pages will also explain what options you have for modifying the code's default inputs to best suit the needs of your science:
 
@@ -38,7 +40,7 @@ As you go through the demo, navigate to the other wiki pages as they are linked 
 
 ***
 Please cite these papers if you use ``IGRINS RV``:
-* `` igrins plp v2.2.0`` paper https://zenodo.org/record/845059#.Xzlp5C0wJQI
+* ``igrins plp v2.2.0`` paper https://zenodo.org/record/845059#.Xzlp5C0wJQI
 * ``Telfit`` paper https://ui.adsabs.harvard.edu/abs/2014AJ....148...53G/abstract
 * ``IGRINS RV paper (coming soon!)``
 

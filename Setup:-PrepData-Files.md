@@ -86,7 +86,7 @@ With keywords
 ### **Muti-RVs Per Night** version of `step0.py`, `./Night_Split/step0_s.py`
 **(!!only for user having IGRINS Observation MASTERLOG!!)**
 
-Different from the normal `step0.py`, you need to place the `./recipes/[target_name]_recipes/` that you obtained from [Setup: Input 1D spectra](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra#muti-rvs-per-night) under `./Night_Split/`. Need the `recipes` to help track the night split you made.
+Different from the normal `step0.py`, you need to place the `./recipes/[target_name]_recipes/` that you obtained from [Setup: Input 1D spectra (plp)](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra-(plp)) under `./Night_Split/`. Need the `recipes` to help track the night split you made.
 
 Then call as:
 ```shell

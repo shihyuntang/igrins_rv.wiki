@@ -117,7 +117,7 @@ Run step2 like step1, and you will get final spectra under `./final_A_B_spec/[ta
 Now, move the entire folder `plp-master/final_A_B_spec/[target_name]` to `./igrins_rv-master/input/`. 
 
 Voilà, you are almost ready to get RVs out from your data with `IGRINS RV`!\
-Next you need to [setup the PrepData file](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files),
-and choose the stellar template you would like to use [here](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Stellar-Templates)
+Next you need to [set up the PrepData files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files),
+and [choose](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Stellar-Templates) the stellar template you would like to use.
 
 

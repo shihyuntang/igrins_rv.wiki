@@ -4,7 +4,7 @@ This Wiki page in currently under construction...
 
 News:
 * **2021/02/18: `IGRINS RV` v0.9.6-beta.2 public beta is ready for JOSS review!!\
-(minor bug related to example data fixed)**
+(minor bugs related to example data fixed)**
 * 2021/01/29: `IGRINS RV` v0.9.6-beta.1 public beta is ready for JOSS review!!\
 (update the ability to process IGRINS data at Gemini South)
 * 2020/12/05: `IGRINS RV` v0.9.5-beta.1 public beta is under internal review and testing!!\

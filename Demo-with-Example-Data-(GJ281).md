@@ -1,7 +1,7 @@
 ***
 This is a step by step walkthrough of `IGRINS RV` using the example data provided with the package installation.
 
-For the sake of efficiency, 1IGRINS RV1 is broken up into several different steps. The purpose of this page is to provide an example of how one user might run these steps to go from raw data to final RV measurements. Input commands and their resultant printouts are provided for illustration. 
+For the sake of efficiency, `IGRINS RV` is broken up into several different steps. The purpose of this page is to provide an example of how one user might run these steps to go from raw data to final RV measurements. Input commands and their resultant printouts are provided for illustration. 
 
 As you go through this demo, navigate to the other wiki pages as they are linked to get a more detailed description of how each step works and why you're running it. Once you've finished the demo and would like to begin analyzing your real science targets, these other pages will also provide explain what options you have for modifying the code's default inputs to best suit the needs of your science.
 

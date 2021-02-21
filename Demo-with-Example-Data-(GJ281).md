@@ -64,7 +64,7 @@ Now overwrite the fits header from RAW to get the right JD time for each nodding
 Step 2 Ended. You are now ready for running IGRINS RV
 Please copy the reduced 1D spectra target folder under "./final_A_B_spec" to the "input" folder in the "igrins_rv-master"
 ```
-Now you can find all the reduced 1D spectra under `./plp-master/final_A_B_spec/GJ281`. Copy this folder to `./igrins_rv-master/input/`, where `IGRINS RV` will look for it. You are ready to start running the `IGRINS RV` pipeline itself. 
+You can find the reduced 1D spectra under `./plp-master/final_A_B_spec/GJ281`. Copy this folder to `./igrins_rv-master/input/`, where `IGRINS RV` will look for it. You are ready to start running the `IGRINS RV` pipeline itself. 
 ***
 # Demo for `IGRINS RV`
 ## Input data

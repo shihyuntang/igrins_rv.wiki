@@ -18,6 +18,9 @@ If you are only testing the function of `IGRINS RV` -- and not that of the `plp`
 
 # Demo for getting the 1D spectra with `plp v2.2.0`
 ## Step 1: Making the bash run script
+
+Make sure you are in the /plp-master directory.
+
 Input:
 ```shell
 ~/plp-master $ python plp_main_step1.py GJ\ 281 -c 6
@@ -64,11 +67,11 @@ Now overwrite the fits header from RAW to get the right JD time for each nodding
 Step 2 Ended. You are now ready for running IGRINS RV
 Please copy the reduced 1D spectra target folder under "./final_A_B_spec" to the "input" folder in the "igrins_rv-master"
 ```
-You can find the reduced 1D spectra under `./plp-master/final_A_B_spec/GJ281`. Copy this folder to `./igrins_rv-master/input/`, where `IGRINS RV` will look for it. You are ready to start running the `IGRINS RV` pipeline itself. 
+You can find the reduced 1D spectra under `./plp-master/final_A_B_spec/GJ281`. Copy this folder to `./igrins_rv-master/input/`, where `IGRINS RV` will look for it. 
 ***
 # Demo for `IGRINS RV`
 ## Input data
-If you skipped the `plp` step above, we have some reduced data ready for you to use. Simply move `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. 
+For this example, we have 6 nights of reduced data ready for you to use. Simply move `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. If you completed the `plp` demo above, you'll have already reduced and moved one of these nights of data yourself.
 
 All users now move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` to `./igrins_rv-master/input/Prepdata/`. 
 

@@ -67,13 +67,13 @@ Now overwrite the fits header from RAW to get the right JD time for each nodding
 Step 2 Ended. You are now ready for running IGRINS RV
 Please copy the reduced 1D spectra target folder under "./final_A_B_spec" to the "input" folder in the "igrins_rv-master"
 ```
-You can find the reduced 1D spectra under `./plp-master/final_A_B_spec/GJ281`. Copy this folder to `./igrins_rv-master/input/`, where `IGRINS RV` will look for it. 
+You can find the reduced 1D spectra under `./plp-master/final_A_B_spec/GJ281`. Copy this folder to `./igrins_rv-master/Input/`, where `IGRINS RV` will look for it. 
 ***
 # Demo for `IGRINS RV`
 ## Input data
-For this example, we have 6 nights of reduced data ready for you to use. Simply move `igrins_rv/Example/GJ281` to `./igrins_rv-master/input/`. If you completed the `plp` demo above, you'll have already reduced and moved one of these nights of data yourself.
+For this example, we have 6 nights of reduced data ready for you to use. Simply move `igrins_rv/Example/GJ281` to `igrins_rv/input/`. If you completed the `plp` demo above, you'll have already reduced and moved one of these nights of data yourself.
 
-All users now move `Prepdata_A0_GJ281.txt` and `Prepdata_targ_GJ281.txt` to `./igrins_rv-master/input/Prepdata/`. 
+All users now move `igrins_rv/Example/Prepdata_A0_GJ281.txt` and `igrins_rv/Example/Prepdata_targ_GJ281.txt` to `./igrins_rv/input/Prepdata/`. 
 
 > These files tell `IGRINS RV` what data are available for the science target and its associated A0 standards, as well as some information about the observations (e.g. time, barycentric velocity correction, observing conditions). Read [Setup: PrepData Files](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-PrepData-Files) to learn how to make your own `PrepData Files` for your science targets (you may want to wait until you begin running Step 1, below). 
 

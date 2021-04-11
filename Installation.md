@@ -78,6 +78,7 @@ Also, ``Telfit`` only recognizes "gcc" & "gfortran", so please make sure the ins
 ```
 gfortran
 ```
+(See this [FAQ section](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-install-the-right-gfortran-version-for-telfit) if you do not know how to install the proper gfortran version and make symlinks for `gfortran`).
 
 If you intend to use more the 6 threads to run this pipeline, we recommend you go to Telfit's `setup.py`, and modify 
 ```python

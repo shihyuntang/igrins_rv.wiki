@@ -1,7 +1,7 @@
 
 ***
 *Setting up and running ``IGRINS RV`` is easy if you have **Anaconda(Conda)** installed!\
-NOTE:The current versions (v0.9.X) of ``IGRINS RV`` has only been tested on Linux machines...*
+NOTE:The current versions (v0.9.X) of ``IGRINS RV`` has only been tested on Linux and MacOS...*
 ***
 
 ## Package installation (part 1)
@@ -68,16 +68,14 @@ line 672: resolution=None, vac2air=False)
 ```
 
 **To install ``Telfit``:**\
-First, check your machine's **gcc** & **gfortran** version with
+First, check your machine's **gfortran** version with
 ```
-gcc --version
 gfortran --version
 ```
-Currently, ``Telfit`` cannot not work under versions later than v9.X.X. We are not sure about v8.X.X, but v5.5.0 & v7.5.0 have been tested and work fine.
+Currently, ``Telfit`` cannot not work under versions < v9.X.X. We are not sure about v8.X.X, but v5.5.0 & v7.5.0 have been tested and work fine.
 
 Also, ``Telfit`` only recognizes "gcc" & "gfortran", so please make sure the installed gcc is callable by 
 ```
-gcc
 gfortran
 ```
 
@@ -122,6 +120,7 @@ This line will unzip again the problematic file that we just fix in (1), so remo
 
 3. Rerun 
 ```
+(igrins_rv) --> python setup.py build
 (igrins_rv) --> python setup.py install
 ```
 

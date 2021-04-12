@@ -57,15 +57,7 @@ is with python.3.7 or later, and following packages/versions:
 
 ## Packages installation (part 2) - ``Telfit``
 
-``IGRINS RV`` comes with the files for ``Telfit``, but they need to be installed.\
-Note that the original `Telfit` package is available on https://github.com/kgullikson88/Telluric-Fitter, but the files that come with ``IGRINS RV`` are modified, such that one line in ``./src/TelluricFitter.py`` is different:
-```python
-line 672: resolution=None, vac2air=self.air_wave) 
-```
-becomes:
-```python
-line 672: resolution=None, vac2air=False) 
-```
+The most up to date version of `Telfit` is not yet available via pip; thus, please go to  [`Telfit`](https://github.com/kgullikson88/Telluric-Fitter) (please download from the master branch) and install it from source (If you never install a pkg from source, no worries, we will work you through). 
 
 **To install ``Telfit``:**\
 First, check your machine's **gfortran** version with

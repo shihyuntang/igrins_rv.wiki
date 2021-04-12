@@ -2,9 +2,9 @@
 
 * [How to install the right `gfortran` version for `Telfit`?]()
 * [Why do I see error message with `ifort` while installing `Telfit`?]()
-* [What is the maximum running time for igrins_rv?]()
-* [How many RAM memory do I need to run igrins_rv?]()
-* [How to properly cite igrins_rv?]()
+* [What is the typical run time of `IGRINS RV`?]()
+* [How many RAM memory do I need to run `IGRINS RV`?]()
+* [How to properly cite `IGRINS RV`?]()
 
 ***
 

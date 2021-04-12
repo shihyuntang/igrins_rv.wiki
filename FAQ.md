@@ -13,29 +13,29 @@
 * On Mac: Use [Homebrew](https://brew.sh/index_ja) with `brew install gcc@7`
 * On Linux: With `sudo apt install gfortran-7`
 
-If success, `cd` to `/usr/local/bin` and check if you can see `gfortran-7` under this dir.\
-Then make a symlinks for it by `ln -s gfortran-7 gfortran`.\
-Finally, try `gfortran --version` to see if it is now showing version 7.X.X
+If successful, `cd` to `/usr/local/bin` and check if you can see `gfortran-7` under this dir.\
+Then make a symlink for it with `ln -s gfortran-7 gfortran`.\
+Finally, try `gfortran --version` to see if it now shows version 7.X.X
 
 --
 ### Q: Why do I see error message with `ifort` while installing `Telfit`?
-**Answer:** Well... lucky you. Looks like you have `ifort` fortran complier installed already. Quickest way to resolved this is to tell `Telfit` `setup.py` not to look for `ifort`. 
-1. Open the `setup.py` under `Telfit` folder, you will find two list of `compilers` and `comp_strs` around lines 188. 
-2. Just delete `ifort` and `INTEL` in them.
+**Answer:** Well...lucky you. Looks like you have the `ifort` fortran complier installed already. Quickest way to resolve this is to tell `Telfit` `setup.py` not to look for `ifort`. 
+1. Open `setup.py` under the `igrins_rv(-master)/Telfit` folder (it may be called something like `Telluric-Fitter-master`). You will find two lists, `compilers` and `comp_strs`, around lines 188. 
+2. Delete `ifort` and `INTEL` in each list.
 
-Now you should be fine~
+You should be fine now~
 
 --
 ### Q: What is the typical run time of `IGRINS RV`?
-**Answer:** This really depends on the setup of your machine. With an Intel Core i9-9980XE CPU (18 cores/36 threads) running GJ281 K band on 64 nights and 4 orders, it took about 6.6 hours for Step 1 (Telluric Modelling) and about 1.2 hours for Step 3 (Analysis) to finish. As for the H band, the runtime will be about 1.5 times longer for having more orders to process.
+**Answer:** This really depends on the setup of your machine. With an Intel Core i9-9980XE CPU (18 cores/36 threads) running GJ281 K band on 64 nights and 4 orders, it took about 6.6 hours for Step 1 (Telluric Modelling) and about 1.2 hours for Step 3 (Analysis) to finish. The runtime will be about 1.5 times longer in the H band because there are more orders to process.
 
 --
-### Q: How many RAM memory do I need to run `IGRINS RV`?
+### Q: How much RAM do I need to run `IGRINS RV`?
 **Answer:**
 
 --
 ### Q: How to properly cite `IGRINS RV`?
-**Answer:** Please cite the arXiv version of this work on [Stahl et al. 2021 arXiv](https://ui.adsabs.harvard.edu/abs/2021arXiv210402082S/abstract) for now. The former citation will be updated after it is available.
+**Answer:** Please cite the arXiv version of this work on [Stahl et al. 2021 arXiv](https://ui.adsabs.harvard.edu/abs/2021arXiv210402082S/abstract) for now. The formal citation will be updated once it is available.
 
 BibTex:
 ```

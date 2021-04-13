@@ -1,22 +1,22 @@
 **Still under construction...**
 
 ### Installation 
-* [How to install the right `gfortran` version for `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-install-the-right-gfortran-version-for-telfit)
+* [How do I install the right `gfortran` version for `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-install-the-right-gfortran-version-for-telfit)
 * [Why do I see error message with `ifort` while installing `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-why-do-i-see-error-message-with-ifort-while-installing-telfit)
 
 ### Running `IGRINS RV` 
 * [What is the typical run time of `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-what-is-the-typical-run-time-of-igrins-rv)
-* [How many RAM memory do I need to run `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-much-ram-do-i-need-to-run-igrins-rv)
-* [Can `IGRINS RV` do better in RV precision?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-can-igrins-rv-do-better-in-rv-precision)
+* [How much RAM do I need to run `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-much-ram-do-i-need-to-run-igrins-rv)
+* [Can `IGRINS RV` do any better in RV precision?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-can-igrins-rv-do-better-in-rv-precision)
 
 ### Other
-* [How to report bugs?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ/_edit#q-how-to-report-bugs) 
-* [How to help make `IGRINS RV` better?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ/_edit#q-how-to-help-make-igrins-rv-better) 
+* [How do I report bugs?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ/_edit#q-how-to-report-bugs) 
+* [How do I help make `IGRINS RV` better?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ/_edit#q-how-to-help-make-igrins-rv-better) 
 * [How to properly cite `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-properly-cite-igrins-rv)
 
 ***
 
-### Q: How to install the right `gfortran` version for `Telfit`?
+### Q: How do I install the right `gfortran` version for `Telfit`?
 **Answer:** Install `gfortran` version 7.X.X
 * On Mac: Use [Homebrew](https://brew.sh/index_ja) with `brew install gcc@7`
 * On Linux: With `sudo apt install gfortran-7`
@@ -26,7 +26,7 @@ Then make a symlink for it with `ln -s gfortran-7 gfortran`.\
 Finally, try `gfortran --version` to see if it now shows version 7.X.X
 
 --
-### Q: Why do I see error message with `ifort` while installing `Telfit`?
+### Q: Why do I see an error message with `ifort` while installing `Telfit`?
 **Answer:** Well...lucky you. Looks like you have the `ifort` fortran complier installed already. Quickest way to resolve this is to tell `Telfit` `setup.py` not to look for `ifort`. 
 1. Open `setup.py` under the `igrins_rv(-master)/Telfit` folder (it may be called something like `Telluric-Fitter-master`). You will find two lists, `compilers` and `comp_strs`, around lines 188. 
 2. Delete `ifort` and `INTEL` in each list.
@@ -42,22 +42,22 @@ You should be fine now~
 **Answer:**
 
 --
-### Q: Can `IGRINS RV` do better in RV precision?
-**Answer:** `IGRINS RV` use telluric (Earth atmosphere absorption) lines as wavelength calibrator. Therefore, its precision bottlenecks on how stable the atmosphere is. The current ~20m/s precision is the best we can do.
+### Q: Can `IGRINS RV` do any better in RV precision?
+**Answer:** `IGRINS RV` uses telluric (atmospheric) absorption lines as a common-path wavelength calibrator, so its precision is limited by the internal RV stability of Earth's atmosphere. This has been estimated to be ~10-20 m/s, so it is unlikely `IGRINS RV` will achieve better  than the current ~25m/s precision. If you are obtaining worse precisions than this for your science targets and want to try to push toward better precisions, improving the accuracy of your stellar templates or increasing the signal quality of your data could help (note the precision achievable by `IGRINS RV` also depends on the vsin(i) of the target in question).
 
 --
-### Q: How to report bugs?
+### Q: How do I report bugs?
 **Answer:** Please open an issue at https://github.com/shihyuntang/igrins_rv/issues. When doing so, please let us know:
 1. your operating system, and the OS version.
 2. detailed bug description
 2. detailed steps on how to reproduce the bug reported.
 
 --
-### Q: How to help make `IGRINS RV` better?
-**Answer:** Please open an issue at https://github.com/shihyuntang/igrins_rv/issue and describe your ideas to us. Currently, any help on making `IGRINS RV` work on Windows is needed.
+### Q: How do I help make `IGRINS RV` better?
+**Answer:** Please open an issue at https://github.com/shihyuntang/igrins_rv/issue and describe your ideas to us. Currently, any help on making `IGRINS RV` run on Windows is welcome.
 
 --
-### Q: How to properly cite `IGRINS RV`?
+### Q: How do I properly cite `IGRINS RV`?
 **Answer:** Please cite the arXiv version of this work on [Stahl et al. 2021 arXiv](https://ui.adsabs.harvard.edu/abs/2021arXiv210402082S/abstract) for now. The formal citation will be updated once it is available.
 
 BibTex:

@@ -1,6 +1,7 @@
 Welcome to the ``IGRINS RV`` wiki page!\
-This Wiki page in currently under construction...
-``IGRINS RV`` is **NOT fully** public available yet!
+
+If you have any question, idea or wish to report any bug, please let us know by either open an issue or contact us (asa.stahl@rice.edu or sytang@lowell.edu).
+
 
 News:
 * **2021/02/18: `IGRINS RV` v0.9.6-beta.3 public beta is ready for JOSS review!!\

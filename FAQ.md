@@ -54,7 +54,7 @@ You should be fine now~
 
 --
 ### Q: How do I help make `IGRINS RV` better?
-**Answer:** Please open an issue at https://github.com/shihyuntang/igrins_rv/issue and describe your ideas to us. Currently, any help on making `IGRINS RV` run on Windows is welcome.
+**Answer:** Please open an issue at https://github.com/shihyuntang/igrins_rv/issue and describe your ideas to us. Currently, any help on making `IGRINS RV` run on Windows is welcome. Go to [this issue](https://github.com/shihyuntang/igrins_rv/issues/7) and join the discussion with us.
 
 --
 ### Q: How do I properly cite `IGRINS RV`?

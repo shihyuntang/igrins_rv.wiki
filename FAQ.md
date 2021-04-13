@@ -1,10 +1,17 @@
 **Still under construction...**
 
+### Installation 
 * [How to install the right `gfortran` version for `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-install-the-right-gfortran-version-for-telfit)
 * [Why do I see error message with `ifort` while installing `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-why-do-i-see-error-message-with-ifort-while-installing-telfit)
+
+### Running `IGRINS RV` 
 * [What is the typical run time of `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-what-is-the-typical-run-time-of-igrins-rv)
 * [How many RAM memory do I need to run `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-much-ram-do-i-need-to-run-igrins-rv)
 * [Can `IGRINS RV` do better in RV precision?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-can-igrins-rv-do-better-in-rv-precision)
+
+### Other
+* [How to report bugs?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ/_edit#q-how-to-report-bugs) 
+* [How to help make `IGRINS RV` better?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ/_edit#q-how-to-help-make-igrins-rv-better) 
 * [How to properly cite `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-properly-cite-igrins-rv)
 
 ***
@@ -37,6 +44,17 @@ You should be fine now~
 --
 ### Q: Can `IGRINS RV` do better in RV precision?
 **Answer:** `IGRINS RV` use telluric (Earth atmosphere absorption) lines as wavelength calibrator. Therefore, its precision bottlenecks on how stable the atmosphere is. The current ~20m/s precision is the best we can do.
+
+--
+### Q: How to report bugs?
+**Answer:** Please open an issue at https://github.com/shihyuntang/igrins_rv/issues. When doing so, please let us know:
+1. your operating system, and the OS version.
+2. detailed bug description
+2. detailed steps on how to reproduce the bug reported.
+
+--
+### Q: How to help make `IGRINS RV` better?
+**Answer:** Please open an issue at https://github.com/shihyuntang/igrins_rv/issue and describe your ideas to us. Currently, any help on making `IGRINS RV` work on Windows is needed.
 
 --
 ### Q: How to properly cite `IGRINS RV`?

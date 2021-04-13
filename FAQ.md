@@ -1,6 +1,6 @@
 **Still under construction...**
 
-* [How to install the right `gfortran` version for `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-install-the-right-gfortran-version-for-telfit
+* [How to install the right `gfortran` version for `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-install-the-right-gfortran-version-for-telfit)
 * [Why do I see error message with `ifort` while installing `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-why-do-i-see-error-message-with-ifort-while-installing-telfit)
 * [What is the typical run time of `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-what-is-the-typical-run-time-of-igrins-rv)
 * [How many RAM memory do I need to run `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-much-ram-do-i-need-to-run-igrins-rv)

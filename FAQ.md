@@ -1,18 +1,18 @@
 **Still under construction...**
 
 ### Installation 
-* [How do I install the right `gfortran` version for `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-install-the-right-gfortran-version-for-telfit)
-* [Why do I see error message with `ifort` while installing `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-why-do-i-see-error-message-with-ifort-while-installing-telfit)
+* [How do I install the right `gfortran` version for `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-do-i-install-the-right-gfortran-version-for-telfit)
+* [Why do I see error message with `ifort` while installing `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-why-do-i-see-an-error-message-with-ifort-while-installing-telfit)
 
 ### Running `IGRINS RV` 
 * [What is the typical run time of `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-what-is-the-typical-run-time-of-igrins-rv)
 * [How much RAM do I need to run `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-much-ram-do-i-need-to-run-igrins-rv)
-* [Can `IGRINS RV` do any better in RV precision?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-can-igrins-rv-do-better-in-rv-precision)
+* [Can `IGRINS RV` do any better in RV precision?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-can-igrins-rv-do-any-better-in-rv-precision)
 
 ### Other
-* [How do I report bugs?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ/_edit#q-how-to-report-bugs) 
-* [How do I help make `IGRINS RV` better?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ/_edit#q-how-to-help-make-igrins-rv-better) 
-* [How to properly cite `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-properly-cite-igrins-rv)
+* [How do I report bugs?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ/_edit#q-how-do-i-report-bugs) 
+* [How do I help make `IGRINS RV` better?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ/_edit#q-how-do-i-help-make-igrins-rv-better) 
+* [How do I properly cite `IGRINS RV`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-do-i-properly-cite-igrins-rv)
 
 ***
 

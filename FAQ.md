@@ -4,6 +4,7 @@
 * [Why do I see error message with `ifort` while installing `Telfit`?]()
 * [What is the typical run time of `IGRINS RV`?]()
 * [How many RAM memory do I need to run `IGRINS RV`?]()
+* [Can `IGRINS RV` do better in RV precision?]
 * [How to properly cite `IGRINS RV`?]()
 
 ***
@@ -32,6 +33,10 @@ You should be fine now~
 --
 ### Q: How much RAM do I need to run `IGRINS RV`?
 **Answer:**
+
+--
+### Q: Can `IGRINS RV` do better in RV precision?
+**Answer:** `IGRINS RV` use telluric (Earth atmosphere absorption) lines as wavelength calibrator. Therefore, its precision bottlenecks on how stable the atmosphere is. The current ~20m/s precision is the best we can do.
 
 --
 ### Q: How to properly cite `IGRINS RV`?

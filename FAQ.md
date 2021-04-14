@@ -38,8 +38,8 @@ You should be fine now~
 **Answer:** This really depends on the setup of your machine. With an Intel Core i9-9980XE CPU (18 cores/36 threads) running GJ281 K band on 64 nights and 4 orders, it took about 6.6 hours for Step 1 (Telluric Modelling) and about 1.2 hours for Step 3 (Analysis) to finish. The runtime will be about 1.5 times longer in the H band because there are more orders to process.
 
 --
-### Q: How much RAM do I need to run `IGRINS RV`?
-**Answer:**
+### Q: How many memory (RAM) do I need to run `IGRINS RV`?
+**Answer:** The most RAM consuming task is in step 3, and it also depends on how many threads you use. The more threads you use, the more RAM you need. Running GJ281 K band on 64 nights with 36 threads, the maximum RAM used are about 8 GB.
 
 --
 ### Q: Can `IGRINS RV` do any better in RV precision?

@@ -1,7 +1,7 @@
 ***
 
 *For a detailed understanding of how `IGRINS RV` works and how it should be run,\
-it is **HIGHLY** recommended that the user reads the associated paper, [Coming soon]().*
+it is **HIGHLY** recommended that the user reads the associated paper, [Stahl et al. 2021 arXiv](https://ui.adsabs.harvard.edu/abs/2021arXiv210402082S/abstract).*
 
 ***
 
@@ -11,6 +11,10 @@ it is **HIGHLY** recommended that the user reads the associated paper, [Coming s
 3. Analysis
 
 There are also two other steps that can be run, depending on the user and their science. Each step is provided in the package as a separate file and can be run from the command line with keywords specifying all relevant information.
+
+A diagram showcase the workflow:
+![](https://github.com/shihyuntang/igrins_rv/blob/master/Example/IGRINS_RV_workflow_diagram.png)
+
 
 All steps are run as 
 ```shell

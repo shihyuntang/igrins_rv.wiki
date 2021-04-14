@@ -27,7 +27,7 @@ Input:
 ```
 
 Output:
-```shell
+```
 Step 1...
 -------------------------------------
 process dates:
@@ -55,7 +55,7 @@ Now `cd ..` to get back to the directory `./run_sh/`. Then run:
 ~/plp $ python plp_main_step2.py GJ\ 281
 ```
 Output:
-```shell
+```
 Step 2...
 -------------------------------------
 process dates:
@@ -110,9 +110,9 @@ or
 ```
 While the code is running, visit [Step 1: Telluric Modelling](https://github.com/shihyuntang/igrins_rv/wiki/Step-1:-Telluric-Modelling) to learn about what you've just started. And if you're curious about how what you've done so far fits into the larger overall structure of the pipeline, check out [Overview and Workflow](https://github.com/shihyuntang/igrins_rv/wiki/Overview-and-Workflow) (you may want to skim this and return to it once you've finished the demo).
 
-After a long series of printouts from `Telfit`, you should get this final info:
+After a while, you should get this final info:
 
-```shell
+```
 A0 Fitting Done!
 A0 Fitting using TelFit finished, Duration: 0:45:41.780903
 The synthetic telluric templates have been saved under ./Output/GJ281_K/A0Fits
@@ -133,7 +133,7 @@ Input:
 (igrins_rv) ~/igrins_rv $ python main_step2.py GJ281 -HorK K -Wr 1 -i 10 -v 5 -g 25 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -l_use 6
 ```
 Output:
-```shell
+```
 ####################################################################################
 
 ---------------------------------------------------------------
@@ -161,17 +161,16 @@ Writing output to ./Output/GJ281_K/Initguesser_results_1.csv
 Analyze with 6 nights
 Using K-band synthetic stellar template...
 synthetic stellar template with T4000 logg4.5!!!!!
-Working on order 06, night 001/006 (20170106) PID:67785...
-Working on order 06, night 002/006 (20170128) PID:67786...
-Working on order 06, night 003/006 (20170214) PID:67787...
-Working on order 06, night 004/006 (20170216) PID:67788...
-Working on order 06, night 005/006 (20170910) PID:67789...
-Working on order 06, night 006/006 (20170911) PID:67790...
+
+SUBMITTING | : 100%|█████████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 462.79it/s]
+PROCESSING | : 100%|██████████████████████████████████████████████████████████████████| 6/6 [02:14<00:00, 22.37s/it]
+COLLECTING | : 100%|███████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 87078.98it/s]
+
 ```
 While the code is running, visit [Step 2: Initial Convergence](https://github.com/shihyuntang/igrins_rv/wiki/Step-2:-Initial-Convergence) to learn more about what is going on here.
 
 After a while, you should get this final printout:
-```shell
+```
 --------!Initial Guess!--------
 RV results:    mean= 20.1224 km/s, median= 20.1315 km/s, std= 0.0404 km/s
 vsini results: mean= 5.0000 km/s, median= 5.0000 km/s, std= 0.0000 km/s
@@ -198,7 +197,7 @@ Input:
 ```
 
 Output:
-```shell
+```
 ####################################################################################
 
 ---------------------------------------------------------------
@@ -208,12 +207,11 @@ Writing output to ./Output/GJ281_K/Initguesser_results_2.csv
 Analyze with 6 nights
 Using K-band synthetic stellar template...
 synthetic stellar template with T4000 logg4.5!!!!!
-Working on order 06, night 001/006 (20170106) PID:68052...
-Working on order 06, night 002/006 (20170128) PID:68053...
-Working on order 06, night 003/006 (20170214) PID:68054...
-Working on order 06, night 004/006 (20170216) PID:68055...
-Working on order 06, night 005/006 (20170910) PID:68056...
-Working on order 06, night 006/006 (20170911) PID:68057...
+
+SUBMITTING | : 100%|██████████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 22.99it/s]
+PROCESSING | : 100%|██████████████████████████████████████████████████████████████████| 6/6 [02:14<00:00, 22.47s/it]
+COLLECTING | : 100%|██████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 133152.51it/s]
+
 --------!Initial Guess!--------
 RV results:    mean= 20.1373 km/s, median= 20.1465 km/s, std= 0.0390 km/s
 vsini results: mean= 3.1850 km/s, median= 3.2428 km/s, std= 0.2046 km/s
@@ -236,7 +234,8 @@ Input:
 ```shell
 (igrins_rv) ~/igrins_rv $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.1850 -v 5 -gS init -gX 2 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out abs -sk_check
 ```
-```shell
+Output:
+```
 ####################################################################################
 
 ---------------------------------------------------------------
@@ -246,23 +245,36 @@ Writing output to ./Output/GJ281_K/RV_results_1
 Analyze with 6 nights
 Using K-band synthetic stellar template...
 synthetic stellar template with T4000 logg4.5!!!!!
-Working on order 01/04 (3), night 001/006 (20170106) PID:68291...
-Working on order 01/04 (3), night 002/006 (20170128) PID:68292...
-Working on order 01/04 (3), night 003/006 (20170214) PID:68293...
-Working on order 01/04 (3), night 004/006 (20170216) PID:68294...
-Working on order 01/04 (3), night 005/006 (20170910) PID:68295...
-Working on order 01/04 (3), night 006/006 (20170911) PID:68296...
-  --> Bad S/N 33.711 < 50 for 20170216A 0060, SKIP
-  --> Bad S/N 36.631 < 50 for 20170216B 0061, SKIP
-  --> Bad S/N 26.987 < 50 for 20170216B 0062, SKIP
+
+Working on order 3 (01/04)
+SUBMITTING | : 100%|██████████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 19.18it/s]
+PROCESSING | : 100%|██████████████████████████████████████████████████████████████████| 6/6 [05:25<00:00, 54.30s/it]
+COLLECTING | : 100%|██████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 139037.70it/s]
+Working on order 4 (02/04)
+SUBMITTING | : 100%|█████████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 659.03it/s]
+PROCESSING | : 100%|██████████████████████████████████████████████████████████████████| 6/6 [07:11<00:00, 71.91s/it]
+COLLECTING | : 100%|██████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 142987.64it/s]
+Working on order 5 (03/04)
+SUBMITTING | : 100%|█████████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 726.92it/s]
+PROCESSING | : 100%|█████████████████████████████████████████████████████████████████| 6/6 [12:50<00:00, 128.48s/it]
+COLLECTING | : 100%|██████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 142987.64it/s]
+Working on order 6 (04/04)
+SUBMITTING | : 100%|█████████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 733.59it/s]
+PROCESSING | : 100%|█████████████████████████████████████████████████████████████████| 6/6 [17:32<00:00, 175.37s/it]
+COLLECTING | : 100%|██████████████████████████████████████████████████████████████| 6/6 [00:00<00:00, 139810.13it/s]
 ...
 ```
 While the code is running, visit [Step 3: Full Analysis](https://github.com/shihyuntang/igrins_rv/wiki/Step-3:-Full-Analysis) to learn more about what is going on here.
 
 After a while, you should get these final info.
-```shell
+```
 RV mean = 19.9862 km/s, std = 0.0364 km/s
 vsini mean = 3.3244 km/s, std = 0.4313 km/s
+
+**********************************************************************************
+WARNING!! you got warning message during this run. Please check the log file under:
+          ./Output/GJ281_K/GJ281_K_A0Fits.log
+**********************************************************************************
 
 Whole process DONE!!!!!!, Duration: 0:32:15.134722
 Output saved under ./Output/GJ281_K/RV_results_1
@@ -302,7 +314,7 @@ Input:
 (igrins_rv) ~/igrins_rv $ python main_step3.py GJ281 -mode TAR -HorK K -Wr 1 -nAB 1 -i 3.7557 -v 0 -gS rvre -gX 1 -t synthetic -temp 4000 -logg 4.5 -c 6 -plot -abs_out rel -sk_check
 ```
 Output:
-```shell
+```
 ...
 RV mean = -0.0075 km/s, std = 0.0316 km/s
 vsini mean = 3.7557 km/s, std = 0.0000 km/s
@@ -321,7 +333,7 @@ Input:
 (igrins_rv) ~/igrins_rv $ python main_step4.py GJ281 -run1 2 -run2 3 -HorK K
 ```
 Output:
-```shell
+```
 ####################################################################################
 
 ---------------------------------------------------------------

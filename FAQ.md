@@ -1,7 +1,7 @@
 **Still under construction...**
 
 ### Installation 
-* [How do I install the right `gfortran` version for `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-do-i-install-the-right-gfortran-version-for-telfit)
+* [How do I install `gfortran` for `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-do-i-install-gfortran-for-telfit)
 * [Why do I see error message with `ifort` while installing `Telfit`?](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-why-do-i-see-an-error-message-with-ifort-while-installing-telfit)
 
 ### Running `IGRINS RV` 
@@ -16,14 +16,13 @@
 
 ***
 
-### Q: How do I install the right `gfortran` version for `Telfit`?
-**Answer:** Install `gfortran` version 7.X.X
-* On Mac: Use [Homebrew](https://brew.sh/index_ja) with `brew install gcc@7`
-* On Linux: With `sudo apt install gfortran-7`
+### Q: How do I install `gfortran` for `Telfit`?
+**Answer:** 
+* On Mac: Use [Homebrew](https://brew.sh/index_ja) with `brew install gcc`
+* On Linux: With `sudo apt install gfortran`
 
-If successful, `cd` to `/usr/local/bin` and check if you can see `gfortran-7` under this dir.\
-Then make a symlink for it with `ln -s gfortran-7 gfortran`.\
-Finally, try `gfortran --version` to see if it now shows version 7.X.X
+If successful, try `gfortran --version` to see if you can see the versions number.
+If so, you are good!
 
 --
 ### Q: Why do I see an error message with `ifort` while installing `Telfit`?

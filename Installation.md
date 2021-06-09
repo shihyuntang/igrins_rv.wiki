@@ -13,7 +13,7 @@ You can use a single command to setup an environment with all needed packages (e
 ```
 conda env create
 ```
-(reading the **environment.yml** file, and install all the package listed inside)
+(this reads the **environment.yml** file and installs all the packages listed inside)
 
 This will create an environment called ``igrins_rv``. You can use
 ```
@@ -38,7 +38,7 @@ If you are successful, your command line will look like
 
 ### Manual package installation
 If you do not have **Conda**, the basic requirement for running ``IGRINS RV`` 
-is with python.3.7 or later, and following packages/versions:
+is with python.3.7 or later, and the following packages/versions:
 * python=3.7
 * matplotlib=3.1.3
 * numpy=1.18.1
@@ -62,7 +62,7 @@ The most up to date version of `Telfit v1.4.0' is still under the beta test stag
 ```diff
 ---PLEASE install it via source---
 ```
-Go to  [`Telfit`](https://github.com/kgullikson88/Telluric-Fitter), download the `master branch`, and install it from source (If you never install a pkg from source, no worries, we will work you through). 
+Go to  [`Telfit`](https://github.com/kgullikson88/Telluric-Fitter), download the `master branch`, and install it from source (If you've never installed a pkg from source, no worries, we will walk you through it). 
 
 **To install ``Telfit`` from source:** Enter the `igrins_rv` environment (within which Telfit must be installed) and `cd` into `Telluric-Fitter-master`, then run
 ```
@@ -80,11 +80,11 @@ to check if `Telfit` installed successfully.
 ***
 ## Packages installation (part 3) - ``igrins plp``
 
-> If you are only testing the function of `IGRINS RV`, you can skip steps related to `plp`, and go to the [Demo for IGRINS RV](https://github.com/shihyuntang/igrins_rv/wiki/Demo-with-Example-Data-(GJ281)#demo-for-igrins-rv) section under the [Demo with Example Data (GJ281)](https://github.com/shihyuntang/igrins_rv/wiki/Demo-with-Example-Data-(GJ281)). 
+> If you are only testing the functionality of `IGRINS RV`, you can skip steps related to `plp`, and go to the [Demo for IGRINS RV](https://github.com/shihyuntang/igrins_rv/wiki/Demo-with-Example-Data-(GJ281)#demo-for-igrins-rv) section under the [Demo with Example Data (GJ281)](https://github.com/shihyuntang/igrins_rv/wiki/Demo-with-Example-Data-(GJ281)). 
 
-To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra reduced by ``igrins plp v2.2.0`` from muti-exposure. Thus, one will alway need to re-run ``igrins plp`` to get separated A and B frame 1D spectra.
+To enable error estimation, ``IGRINS RV`` cannot get RVs from the 1D spectra reduced by ``igrins plp v2.2.0`` from combined ABs/ABBAs/etc. Users will always need to re-run ``igrins plp`` to get separated A and B frame 1D spectra.
 Download or clone ``igrins plp v2.2.0`` at [https://github.com/shihyuntang/plp](https://github.com/shihyuntang/plp).
-See [Setup: Input 1D spectra (plp)](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra-(plp)) for more detail.
+See [Setup: Input 1D spectra (plp)](https://github.com/shihyuntang/igrins_rv/wiki/Setup:-Input-1D-spectra-(plp)) for more details.
 
 > If you already have ``igrins plp v2.2.0`` on your machine, you can just download `plp_main_step1.py`, `plp_main_step2.py`, and `plp_main_step2_s.py`. Put these three `.py` files at the same level as the `igr_pipe.py`.
 

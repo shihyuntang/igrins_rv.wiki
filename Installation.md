@@ -1,7 +1,7 @@
 
 ***
 *Setting up and running ``IGRINS RV`` is easy if you have **Anaconda(Conda)** installed!\
-NOTE:The current versions (v0.9.X) of ``IGRINS RV`` has only been tested on Linux and MacOS...*
+NOTE:The current versions (v1.0.0) of ``IGRINS RV`` has only been tested on Linux and MacOS...*
 ***
 
 ## Package installation (part 1)
@@ -50,74 +50,27 @@ is with python.3.7 or later, and following packages/versions:
 * requests=2.23.0
 * nlopt=2.6.1
 * via pip: pysynphot=0.9.14
-
+* via pip: more_itertools
+* via pip: pqdm
 
 
 ***
 
 ## Packages installation (part 2) - ``Telfit``
 
-The most up to date version of `Telfit` is not yet available via pip; thus, please go to  [`Telfit`](https://github.com/kgullikson88/Telluric-Fitter) (please download from the master branch) and install it from source (If you never install a pkg from source, no worries, we will work you through). 
-
-**To install ``Telfit``:**\
-First, check your machine's **gfortran** version with
-```
-gfortran --version
-```
-Currently, ``Telfit`` cannot not work under versions < v9.X.X. We are not sure about v8.X.X, but v5.5.0 & v7.5.0 have been tested and work fine.
-
-Also, ``Telfit`` only recognizes "gcc" & "gfortran", so please make sure the installed gcc is callable by 
-```
-gfortran
-```
-(See this [FAQ section](https://github.com/shihyuntang/igrins_rv/wiki/FAQ#q-how-to-install-the-right-gfortran-version-for-telfit) if you do not know how to install the proper gfortran version and make symlinks for `gfortran`).
-
-If you intend to use more the 6 threads to run this pipeline, we recommend you go to Telfit's `setup.py`, and modify 
-```python
-line 60: num_rundirs = 4
-```
-to a number that is **THREE** times the threads you intend to use.
-
-Now, enter the `igrins_rv` environment (within which Telfit must be installed) and `cd` into `Telluric-Fitter-master`, then run
-```
-(igrins_rv) --> python setup.py build
-(igrins_rv) --> python setup.py install
-```
-
+The most up to date version of `Telfit v1.4.0' is still under the beta test stage of pip installation; thus, 
 ```diff
----KNOWN BUG DURING ``TelFit`` INSTALLATION ---
+---PLEASE install it via source---
 ```
+Go to  [`Telfit`](https://github.com/kgullikson88/Telluric-Fitter), download the `master branch`, and install it from source (If you never install a pkg from source, no worries, we will work you through). 
 
-If you see error like:
-```
-  File "setup.py", line 223, in MakeLBLRTM
-    subprocess.check_call(["make", "-f", "make_lblrtm", make_str], cwd="{}lblrtm/build".format(TELLURICMODELING))
-  File "/usr/lib/python2.7/subprocess.py", line 541, in check_call
-    raise CalledProcessError(retcode, cmd)
-subprocess.CalledProcessError: Command '['make', '-f', 'make_lblrtm', 'linuxGNUsgl']' returned non-zero exit status 2
-```
-during the installation, don't panic! This is a well know issue and been discussed on https://github.com/kgullikson88/Telluric-Fitter/issues/15.\
-The work around for this are:
-1. Open `~/.TelFit/lblrtm/src/lblatm.f90`, and at line 7555 position 31. Change 
-```
-IF (RANGEI .LT. DR) STOP'STOPPED IN FNDPTH' 
---> IF (RANGEI .LT. DR) STOP 'STOPPED IN FNDPTH'
-```
-A missing **space** between *STOP* and *'STOPPED'*.
-
-2. Open `Telluric-Fitter-master/setup.py` and commented out line 211, 
-```
-#subprocess.check_call(["tar", "-xzf", '{}{}'.format(TELLURICMODELING, fname), '-C', TELLURICMODELING])
-```
-This line will unzip again the problematic file that we just fix in (1), so remove/commented it out.
-
-3. Rerun 
+**To install ``Telfit`` from source:** Enter the `igrins_rv` environment (within which Telfit must be installed) and `cd` into `Telluric-Fitter-master`, then run
 ```
 (igrins_rv) --> python setup.py build
 (igrins_rv) --> python setup.py install
 ```
 
-Then, you can use
+After that, you can use
 ```
 conda list
 ```

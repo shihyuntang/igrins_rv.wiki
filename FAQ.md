@@ -58,23 +58,28 @@ You should be fine now~
 
 --
 ### Q: How do I properly cite `IGRINS RV`?
-**Answer:** Please cite the arXiv version of this work on [Stahl et al. 2021 arXiv](https://ui.adsabs.harvard.edu/abs/2021arXiv210402082S/abstract) for now. The formal citation will be updated once it is available.
+**Answer:** Please cite both the AJ and JOSS paper of this work
+* AJ: [Stahl et al. 2021](https://ui.adsabs.harvard.edu/abs/2021AJ....161..283S/abstract).
+* JOSS: Tang et al. 2021 coming soon!
 
 BibTex:
 ```
-@ARTICLE{2021arXiv210402082S,
-       author = {{Stahl}, Asa G. and {Tang}, Shih-Yun and {Johns-Krull}, Christopher M. and {Prato}, L. and {Llama}, Joe and {Mace}, Gregory N. and {Lee}, Jae Joon and {Oh}, Heeyoung and {Luna}, Jessica and {Jaffe}, Daniel T.},
-        title = "{IGRINS RV: A Precision RV Pipeline for IGRINS Using Modified Forward Modeling in the Near-Infrared}",
-      journal = {arXiv e-prints},
-     keywords = {Astrophysics - Instrumentation and Methods for Astrophysics},
+@ARTICLE{2021AJ....161..283S,
+       author = {{Stahl}, Asa G. and {Tang}, Shih-Yun and {Johns-Krull}, Christopher M. and {Prato}, L. and {Llama}, Joe and {Mace}, Gregory N. and {Joon Lee}, Jae and {Oh}, Heeyoung and {Luna}, Jessica and {Jaffe}, Daniel T.},
+        title = "{IGRINS RV: A Precision Radial Velocity Pipeline for IGRINS Using Modified Forward Modeling in the Near-infrared}",
+      journal = {\aj},
+     keywords = {Exoplanet detection methods, Exoplanet formation, Radial velocity, Near infrared astronomy, Open source software, Astronomy software, Starspots, Young stellar objects, 489, 492, 1332, 1093, 1866, 1855, 1572, 1834, Astrophysics - Instrumentation and Methods for Astrophysics},
          year = 2021,
-        month = apr,
-          eid = {arXiv:2104.02082},
-        pages = {arXiv:2104.02082},
+        month = jun,
+       volume = {161},
+       number = {6},
+          eid = {283},
+        pages = {283},
+          doi = {10.3847/1538-3881/abf5e7},
 archivePrefix = {arXiv},
        eprint = {2104.02082},
  primaryClass = {astro-ph.IM},
-       adsurl = {https://ui.adsabs.harvard.edu/abs/2021arXiv210402082S},
+       adsurl = {https://ui.adsabs.harvard.edu/abs/2021AJ....161..283S},
       adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
 ```

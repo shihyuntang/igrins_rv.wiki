@@ -57,9 +57,15 @@ You should be fine now~
 
 --
 ### Q: How do I properly cite `IGRINS RV`?
-**Answer:** Please cite both the AJ and the JOSS paper of this work
-* AJ: [Stahl et al. 2021](https://ui.adsabs.harvard.edu/abs/2021AJ....161..283S/abstract)
-* JOSS: [Tang et al. 2021](https://joss.theoj.org/papers/10.21105/joss.03095#)
+**Answer:** Please cite both the AJ and the JOSS papers for `IGRINS RV`:
+* AJ 161:283: [Stahl et al. 2021](https://ui.adsabs.harvard.edu/abs/2021AJ....161..283S/abstract)
+* JOSS 6:62: [Tang et al. 2021](https://joss.theoj.org/papers/10.21105/joss.03095#)
+
+And cite:
+* ``igrins plp v2.2.0`` https://zenodo.org/record/845059#.Xzlp5C0wJQI
+for 1d spectra reduction, and
+* ``Telfit`` paper on AJ https://ui.adsabs.harvard.edu/abs/2014AJ....148...53G/abstract
+for telluric line fitting.
 
 BibTex:
 ```
@@ -93,6 +99,37 @@ archivePrefix = {arXiv},
   author = {Shih-Yun Tang and Asa G. Stahl and Christopher M. Johns-Krull and L. Prato and Joe Llama},
   title = {IGRINS RV: A Python Package for Precision Radial Velocities with Near-Infrared Spectra},
   journal = {Journal of Open Source Software}
+}
+
+@software{jae_joon_lee_2017_845059,
+  author       = {Jae-Joon Lee and
+                  Kevin Gullikson and
+                  Kyle Kaplan},
+  title        = {igrins/plp 2.2.0},
+  month        = aug,
+  year         = 2017,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.845059},
+  url          = {https://doi.org/10.5281/zenodo.845059}
+}
+
+@ARTICLE{2014AJ....148...53G,
+       author = {{Gullikson}, Kevin and {Dodson-Robinson}, Sarah and {Kraus}, Adam},
+        title = "{Correcting for Telluric Absorption: Methods, Case Studies, and Release of the TelFit Code}",
+      journal = {\aj},
+     keywords = {atmospheric effects, instrumentation: spectrographs, techniques: spectroscopic, Astrophysics - Instrumentation and Methods for Astrophysics, Astrophysics - Solar and Stellar Astrophysics},
+         year = 2014,
+        month = sep,
+       volume = {148},
+       number = {3},
+          eid = {53},
+        pages = {53},
+          doi = {10.1088/0004-6256/148/3/53},
+archivePrefix = {arXiv},
+       eprint = {1406.6059},
+ primaryClass = {astro-ph.IM},
+       adsurl = {https://ui.adsabs.harvard.edu/abs/2014AJ....148...53G},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
 ```
 

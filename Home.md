@@ -41,8 +41,9 @@ As you go through the demo, navigate to the other wiki pages as they are linked 
 
 ***
 Please cite these papers if you use ``IGRINS RV``:
-* ``igrins plp v2.2.0`` paper https://zenodo.org/record/845059#.Xzlp5C0wJQI
+* ``igrins plp v2.2.0`` https://zenodo.org/record/845059#.Xzlp5C0wJQI
 * ``Telfit`` paper on AJ https://ui.adsabs.harvard.edu/abs/2014AJ....148...53G/abstract
 * ``IGRINS RV`` paper on AJ https://ui.adsabs.harvard.edu/abs/2021AJ....161..283S/abstract
+* ``IGRINS RV`` paper on JOSS https://joss.theoj.org/papers/10.21105/joss.03095#
 
 

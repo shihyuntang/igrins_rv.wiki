@@ -57,9 +57,9 @@ You should be fine now~
 
 --
 ### Q: How do I properly cite `IGRINS RV`?
-**Answer:** Please cite both the AJ and JOSS paper of this work
-* AJ: [Stahl et al. 2021](https://ui.adsabs.harvard.edu/abs/2021AJ....161..283S/abstract).
-* JOSS: Tang et al. 2021 coming soon!
+**Answer:** Please cite both the AJ and the JOSS paper of this work
+* AJ: [Stahl et al. 2021](https://ui.adsabs.harvard.edu/abs/2021AJ....161..283S/abstract)
+* JOSS: [Tang et al. 2021](https://joss.theoj.org/papers/10.21105/joss.03095#)
 
 BibTex:
 ```
@@ -80,6 +80,19 @@ archivePrefix = {arXiv},
  primaryClass = {astro-ph.IM},
        adsurl = {https://ui.adsabs.harvard.edu/abs/2021AJ....161..283S},
       adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
+
+@article{Tang2021,
+  doi = {10.21105/joss.03095},
+  url = {https://doi.org/10.21105/joss.03095},
+  year = {2021},
+  publisher = {The Open Journal},
+  volume = {6},
+  number = {62},
+  pages = {3095},
+  author = {Shih-Yun Tang and Asa G. Stahl and Christopher M. Johns-Krull and L. Prato and Joe Llama},
+  title = {IGRINS RV: A Python Package for Precision Radial Velocities with Near-Infrared Spectra},
+  journal = {Journal of Open Source Software}
 }
 ```
 

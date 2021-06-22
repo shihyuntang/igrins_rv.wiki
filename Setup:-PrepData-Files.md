@@ -79,7 +79,7 @@ With keywords
 * -coord : GaiaDR2 coordinates of target star  at J2015.5, in decimal degrees, given in list format ([-XX.xx,-XX.xx]). 
 * -pm : GaiaDR2 proper motion of target star  at J2015.5, in mas/yr, given in list format ([-XX.xx,-XX.xx]). 
 
->You can search for coordinates and proper motion information at [VizierGaia eDR3](https://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=I/350/gaiaedr3&-out.max=50&-out.form=HTML%20Table&-out.add=_r&-out.add=_RAJ,_DEJ&-sort=_r&-oc.form=sexa).
+>You can search for coordinates and proper motion information at [VizierGaiaDR2](https://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=I/345/gaia2&-out.max=50&-out.form=HTML%20Table&-out.add=_r&-out.add=_RAJ,_DEJ&-sort=_r&-oc.form=sexa).
 
 
 ### **Muti-RVs Per Night** version of `step0.py`, `./Night_Split/step0_s.py`

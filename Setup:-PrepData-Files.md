@@ -78,9 +78,8 @@ With keywords
 * -AM : Specifies maximum airmass difference allowed between TAR and STD (A0) stars, default = 0.25 
 * -coord : GaiaDR2 coordinates of target star  at J2015.5, in decimal degrees, given in list format ([-XX.xx,-XX.xx]). 
 * -pm : GaiaDR2 proper motion of target star  at J2015.5, in mas/yr, given in list format ([-XX.xx,-XX.xx]). 
-* -dist : GaiaDR2 distance of target star at J2015.5, in pc, given as float.
 
->You can search for coordinates and proper motion information at [VizierGaiaDR2](https://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=I/345/gaia2&-out.max=50&-out.form=HTML%20Table&-out.add=_r&-out.add=_RAJ,_DEJ&-sort=_r&-oc.form=sexa). For distance, you can either use 1000/parallax[mas], or from [Bailer-Jones wt al. 2018](https://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=I/347&-out.max=50&-out.form=HTML%20Table&-out.add=_r&-out.add=_RAJ,_DEJ&-sort=_r&-oc.form=sexa), the estimated distance (rest).
+>You can search for coordinates and proper motion information at [VizierGaia eDR3](https://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=I/350/gaiaedr3&-out.max=50&-out.form=HTML%20Table&-out.add=_r&-out.add=_RAJ,_DEJ&-sort=_r&-oc.form=sexa).
 
 
 ### **Muti-RVs Per Night** version of `step0.py`, `./Night_Split/step0_s.py`
